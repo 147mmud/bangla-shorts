@@ -50,6 +50,35 @@ def _cid(info):
     return re.sub(r"[^a-z0-9_-]", "", str(info.get("channel") or "default").lower()) or "default"
 
 
+def _video_exists(link):
+    """True unless GitHub clearly says the video file is gone (deleted in Shorts Studio).
+    A network hiccup counts as 'exists', so a video is never dropped by mistake."""
+    import urllib.error
+    import urllib.request
+    try:
+        req = urllib.request.Request(link, headers={"Range": "bytes=0-0", "User-Agent": "bangla-shorts"})
+        with urllib.request.urlopen(req, timeout=30):
+            return True
+    except urllib.error.HTTPError as e:
+        return e.code not in (404, 410)
+    except Exception:  # noqa: BLE001
+        return True
+
+
+def _take_ready(items, per, cid):
+    """Pick the next `per` waiting videos whose file still exists. Videos that were deleted
+    (file gone) are dropped from the line, so a posting time is never wasted on them.
+    Returns (to_post, still_waiting)."""
+    to_post, rest = [], list(items)
+    while rest and len(to_post) < per:
+        it = rest.pop(0)
+        if _video_exists(it.get("link", "")):
+            to_post.append(it)
+        else:
+            log(f"{cid}: video was deleted, removed from the line -> {it.get('info', {}).get('title', '')[:60]}")
+    return to_post, rest
+
+
 def publish(info, link, cfg):
     """Right away, or - for channels with post_times_utc - wait for the next good posting time."""
     if not link:
@@ -86,10 +115,11 @@ def release_due():
         if not items:
             continue
         per = int(((cfg.get("channels") or {}).get(pend.stem) or {}).get("posts_per_time", 1))
-        for it in items[:per]:
+        ready, rest = _take_ready(items, per, pend.stem)
+        for it in ready:
             add_to_feed(it["info"], it["link"])
             moved.append(it["info"].get("title", ""))
-        pend.write_text(json.dumps(items[per:], ensure_ascii=False, indent=1), encoding="utf-8")
+        pend.write_text(json.dumps(rest, ensure_ascii=False, indent=1), encoding="utf-8")
     log("Released:", moved or "nothing waiting")
     return moved
 
@@ -208,12 +238,13 @@ def tick():
         pend = ROOT / "feeds" / "pending" / f"{cid}.json"
         items = json.loads(pend.read_text(encoding="utf-8") or "[]") if pend.exists() else []
         per = int(ch.get("posts_per_time", 1))
-        for it in items[:per]:
+        ready, rest = _take_ready(items, per, cid)
+        for it in ready:
             add_to_feed(it["info"], it["link"])
             log(f"{cid}: posting time {key} UTC -> {it['info'].get('title', '')[:60]}")
         if items:
-            pend.write_text(json.dumps(items[per:], ensure_ascii=False, indent=1), encoding="utf-8")
-        else:
+            pend.write_text(json.dumps(rest, ensure_ascii=False, indent=1), encoding="utf-8")
+        if not ready:
             log(f"{cid}: posting time {key} UTC - nothing waiting")
         state[cid] = key
         changed = True
