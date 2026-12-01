@@ -1,0 +1,20 @@
+name: YouTube API test upload (manual)
+
+# Runs ONLY when started by hand (Actions tab -> this workflow -> Run workflow).
+# Uploads one test video as PRIVATE. Does not touch the normal posting queue.
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-api-python-client google-auth
+      - name: Test the YouTube API connection
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python maker/api_test_upload.py
