@@ -39,7 +39,7 @@ STYLE_PRESETS = {
         "font_size": 76,
         "text_color": "#F3E9D2",
         "highlight_color": "#E8C27A",
-        "subtitle_position": 70,
+        "subtitle_position": 75,
         "subtitle_anim": "fade",
         "darken": 0.12,
         "image_seconds": 6,

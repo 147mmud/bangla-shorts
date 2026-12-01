@@ -29,7 +29,7 @@ font: "Noto Sans Bengali"
 font_size: 82
 text_color: "#FFFFFF"
 highlight_color: "#FFD75E"            # colour of the top text
-subtitle_position: 62                 # % from top of the screen
+subtitle_position: 75                 # % from top of the screen (75 = lower part, still above YouTube's title/buttons)
 subtitle_max_chars: 40                # letters per subtitle line-group
 
 # Background: put photos/videos in the "backgrounds" folder.
