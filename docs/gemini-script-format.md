@@ -36,8 +36,9 @@ RULES
 - Keep sentences short (max 12 words). Every sentence ends with . ? ! or ।  - captions follow
   each word as it is spoken, so short sentences look best.
 - nafse: Bangla only. Ayat/hadith: give the Bangla meaning, then the source in brackets-free words
-  (e.g. "সূরা বাকারা, আয়াত ১৫৩"). No pictures of people's faces, no women; nature, mosques, light, sky,
-  Quran, prayer mat, lanterns only.
+  (e.g. "সূরা বাকারা, আয়াত ১৫৩"). Every picture must be Islamic and modest: people are allowed only
+  in Islamic dress (women in hijab/full modest covering, men in modest Islamic clothing), praying,
+  making dua, reading Quran, etc. Also good: mosques, light, sky, Quran, prayer mat, lanterns, nature.
 - tinytoon: simple words a 4-7 year old understands; friendly animal characters; one small lesson.
 - vistara: calm, deep, motivating; second person ("you"); one clear idea.
 - Picture prompts are always in English, describe a single still image, vertical 9:16.
