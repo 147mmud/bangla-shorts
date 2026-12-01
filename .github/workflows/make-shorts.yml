@@ -61,6 +61,13 @@ jobs:
           pip install -r requirements.txt
           pip install -U "yt-dlp[default]"
 
+      - name: Bangla word timing tool (MMS aligner)
+        if: steps.check.outputs.go == 'yes'
+        run: |
+          pip install uroman Unidecode nltk
+          pip install --no-deps "ctc-forced-aligner @ git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git" \
+            || echo "::warning::MMS aligner could not be installed - Bangla subtitles use the simple timing"
+
       - name: Make shorts one by one
         if: steps.check.outputs.go == 'yes'
         env:

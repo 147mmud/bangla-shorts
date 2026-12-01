@@ -21,4 +21,5 @@ Work branch: `captions-wip` (merged into main only after a GitHub test passes).
 - [x] #24 Flow clips: covered - Flow videos are finished by the same cloud code (same captions)
 - [x] #23 Gemini format: docs/gemini-script-format.md (user pastes it into the Gem)
 - [x] #21 editor: "✏️ লেখা" button in the claude.ai Shorts Studio artifact (fcc542b0...), writes edits/<tag>.json. Desktop copy of the page not updated yet (ask user where it is)
-- [ ] #26 Bangla timing - NEXT: try ctc-forced-aligner (MMS, knows Bangla) on a test branch; keep spread as fallback - #27 TRADE IT service (business, not code)
+- [x] #26 Bangla timing: MMS forced alignment (ctc-forced-aligner) for bn/ar/ur - tested on GitHub: 100% of words, real pauses. Spread stays as fallback.
+- [ ] #27 TRADE IT service - business step, not code (offer Bangla promo reels to clients)
