@@ -1,0 +1,27 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg"
+ ],
+ "prompts": [
+  "Foreground of dew-kissed green grass at dawn. In the middle ground, a pristine, elegant prayer rug is neatly spread. The background displays a glowing golden sunrise filtering soft morning light across the serene landscape, realistic, 8k.",
+  "Foreground closeup of polished wooden prayer beads. In the middle ground, a beautifully bound holy book rests upon soft fabric. The background features delicate, sunlit window curtains swaying in a peaceful, quiet room, warm atmospheric light.",
+  "Foreground shows a beautifully carved open wooden window frame. In the middle ground, fresh green tree branches frame the view. The background shines with a bright, clear morning sky illuminated by soft sunbeams, peaceful and photorealistic."
+ ],
+ "style": "Cinematic 8k photorealism with shallow depth of field. Recurring motifs: dark mahogany prayer beads, emerald-green silk prayer rug with subtle gold accents, and carved teakwood architecture. Color palette: soft dawn gold, rich emerald, warm amber, and cream. Lighting: tranquil golden hour sunrise, glowing volumetric sunbeams, and soft morning light creating a serene, peaceful spiritual ambiance., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, empty scene without any people, no humans, no men, no women, no children, no faces, no hands, no body parts, no silhouettes, no animals",
+ "seed": 70628,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  2
+ ],
+ "sentences": [
+  "কবরের প্রস্তুতি শুরু করতে বড় কোনো কিছুর দরকার নেই।",
+  "আজই পাঁচ ওয়াক্ত সালাতে মন দিয়ে দাঁড়ান, এটাই সবচেয়ে বড় শুরু।",
+  "একটুখানি আন্তরিকতা আর এক ওয়াক্তের মনোযোগ বদলে দিতে পারে পুরো জীবন।",
+  "আজকের ছোট্ট একটা পদক্ষেপই কালকের সবচেয়ে বড় সঞ্চয়।"
+ ],
+ "library": {}
+}
