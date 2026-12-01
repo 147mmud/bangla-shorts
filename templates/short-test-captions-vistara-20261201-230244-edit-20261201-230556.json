@@ -12,7 +12,7 @@
   "text_color": "#FFFFFF",
   "highlight_color": "#B9A6FF",
   "subtitle_position": 62,
-  "caption_mode": "kinetic"
+  "caption_mode": "karaoke"
  },
  "top_text": {
   "text": "Vistara Mind",
@@ -24,7 +24,7 @@
    "id": 1,
    "start": 0.3,
    "end": 2.22,
-   "text": "Your mind is a garden.",
+   "text": "Your mind is a GARDEN.",
    "words": [
     0,
     1,
@@ -44,7 +44,8 @@
     7,
     8,
     9
-   ]
+   ],
+   "color": "#FFD75E"
   },
   {
    "id": 3,
@@ -245,6 +246,9 @@
  "name": "test-captions-vistara",
  "channel": "vistara",
  "clean": "https://github.com/147mmud/bangla-shorts/releases/download/short-test-captions-vistara-20261201-230244/clean.mp4",
- "tag": "short-test-captions-vistara-20261201-230244",
- "link": "https://github.com/147mmud/bangla-shorts/releases/download/short-test-captions-vistara-20261201-230244/Your-Mind-Is-A-Garden.mp4"
+ "tag": "short-test-captions-vistara-20261201-230244-edit-20261201-230556",
+ "link": "https://github.com/147mmud/bangla-shorts/releases/download/short-test-captions-vistara-20261201-230244-edit-20261201-230556/Your-Mind-Is-A-Garden.mp4",
+ "versions": [
+  "https://github.com/147mmud/bangla-shorts/releases/download/short-test-captions-vistara-20261201-230244/Your-Mind-Is-A-Garden.mp4"
+ ]
 }
