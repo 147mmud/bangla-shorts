@@ -20,5 +20,5 @@ Work branch: `captions-wip` (merged into main only after a GitHub test passes).
 - [x] #25/#22 Vistara kinetic (tested on GitHub), Tiny Toon karaoke, Nafse sweep (checked locally)
 - [x] #24 Flow clips: covered - Flow videos are finished by the same cloud code (same captions)
 - [x] #23 Gemini format: docs/gemini-script-format.md (user pastes it into the Gem)
-- [ ] #21 editor in Shorts Studio - NEXT: snippet ready (editBtn/openEditor), add to the Shorts Studio page
-- [ ] #26 Bangla timing (needs a forced-alignment model, e.g. MMS) - #27 TRADE IT service (business, not code)
+- [x] #21 editor: "✏️ লেখা" button in the claude.ai Shorts Studio artifact (fcc542b0...), writes edits/<tag>.json. Desktop copy of the page not updated yet (ask user where it is)
+- [ ] #26 Bangla timing - NEXT: try ctc-forced-aligner (MMS, knows Bangla) on a test branch; keep spread as fallback - #27 TRADE IT service (business, not code)
