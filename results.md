@@ -44,3 +44,4 @@
 | 2026-11-28 03:34 | rm-nafse-20261127-160512-1.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-rm-nafse-20261127-160512-1-20261128-034350/Bismillahir-Ek-Ashchorjo-Oloukik-Borkot.mp4) | - |
 | 2026-11-28 03:43 | rm-nafse-20261127-160559-1.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-rm-nafse-20261127-160559-1-20261128-035141/Namaje-Tarahuro-Korchen-Na-To.mp4) | - |
 | 2026-11-28 03:57 | rm-nafse-20261127-160618-1.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-rm-nafse-20261127-160618-1-20261128-040532/Namaj-Chere-Dewa-Ki-Etoi-Sohoj.mp4) | - |
+| 2026-12-01 18:42 | ready-nafse-20261202-004209.txt (made on PC) | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-pc-ready-nafse-20261202-004209-20261201-184251/ready-nafse-20261202-004209.mp4) | - |
