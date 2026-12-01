@@ -12,9 +12,11 @@ Work branch: `captions-wip` (merged into main only after a GitHub test passes).
   - [x] maker/template.py: build() + to_ass() with modes line/karaoke/kinetic/sweep
   - [x] make_short.py: template drives the subtitles; same render also writes <name>.clean.mp4 (no text)
         and <name>.template.json
-  - [ ] run_queue.py: upload clean.mp4 + template.json into the same Release; save templates/<tag>.json
-  - [ ] maker/rerender.py + .github/workflows/rerender.yml: edits/<tag>.json -> new video from clean.mp4
-  - [ ] GitHub test on branch, then merge
+  - [x] run_queue.py: uploads clean.mp4 into the same Release; saves templates/<tag>.json
+  - [x] maker/rerender.py + .github/workflows/rerender.yml (tested locally)
+  - [x] config.yml: caption_mode per channel (nafse sweep, tinytoon karaoke, vistara kinetic); script can say `captions: ...`
+  - [ ] GitHub test on branch: scripts/test-captions-vistara.txt pushed (makes a video on branch captions-wip),
+        then push edits/<tag>.json to test rerender; then merge to main and delete the test script/results
 - [ ] #19 karaoke (mode exists in template.py; needs visual check + turning on per channel)
 - [ ] #25/#22 Vistara kinetic test, Tiny Toon karaoke, Nafse sweep
 - [ ] #24 Flow clips, #23 Gemini format, #21 editor, #26 Bangla timing, #27 TRADE IT service

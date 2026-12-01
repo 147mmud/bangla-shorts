@@ -1,0 +1,10 @@
+title: Your Mind Is a Garden | Vistara Mind #shorts
+channel: vistara
+channel_name: Vistara Mind
+language: en
+visuals: ai
+about: Motivation, mindset, self-improvement and life lessons
+tags: motivation, mindset, test
+description: Caption test (branch captions-wip, not for posting).
+---
+Your mind is a garden. Every thought you plant will grow. So choose your thoughts with care, and watch your whole life bloom.
