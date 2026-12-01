@@ -4,6 +4,7 @@ pyyaml
 numpy
 soundfile
 requests
+faster-whisper
 google-api-python-client
 google-auth
 pillow

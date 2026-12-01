@@ -423,20 +423,45 @@ def build_voice(tts, sentences, cfg, max_chars):
     gap = float(cfg.get("pause_seconds", 0.35))
     track = [np.zeros(int(SR * 0.3), dtype=np.float32)]
     t, cues, spans = 0.3, [], []
+    words, methods, ratios = [], [], []
     for i, s in enumerate(sentences, 1):
         log(f"Voice {i}/{len(sentences)}: {s[:50]}")
         a = tts.say(s)
         dur = len(a) / SR
         chunks = subtitle_chunks(s, max_chars)
-        total = sum(len(c) for c in chunks)
-        ct = t
-        for c in chunks:
-            d = dur * len(c) / total
-            cues.append((ct, ct + d, c))
-            ct += d
+        timed = None
+        try:  # when each word is spoken (Whisper) -> subtitles change exactly with the voice
+            import word_timing
+            sw, method, ratio = word_timing.sentence_words(a, SR, s, t, cfg)
+            for w in sw:
+                w["i"] = i - 1  # which sentence
+            words += sw
+            methods.append(method)
+            ratios.append(ratio)
+            timed = word_timing.chunk_cues(chunks, sw, t, t + dur)
+        except Exception as e:  # noqa: BLE001 - old timing below still works
+            log("Word timing skipped for this sentence:", str(e)[:150])
+        if timed:
+            cues += timed
+        else:
+            total = sum(len(c) for c in chunks)
+            ct = t
+            for c in chunks:
+                d = dur * len(c) / total
+                cues.append((ct, ct + d, c))
+                ct += d
         track += [a, np.zeros(int(SR * gap), dtype=np.float32)]
         spans.append((t, t + dur))
         t += dur + gap
+    build_voice.words = words
+    build_voice.timing = {
+        "method": "whisper" if "whisper" in methods else ("spread" if methods else "none"),
+        "matched": round(sum(ratios) / len(ratios), 2) if ratios else 0.0,
+        "model": str(cfg.get("word_timing_model", "small")) if "whisper" in methods else "",
+    }
+    if methods:
+        log(f"Word timing: {len(words)} words, method={build_voice.timing['method']}, "
+            f"script words recognised: {round(100 * build_voice.timing['matched'])}%")
     track.append(np.zeros(int(SR * 0.6), dtype=np.float32))
     audio = np.concatenate(track)
     peak = float(np.max(np.abs(audio))) or 1.0
@@ -1143,6 +1168,12 @@ def make_short(script_path: Path, cfg=None, out_dir: Path = None):
             except Exception as e:  # noqa: BLE001 - keep the channel's own tags
                 log("SEO tags skipped:", str(e)[:150])
         (out_dir / f"{name}.json").write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
+        words = getattr(build_voice, "words", None)
+        if words:  # when each word is spoken - for karaoke captions / the template editor later
+            info["_timing"] = {**getattr(build_voice, "timing", {}), "seconds": round(duration, 2),
+                               "language": cfg.get("language", "bn"), "sentences": sentences, "words": words}
+            (out_dir / f"{name}.words.json").write_text(
+                json.dumps(info["_timing"], ensure_ascii=False, indent=1), encoding="utf-8")
         log(f"DONE -> {final}  ({duration:.1f}s)")
         return final, info, getattr(tts, "new_voice_files", [])
     finally:

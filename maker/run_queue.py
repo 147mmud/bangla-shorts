@@ -20,7 +20,7 @@ def git(*args, check=True):
 
 
 def save_progress(message):
-    paths = [p for p in ("scripts", "voice", "results.md", "remake", "feeds", "flow-jobs", "flow-clips", "meta", "approve", "library") if (ROOT / p).exists()]
+    paths = [p for p in ("scripts", "voice", "results.md", "remake", "feeds", "flow-jobs", "flow-clips", "meta", "timings", "approve", "library") if (ROOT / p).exists()]
     git("add", "-A", *paths, check=False)
     if git("diff", "--cached", "--quiet", check=False).returncode == 0:
         return
@@ -174,6 +174,11 @@ def save_post_info(info, link):
     data = {k: info.get(k) for k in ("title", "description", "tags", "channel", "seconds") if k in info}
     data["link"] = link
     (d / f"{m.group(1)}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    if info.get("_timing"):  # when each word is spoken (for karaoke captions / the template editor)
+        td = ROOT / "timings"
+        td.mkdir(exist_ok=True)
+        (td / f"{m.group(1)}.json").write_text(
+            json.dumps({**info["_timing"], "link": link}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def add_result(line):
