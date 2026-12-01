@@ -1,0 +1,27 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg"
+ ],
+ "prompts": [
+  "Foreground water droplets falling on a calm pond surface, middle tranquil water reflecting light, background soft overcast sky, cinematic nature view, no humans, no animals",
+  "Foreground glowing golden lit lantern, middle open book on a wooden stand, background serene mosque interior with grand domes, warm ambient lighting, no humans, no animals",
+  "Foreground gentle rays of early morning sunlight, middle lush green valley with rolling hills, background bright expansive horizon, peaceful landscape, no humans, no animals"
+ ],
+ "style": "Art style: Cinematic, peaceful nature and sacred architecture. Palette: Warm amber, deep forest green, soft sky blue, and golden hour lighting. Recurring elements: Glowing lanterns, open books, tranquil water, and lush landscapes. Strict constraints: Zero humans, zero faces, zero animals, and zero Arabic calligraphy., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, empty scene without any people, no humans, no men, no women, no children, no faces, no hands, no body parts, no silhouettes, no animals",
+ "seed": 4981,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  2
+ ],
+ "sentences": [
+  "আপনার শ্বাস নেওয়ার আগেই যিনি রহমত পাঠান, তিনি আপনাকে ভুলবেন কীভাবে?",
+  "আর-রহমান ও আর-রহীম—দুটো নামেই লুকিয়ে আছে অসীম কোমলতা।",
+  "একটিতে সবার জন্য সর্বব্যাপী দয়া, অন্যটিতে বান্দার প্রতি বিশেষ ভালোবাসা।",
+  "এই নামের ছায়ায় এলে ক্লান্ত হৃদয় মুহূর্তেই শান্ত হয়।"
+ ],
+ "library": {}
+}
