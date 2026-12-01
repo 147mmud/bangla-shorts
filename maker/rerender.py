@@ -38,7 +38,11 @@ def download(url, dest):
 def swap_link(old, new):
     """The waiting posting line and the saved post info point to the new video."""
     n = 0
-    for p in list((ROOT / "feeds" / "pending").glob("*.json")) + list((ROOT / "meta").glob("*.json")):
+    files = list((ROOT / "feeds" / "pending").glob("*.json")) + list((ROOT / "meta").glob("*.json"))
+    files += [ROOT / "results.md"]  # Shorts Studio's download button shows the new video
+    for p in files:
+        if not p.exists():
+            continue
         t = p.read_text(encoding="utf-8")
         if old in t:
             p.write_text(t.replace(old, new), encoding="utf-8")
@@ -84,9 +88,12 @@ def redo(edit_path: Path):
             n = swap_link(old_link, new_link)
             log("Posting line updated" if n else "Not in the posting line (already posted or hand upload)")
         history = list(base.get("versions", [])) + ([old_link] if old_link else [])
-        tpl.update({"tag": tag, "clean": clean, "link": new_link or old_link, "versions": history})
+        new_tag = new_link.split("/releases/download/")[1].split("/")[0] if new_link else tag
+        tpl.update({"tag": new_tag, "clean": clean, "link": new_link or old_link, "versions": history})
         saved.parent.mkdir(exist_ok=True)
-        template.save(tpl, saved)
+        template.save(tpl, saved.with_name(f"{new_tag}.json"))  # the next edit finds it by the new link
+        if new_tag != tag and saved.exists():
+            saved.unlink()
         edit_path.unlink()
         log("DONE ->", new_link or out.name)
         return new_link
@@ -99,18 +106,15 @@ def main():
     if not edits:
         log("No edits waiting")
         return
-    with open(ROOT / "results.md", "a", encoding="utf-8") as res:
-        for e in edits:
-            when = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
-            try:
-                link = redo(e)
-                res.write(f"| {when} | text edit: {e.stem} | [download]({link}) | - |\n")
-            except Exception as ex:  # noqa: BLE001 - keep going with the other edits
-                log("FAILED", e.name, ex)
-                fail = ROOT / "edits" / "failed"
-                fail.mkdir(parents=True, exist_ok=True)
-                (fail / f"{e.stem}.error.txt").write_text(str(ex), encoding="utf-8")
-                e.rename(fail / e.name)
+    for e in edits:
+        try:
+            redo(e)
+        except Exception as ex:  # noqa: BLE001 - keep going with the other edits
+            log("FAILED", e.name, ex)
+            fail = ROOT / "edits" / "failed"
+            fail.mkdir(parents=True, exist_ok=True)
+            (fail / f"{e.stem}.error.txt").write_text(str(ex), encoding="utf-8")
+            e.rename(fail / e.name)
 
 
 if __name__ == "__main__":
