@@ -1,0 +1,27 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg"
+ ],
+ "prompts": [
+  "Foreground: Sharp weathered desert rocks. Middle: Vast rolling sand dunes under a heat haze. Background: A blindingly bright sun low on the horizon, casting long shadows across the arid landscape.",
+  "Foreground: A towering, intricately carved stone minaret. Middle: A peaceful, empty mosque courtyard with polished marble floors. Background: A breathtaking golden twilight sky with soft orange and purple clouds.",
+  "Foreground: A wide, expansive clear blue sky. Middle: A lush, vibrant green meadow swaying in the breeze. Background: Soft, ethereal morning light filtering through a gentle mist on the horizon."
+ ],
+ "style": "Cinematic photorealism with a spiritual, contemplative atmosphere. Palette: warm ochre, deep gold, emerald green, and celestial blue. Lighting: Dramatic transitions from harsh desert sun to soft twilight and ethereal morning mist. Textures: Weathered sandstone and polished white marble. Focus on light, shadow, and architectural serenity. No living beings or calligraphy., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, empty scene without any people, no humans, no men, no women, no children, no faces, no hands, no body parts, no silhouettes, no animals",
+ "seed": 41548,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  2
+ ],
+ "sentences": [
+  "সব হারিয়েও যাঁরা ঈমান ছাড়েননি, তাঁদের দৃঢ়তা আজও পথ দেখায়।",
+  "সাহাবাদের কাছে ঈমান ছিল জীবনের চেয়েও প্রিয়।",
+  "কঠিন পরীক্ষায় পড়েও তাঁরা সত্যের পথ থেকে সরে দাঁড়াননি।",
+  "তাঁদের অটুট বিশ্বাস শেখায়, বিপদে কীভাবে স্থির থাকতে হয়।"
+ ],
+ "library": {}
+}
