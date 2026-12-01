@@ -34,3 +34,4 @@ for model in ("small",):
                 "Final: " + " ".join(f"{w['w']}[{w['s']:.2f}-{w['e']:.2f}]" for w in words), ""]
 Path(ROOT / "word-timing-test" / "results.md").write_text("\n".join(out), encoding="utf-8")
 print("\n".join(out))
+# rerun

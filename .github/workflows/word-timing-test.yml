@@ -14,7 +14,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: |
-          sudo apt-get install -y -q ffmpeg
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
           pip install faster-whisper soundfile numpy edge-tts
           python word-timing-test/run_test.py
           git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
