@@ -51,7 +51,8 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: omnivoice-model-v1
+          key: omnivoice-whisper-v2
+          restore-keys: omnivoice-model-v1
 
       - name: Install Python packages
         if: steps.check.outputs.go == 'yes'
