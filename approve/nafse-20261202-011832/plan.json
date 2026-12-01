@@ -1,0 +1,27 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg"
+ ],
+ "prompts": [
+  "Foreground features a serene nocturnal desert, middle ground holds twinkling stars scattered across the vast firmament, background reveals a silent, endless horizon under the dark night sky.",
+  "Foreground displays an ornate glowing lantern, middle ground showcases a folded prayer rug beside an open holy book, background highlights the soft illuminated silhouette of a silent mosque dome.",
+  "Foreground captures the first golden light of dawn, middle ground presents a tranquil green meadow glistening with morning dew, background displays a clear, vast morning sky."
+ ],
+ "style": "Cinematic visual style with no humans or animals. Art style: serene, realistic documentary. Palette: deep indigo, midnight blue, warm gold, and emerald green. Lighting: ethereal moonlight, soft lantern glow, and gentle dawn illumination. Recurring elements: ornate brass lanterns, woven prayer rugs, open unscribed holy books, minimalist architecture, and vast natural landscapes under expansive skies., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, empty scene without any people, no humans, no men, no women, no children, no faces, no hands, no body parts, no silhouettes, no animals",
+ "seed": 26500,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  2
+ ],
+ "sentences": [
+  "সাহাবাদের কাছে সালাত ও ইবাদত ছিল ক্লান্তি দূর করার আশ্রয়।",
+  "তাঁরা ইবাদতকে বোঝা নয়, বরং পরম ভালোবাসা মনে করতেন।",
+  "কারণ তাঁরা রবকে চিনেছিলেন, আর চিনলে ভালোবাসা আপনাআপনি জন্মায়।",
+  "ইবাদত তখনই মিষ্টি লাগে, যখন হৃদয়ে ভালোবাসা জাগে।"
+ ],
+ "library": {}
+}
