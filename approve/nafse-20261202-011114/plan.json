@@ -1,0 +1,27 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg"
+ ],
+ "prompts": [
+  "Foreground heavy crystal raindrops on glass, middle dark arched wooden window frame, background vast moody grey sky with thick storm clouds, cinematic lighting, serene atmosphere.",
+  "Foreground intricate woven prayer mat and open book on wooden stand, middle warm golden glow from a brass lantern, background peaceful dimly lit room with stone walls, spiritual ambiance.",
+  "Foreground brilliant golden dawn light reflecting on a marble courtyard, middle vast calm morning sky, background soft wispy clouds drifting behind a distant elegant mosque silhouette, ethereal atmosphere."
+ ],
+ "style": "Cinematic realism, moody and spiritual. Palette: charcoal, deep teal, and warm amber. Lighting: soft diffusion and golden hour glow. Recurring elements: dark aged wood, polished marble, and brass lanterns. No humans or animals. Focus on architectural textures, atmospheric weather, and symbolic objects like prayer mats and books for a consistent, serene filmic aesthetic., high quality illustration, sharp focus, rich detail, beautiful lighting, masterpiece, empty scene without any people, no humans, no men, no women, no children, no faces, no hands, no body parts, no silhouettes, no animals",
+ "seed": 77208,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  2
+ ],
+ "sentences": [
+  "চারপাশে মানুষ থাকলেও ভেতরে অদ্ভুত শূন্যতা লাগে?",
+  "একাকীত্ব তখনই বোঝা হয়, যখন আমরা রবকে ভুলে যাই।",
+  "নির্জনতাকে ভয় না পেয়ে সেখানে সিজদায় মাথা রাখুন।",
+  "যিনি সব সময় শুনছেন, তাঁর সাথে কথা বললে একাকীত্ব থাকে না।"
+ ],
+ "library": {}
+}
