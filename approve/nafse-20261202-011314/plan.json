@@ -1,0 +1,27 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg"
+ ],
+ "prompts": [
+  "Foreground thick morning mist rolling over dew. Middle long shadows of towering trees. Background soft golden morning light filtering through a hazy, ethereal sky. No people, no animals.",
+  "Foreground an open book with intricate patterns. Middle a carved wooden book stand on a prayer rug. Background a large arched window with warm, glowing sunlight streaming through. No text, no people.",
+  "Foreground the edge of a calm, crystal-clear lake. Middle lush green grass and vibrant wildflowers. Background a bright, clear blue sky with soft white clouds. No humans, no animals."
+ ],
+ "style": "Style: Cinematic ethereal realism. Palette: Warm amber, emerald green, soft azure. Lighting: Volumetric 'God rays' and diffused morning mist. Recurring elements: Dark mahogany carved stands, cream pages with gold-leaf edges, and arched stone architecture. Focus on high-contrast textures of nature and light to evoke spiritual serenity. No humans or animals; only nature, water, and sacred spaces., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, empty scene without any people, no humans, no men, no women, no children, no faces, no hands, no body parts, no silhouettes, no animals",
+ "seed": 94218,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  2
+ ],
+ "sentences": [
+  "মন ভারী হয়ে থাকলে ছোট্ট একটা বদল আনুন।",
+  "ইস্তিগফার আর তাসবিহে ঠোঁট ভেজান, ধীরে ধীরে বুক হালকা হবে।",
+  "অভিযোগের বদলে একটুখানি দোয়া খুলতে পারে বন্ধ জানালার কপাট।",
+  "নিজের যত্ন নিন, আর রবের ওপর ভরসা রাখুন।"
+ ],
+ "library": {}
+}
