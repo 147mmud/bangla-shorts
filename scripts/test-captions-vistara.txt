@@ -8,3 +8,4 @@ tags: motivation, mindset, test
 description: Caption test (branch captions-wip, not for posting).
 ---
 Your mind is a garden. Every thought you plant will grow. So choose your thoughts with care, and watch your whole life bloom.
+
