@@ -1,0 +1,27 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg"
+ ],
+ "prompts": [
+  "Foreground: Rippling slow-moving river water. Middle: Ancient arched stone bridge. Background: Soft pastel evening sky with fading golden sunlight. Peaceful atmosphere, cinematic lighting, high resolution, no people.",
+  "Foreground: Glowing ornate brass lantern casting warm light. Middle: Open book on a polished wooden stand. Background: Quiet room with soft shadows and elegant arched windows. Peaceful atmosphere, cinematic lighting, no humans.",
+  "Foreground: Detailed tip of a tall white marble minaret. Middle: Vast clear blue sky. Background: Fluffy white clouds drifting slowly. Serene architectural photography, bright daylight, high resolution, no animals."
+ ],
+ "style": "Photorealistic 8k cinematic film style with warm pastel tones, deep teal shadows, and soft volumetric golden sunlight. Features timeless Islamic architectural motifs: smooth white marble minarets, ancient weathered stone arches, polished dark wood, and ornate brass lanterns. Environments emphasize serene natural water, vast skies, and quiet interior sanctuaries. Strictly no humans or animals., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, empty scene without any people, no humans, no men, no women, no children, no faces, no hands, no body parts, no silhouettes, no animals",
+ "seed": 74085,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  2
+ ],
+ "sentences": [
+  "দুনিয়াকে একদম ছেড়ে দেওয়া নয়, দুনিয়াকে হৃদয়ে বসানোই বিপদ।",
+  "হাতে কাজ রাখুন, কিন্তু অন্তর রাখুন আখিরাতের দিকে।",
+  "কাজের ব্যস্ততায় যেন আল্লাহর স্মরণ মুছে না যায়।",
+  "দুনিয়ার পরিশ্রম হোক আখিরাতের পাথেয়, তবেই মিলবে প্রকৃত প্রশান্তি।"
+ ],
+ "library": {}
+}
