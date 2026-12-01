@@ -15,6 +15,8 @@ Settings (config.yml, optional):
     word_timing_model: small     # tiny / base / small / medium (bigger = better but slower)
     word_timing_skip: [bn, ar, ur]   # languages where Whisper is not used (tested 2 Dec 2026:
                                      # Whisper 'small' does not understand Bangla - it heard nonsense)
+    word_timing_align: true          # for those languages: MMS forced alignment (ctc-forced-aligner),
+                                     # which lines the KNOWN script up with the voice (tested: works for Bangla)
 A sentence where Whisper recognised under 40% of the script's words is treated as not understood
 and gets the simple spread instead.
 """
@@ -24,6 +26,10 @@ import unicodedata
 import numpy as np
 
 _MODEL = {"name": None, "model": None, "failed": False}
+_ALIGN = {"model": None, "tok": None, "failed": False}
+ISO3 = {"bn": "ben", "ar": "ara", "ur": "urd", "hi": "hin", "ne": "nep", "ta": "tam", "te": "tel", "mr": "mar",
+        "gu": "guj", "pa": "pan", "en": "eng", "es": "spa", "fr": "fra", "de": "deu", "it": "ita", "pt": "por",
+        "id": "ind", "ms": "msa", "tr": "tur", "ru": "rus", "ko": "kor"}
 NO_SPACE_LANGS = {"ja", "zh"}
 SKIP_DEFAULT = ["bn", "ar", "ur"]
 MIN_MATCH = 0.4
@@ -96,6 +102,29 @@ def _model(cfg):
         log("Whisper not available, using the simple spread:", str(e)[:200])
         _MODEL["failed"] = True
         return None
+
+
+def aligned_words(audio, sr, text, lang):
+    """MMS forced alignment: the script's own words with their times. [(word, start, end)] or None."""
+    if _ALIGN["failed"]:
+        return None
+    try:
+        import torch
+        import ctc_forced_aligner as cfa
+        if _ALIGN["model"] is None:
+            log("Loading the MMS aligner (first run downloads it, about a minute)")
+            _ALIGN["model"], _ALIGN["tok"] = cfa.load_alignment_model("cpu", dtype=torch.float32)
+    except Exception as e:  # noqa: BLE001
+        log("MMS aligner not available, using the simple spread:", str(e)[:200])
+        _ALIGN["failed"] = True
+        return None
+    wave = torch.from_numpy(_resample_16k(audio, sr))
+    em, stride = cfa.generate_emissions(_ALIGN["model"], wave, batch_size=4)
+    toks, txt = cfa.preprocess_text(text, romanize=True, language=ISO3.get(lang, "eng"))
+    seg, scores, blank = cfa.get_alignments(em, toks, _ALIGN["tok"])
+    spans = cfa.get_spans(toks, seg, blank)
+    res = cfa.postprocess_results(txt, spans, stride, scores)
+    return [(str(w["text"]), float(w["start"]), float(w["end"])) for w in res if str(w.get("text", "")).strip()]
 
 
 def heard_words(model, audio, sr, text, lang):
@@ -191,6 +220,18 @@ def sentence_words(audio, sr, text, offset, cfg):
                         times, method = None, "spread"
             except Exception as e:  # noqa: BLE001
                 log("Whisper failed on a sentence, using the simple spread:", str(e)[:200])
+    if times is None and lang in skip and cfg.get("word_timing_align", True) and lang not in NO_SPACE_LANGS:
+        try:
+            got = aligned_words(audio, sr, text, lang)
+            if got:
+                times, exact = match(tokens, got, v0, v1)
+                ratio = exact / len(tokens)
+                method = "mms"
+                if ratio < 0.6:  # the aligner's words did not line up with the script
+                    times, method = None, "spread"
+        except Exception as e:  # noqa: BLE001
+            log("MMS alignment failed on a sentence, using the simple spread:", str(e)[:200])
+            times, method = None, "spread"
     if times is None:
         times = spread(tokens, v0, v1)
     times = tidy(times, v0, v1)

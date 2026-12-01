@@ -459,9 +459,10 @@ def build_voice(tts, sentences, cfg, max_chars):
         t += dur + gap
     build_voice.words = words
     build_voice.timing = {
-        "method": "whisper" if "whisper" in methods else ("spread" if methods else "none"),
+        "method": "whisper" if "whisper" in methods else ("mms" if "mms" in methods else ("spread" if methods else "none")),
         "matched": round(sum(ratios) / len(ratios), 2) if ratios else 0.0,
-        "model": str(cfg.get("word_timing_model", "small")) if "whisper" in methods else "",
+        "model": (str(cfg.get("word_timing_model", "small")) if "whisper" in methods
+                  else "mms-300m-forced-aligner" if "mms" in methods else ""),
     }
     if methods:
         log(f"Word timing: {len(words)} words, method={build_voice.timing['method']}, "
