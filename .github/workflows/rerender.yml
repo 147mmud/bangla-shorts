@@ -1,0 +1,39 @@
+name: Change a video's text (template edit)
+
+# Shorts Studio (or you) puts an edited template in edits/<video-tag>.json.
+# Only the text is drawn again on the video's clean copy - no new voice or pictures.
+on:
+  push:
+    paths: ["edits/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rerender
+  cancel-in-progress: false
+
+jobs:
+  redraw:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Video tools and fonts
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-noto-core fonts-noto-cjk
+      - name: Draw the new text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python maker/rerender.py
+      - name: Save
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A edits templates feeds meta results.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Video text changed [skip ci]"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase --autostash; done
+          exit 1

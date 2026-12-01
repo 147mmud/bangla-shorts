@@ -144,6 +144,10 @@ def resolve_settings(cfg, meta):
     if "font" in preset:  # cinematic: serif version of this language's font
         preset["font"] = SERIF.get(out["font"], out["font"])
     out = {**out, **preset, **(cfg.get(style) or {}), **(ch.get(style) or {})}
+    # caption look chosen per script ("captions: karaoke"), else the channel's caption_mode
+    cm = str(meta.get("captions", "")).strip().lower()
+    if cm in ("line", "karaoke", "kinetic", "sweep"):
+        out["caption_mode"] = cm
     out["_style"] = style
     return out, cid
 

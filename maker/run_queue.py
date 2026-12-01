@@ -20,7 +20,7 @@ def git(*args, check=True):
 
 
 def save_progress(message):
-    paths = [p for p in ("scripts", "voice", "results.md", "remake", "feeds", "flow-jobs", "flow-clips", "meta", "timings", "approve", "library") if (ROOT / p).exists()]
+    paths = [p for p in ("scripts", "voice", "results.md", "remake", "feeds", "flow-jobs", "flow-clips", "meta", "templates", "edits", "approve", "library") if (ROOT / p).exists()]
     git("add", "-A", *paths, check=False)
     if git("diff", "--cached", "--quiet", check=False).returncode == 0:
         return
@@ -106,6 +106,18 @@ def publish_release(video: Path, info: dict):
         log("Release upload failed:", r.stderr[-500:])
         return ""
     repo = os.environ.get("GITHUB_REPOSITORY", "")
+    clean = video.with_name(f"{video.stem}.clean.mp4")
+    if info.get("_template") and clean.exists():
+        # the same video without text, so the text can be changed later (maker/rerender.py)
+        tmpd = Path(tempfile.mkdtemp())
+        shutil.copy2(clean, tmpd / "clean.mp4")
+        r2 = subprocess.run(["gh", "release", "upload", tag, str(tmpd / "clean.mp4")],
+                            cwd=ROOT, capture_output=True, text=True)
+        shutil.rmtree(tmpd, ignore_errors=True)
+        if r2.returncode == 0:
+            info["_template"]["clean"] = f"https://github.com/{repo}/releases/download/{tag}/clean.mp4"
+        else:
+            log("Clean copy upload failed (text can't be re-drawn for this one):", r2.stderr[-300:])
     return f"https://github.com/{repo}/releases/download/{tag}/{name}"
 
 
@@ -174,11 +186,11 @@ def save_post_info(info, link):
     data = {k: info.get(k) for k in ("title", "description", "tags", "channel", "seconds") if k in info}
     data["link"] = link
     (d / f"{m.group(1)}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    if info.get("_timing"):  # when each word is spoken (for karaoke captions / the template editor)
-        td = ROOT / "timings"
+    if info.get("_template"):  # editable text template (+ word timings) -> templates/<tag>.json
+        td = ROOT / "templates"
         td.mkdir(exist_ok=True)
-        (td / f"{m.group(1)}.json").write_text(
-            json.dumps({**info["_timing"], "link": link}, ensure_ascii=False, indent=1), encoding="utf-8")
+        tpl = {**info["_template"], "tag": m.group(1), "link": link}
+        (td / f"{m.group(1)}.json").write_text(json.dumps(tpl, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def add_result(line):

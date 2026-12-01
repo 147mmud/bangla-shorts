@@ -73,6 +73,7 @@ channels:
     post_times_utc: ["12:00", "13:30", "15:00"]
     # Pictures are made first and wait for your OK in Shorts Studio; the video is made only after you approve
     approve_images: true
+    caption_mode: sweep     # ayat/hadith line fills with colour while spoken
   tinytoon:
     name: "Tiny Toon Tales"
     youtube_channel_id: UCkfkeIcxNbY60fs6JrpXZ1w
@@ -80,6 +81,7 @@ channels:
     voice_style: "female, young adult, high pitch"
     background_colors: ["#ff9a3c", "#7b5cff"]
     highlight_color: "#FFE066"
+    caption_mode: karaoke   # the word being read lights up (helps kids follow)
     default_tags: ["kids stories", "bedtime stories", "cartoon", "shorts"]
     default_description: "#shorts #kidsstories #bedtimestories"
     # One good 3D video a day (quality, not quantity). Not auto-posted: you upload it yourself
@@ -91,9 +93,16 @@ channels:
     voice_style: "male, young adult, moderate pitch"
     background_colors: ["#120d2b", "#3a2a7a"]
     highlight_color: "#B9A6FF"
+    caption_mode: kinetic   # words appear one by one as spoken
     default_tags: ["motivation", "mindset", "shorts"]
     default_description: "#shorts #motivation"
     # Not auto-posted: you upload Vistara videos yourself from Shorts Studio (download button).
+
+# ---------- CAPTIONS ----------
+# caption_mode (per channel above, or "captions: ..." in a script):
+#   line = one piece at a time | karaoke = spoken word lights up | kinetic = words appear one by one
+#   sweep = colour fills the line while spoken
+caption_mode: line
 
 # ---------- QUEUE ----------
 max_per_run: 5            # how many scripts to make in one go (the rest wait for the next run)
