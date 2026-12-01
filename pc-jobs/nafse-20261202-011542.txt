@@ -1,0 +1,25 @@
+title: সাহাবাদের ঈমানের দৃঢ়তা: এক অটল বিশ্বাসের গল্প #shorts
+channel: nafse
+channel_name: নফসে মুতমাইন্নাহ
+language: bn
+colors: #0b1d3a, #1e4f8a
+highlight: #ffd75e
+style: cinematic
+voice_engine: omnivoice
+maker: openmontage
+visuals: ai
+my_images: same:library/nafse/087.jpg | same:library/nafse/002.jpg | same:library/nafse/104.jpg
+my_rest: ai
+about: বাংলা ইসলামিক শর্টস: ঈমান, ধৈর্য, তওবা, নামাজ, আখলাক ও হৃদয় নরম করা উপদেশ
+tags: youtubeshorts ,foryou,viralvideo,vlog,reels,short,quran,love,new
+description: সাহাবাদের ঈমানের দৃঢ়তা: এক অটল বিশ্বাসের গল্প
+---
+[img: সামনে শক্ত পাথরের খণ্ড, মাঝে মরুভূমির বালি, পেছনে উজ্জ্বল সূর্যের আলো — ক্যামেরা: pan left — ইফেক্ট: ভাসমান ধুলোকণা]
+সব হারিয়েও যাঁরা ঈমান ছাড়েননি, তাঁদের দৃঢ়তা আজও পথ দেখায়।
+সাহাবাদের কাছে ঈমান ছিল জীবনের চেয়েও প্রিয়।
+
+[img: সামনে উঁচু মিনার, মাঝে শান্ত প্রাঙ্গণ, পেছনে সোনালি গোধূলি — ক্যামেরা: zoom in — ইফেক্ট: আলোর রশ্মি]
+কঠিন পরীক্ষায় পড়েও তাঁরা সত্যের পথ থেকে সরে দাঁড়াননি।
+
+[img: সামনে বিস্তৃত আকাশ, মাঝে সবুজ মাঠ, পেছনে নরম আলো — ক্যামেরা: zoom out — ইফেক্ট: মেঘ সরে যাওয়া]
+তাঁদের অটুট বিশ্বাস শেখায়, বিপদে কীভাবে স্থির থাকতে হয়।
