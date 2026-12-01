@@ -1,0 +1,24 @@
+# Captions / template work - progress (for resuming)
+
+Plan order (from the "শর্টস স্টুডিও – কাজের লিস্ট" sheet, rows #18-27):
+#18 -> #20 -> #19 -> #25 (+#22 Vistara) -> #22 Tiny Toon/Nafse -> #24 -> #23 -> #21 -> #26 -> #27
+
+Work branch: `captions-wip` (merged into main only after a GitHub test passes).
+
+## Status
+- [x] #18 word timing - on main since 2 Dec 2026 (maker/word_timing.py). Whisper for English;
+      Bangla/Arabic/Urdu use the length-based spread (Whisper 'small' could not understand Bangla).
+- [x] #20 JSON template - on main since 2 Dec 2026 (tested on branch: video + text edit both worked)
+  - [x] maker/template.py: build() + to_ass() with modes line/karaoke/kinetic/sweep
+  - [x] make_short.py: template drives the subtitles; same render also writes <name>.clean.mp4 (no text)
+        and <name>.template.json
+  - [x] run_queue.py: uploads clean.mp4 into the same Release; saves templates/<tag>.json
+  - [x] maker/rerender.py + .github/workflows/rerender.yml (tested locally)
+  - [x] config.yml: caption_mode per channel (nafse sweep, tinytoon karaoke, vistara kinetic); script can say `captions: ...`
+  - [x] GitHub test on branch captions-wip: Vistara kinetic video (Whisper 100%) + text edit (karaoke, typo, colour) OK
+- [x] #19 karaoke - on (Tiny Toon). Checked on Bangla + English renders.
+- [x] #25/#22 Vistara kinetic (tested on GitHub), Tiny Toon karaoke, Nafse sweep (checked locally)
+- [x] #24 Flow clips: covered - Flow videos are finished by the same cloud code (same captions)
+- [x] #23 Gemini format: docs/gemini-script-format.md (user pastes it into the Gem)
+- [ ] #21 editor in Shorts Studio - NEXT: snippet ready (editBtn/openEditor), add to the Shorts Studio page
+- [ ] #26 Bangla timing (needs a forced-alignment model, e.g. MMS) - #27 TRADE IT service (business, not code)

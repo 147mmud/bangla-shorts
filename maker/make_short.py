@@ -144,6 +144,10 @@ def resolve_settings(cfg, meta):
     if "font" in preset:  # cinematic: serif version of this language's font
         preset["font"] = SERIF.get(out["font"], out["font"])
     out = {**out, **preset, **(cfg.get(style) or {}), **(ch.get(style) or {})}
+    # caption look chosen per script ("captions: karaoke"), else the channel's caption_mode
+    cm = str(meta.get("captions", "")).strip().lower()
+    if cm in ("line", "karaoke", "kinetic", "sweep"):
+        out["caption_mode"] = cm
     out["_style"] = style
     return out, cid
 
@@ -1063,7 +1067,15 @@ def make_short(script_path: Path, cfg=None, out_dir: Path = None):
 
         top = meta.get("top_text", cfg.get("channel_name", "")) or ""
         top = top.replace("{", "(").replace("}", ")")
-        write_ass(tmp / "subs.ass", cues, cfg, top)
+        tpl = None
+        try:  # editable template: all on-screen text in one JSON (maker/template.py)
+            import template
+            tpl = template.build(cues, getattr(build_voice, "words", []), sentences, cfg, top, duration)
+            template.to_ass(tpl, tmp / "subs.ass")
+        except Exception as e:  # noqa: BLE001 - old subtitles still work
+            log("Template skipped, using plain subtitles:", str(e)[:200])
+            tpl = None
+            write_ass(tmp / "subs.ass", cues, cfg, top)
         query = meta.get("background", cfg.get("pexels_query", ""))
         visuals = str(meta.get("visuals") or cfg.get("visuals", "")).lower()
         picks = []
@@ -1115,8 +1127,14 @@ def make_short(script_path: Path, cfg=None, out_dir: Path = None):
                      f"drawbox=x=0:y=ih-{bars}:w=iw:h={bars}:color=black:t=fill,")
         fade = (f",fade=t=in:st=0:d=0.8,fade=t=out:st={max(0, duration-1.0):.2f}:d=1.0"
                 if cfg.get("film_look") else "")
-        vf = (f"[0:v]format=rgb24,colorchannelmixer=rr={k}:gg={k}:bb={k},{look}"
-              f"ass=subs.ass:fontsdir={ROOT/'fonts'}{fade},format=yuv420p[v]")
+        clean = out_dir / f"{name}.clean.mp4" if tpl else None
+        if clean:  # same picture without the text -> the text can be changed later without remaking
+            vf = (f"[0:v]format=rgb24,colorchannelmixer=rr={k}:gg={k}:bb={k},{look}split[base][cl];"
+                  f"[base]ass=subs.ass:fontsdir={ROOT/'fonts'}{fade},format=yuv420p[v];"
+                  f"[cl]null{fade},format=yuv420p[vc]")
+        else:
+            vf = (f"[0:v]format=rgb24,colorchannelmixer=rr={k}:gg={k}:bb={k},{look}"
+                  f"ass=subs.ass:fontsdir={ROOT/'fonts'}{fade},format=yuv420p[v]")
         amb = cfg.get("_bg_audio")
         if music and vol > 0:
             cmd += ["-stream_loop", "-1", "-i", str(random.choice(music))]
@@ -1130,10 +1148,18 @@ def make_short(script_path: Path, cfg=None, out_dir: Path = None):
         else:
             af = "[1:a]anull[a]"
         final = out_dir / f"{name}.mp4"
-        cmd += ["-filter_complex", f"{vf};{af}", "-map", "[v]", "-map", "[a]", "-t", f"{duration:.2f}",
+        a_out = "[a]"
+        if clean:
+            af += ";[a]asplit=2[af][ac]"
+            a_out = "[af]"
+        cmd += ["-filter_complex", f"{vf};{af}", "-map", "[v]", "-map", a_out, "-t", f"{duration:.2f}",
                 "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "14M", "-bufsize", "28M",
                 "-pix_fmt", "yuv420p", "-r", str(FPS),
                 "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final.resolve())]
+        if clean:
+            cmd += ["-map", "[vc]", "-map", "[ac]", "-t", f"{duration:.2f}", "-c:v", "libx264", "-preset", "medium",
+                    "-crf", "16", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k",
+                    "-ar", "48000", "-movflags", "+faststart", str(clean.resolve())]
         log("Rendering final video...")
         run(cmd, cwd=tmp)
 
@@ -1168,12 +1194,12 @@ def make_short(script_path: Path, cfg=None, out_dir: Path = None):
             except Exception as e:  # noqa: BLE001 - keep the channel's own tags
                 log("SEO tags skipped:", str(e)[:150])
         (out_dir / f"{name}.json").write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
-        words = getattr(build_voice, "words", None)
-        if words:  # when each word is spoken - for karaoke captions / the template editor later
-            info["_timing"] = {**getattr(build_voice, "timing", {}), "seconds": round(duration, 2),
-                               "language": cfg.get("language", "bn"), "sentences": sentences, "words": words}
-            (out_dir / f"{name}.words.json").write_text(
-                json.dumps(info["_timing"], ensure_ascii=False, indent=1), encoding="utf-8")
+        if tpl:  # editable template + when each word is spoken (for re-drawing the text later)
+            tpl["timing"] = getattr(build_voice, "timing", {})
+            tpl["name"], tpl["channel"] = name, cid
+            info["_template"] = tpl
+            (out_dir / f"{name}.template.json").write_text(
+                json.dumps(tpl, ensure_ascii=False, indent=1), encoding="utf-8")
         log(f"DONE -> {final}  ({duration:.1f}s)")
         return final, info, getattr(tts, "new_voice_files", [])
     finally:

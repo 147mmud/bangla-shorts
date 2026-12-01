@@ -19,7 +19,6 @@ A sentence where Whisper recognised under 40% of the script's words is treated a
 and gets the simple spread instead.
 """
 import difflib
-import re
 import unicodedata
 
 import numpy as np

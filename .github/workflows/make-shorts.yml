@@ -16,7 +16,7 @@ permissions:
 
 # Only one run at a time -> scripts are made strictly one by one
 concurrency:
-  group: shorts-queue
+  group: ${{ github.ref_name == 'main' && 'shorts-queue' || format('shorts-queue-{0}', github.ref_name) }}
   cancel-in-progress: false
 
 jobs:
