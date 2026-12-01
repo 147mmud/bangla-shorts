@@ -1,0 +1,27 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg"
+ ],
+ "prompts": [
+  "Foreground of detailed golden wheat ears gently swaying, stretching into an expansive open plain in the midground, with warm radiant sunlight and glowing atmospheric haze across the distant horizon in the background, cinematic natural lighting.",
+  "Foreground of a majestic mosque archway bathed in morning light, midground polished serene marble courtyard floor with delicate reflections, background tranquil soft shadows falling gently through empty classical colonnades, serene Islamic architecture.",
+  "Foreground of soft gentle dawn light touching dew-kissed riverside stones, midground crystal-clear calm flowing stream of water, background glowing vibrant morning sky with radiant pastel clouds, serene tranquil nature landscape."
+ ],
+ "style": "Art style: Cinematic, peaceful Islamic aesthetic. Palette: Warm golds, serene whites, soft pastels, and earthy naturals. Lighting: Radiant morning sunlight, glowing atmospheric haze, and soft dawn glows. No humans, faces, or animals. Focus strictly on tranquil nature landscapes, serene Islamic architecture, polished marble, flowing streams, and glowing horizons for a consistent spiritual tone., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, empty scene without any people, no humans, no men, no women, no children, no faces, no hands, no body parts, no silhouettes, no animals",
+ "seed": 46763,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  2
+ ],
+ "sentences": [
+  "নিজের প্রয়োজন রেখেও অন্যকে দিয়ে দেওয়ার নামই ত্যাগ।",
+  "সাহাবাদের দানশীলতা ছিল নিঃস্বার্থ ভালোবাসার এক উজ্জ্বল দৃষ্টান্ত।",
+  "অল্প থাকা সত্ত্বেও তাঁরা ভাইয়ের কষ্টে এগিয়ে যেতেন সবার আগে।",
+  "দেওয়ার মাঝে যে আনন্দ লুকিয়ে আছে, সাহাবারা তা হৃদয় দিয়ে বুঝেছিলেন।"
+ ],
+ "library": {}
+}
