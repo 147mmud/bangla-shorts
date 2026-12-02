@@ -9,15 +9,15 @@
  "style": {
   "font": "Noto Serif Bengali",
   "font_size": 76,
-  "text_color": "#F3E9D2",
-  "highlight_color": "#E8C27A",
-  "subtitle_position": 75,
+  "text_color": "#f3e9d2",
+  "highlight_color": "#e8c27a",
+  "subtitle_position": 87,
   "subtitle_anim": "fade",
   "caption_mode": "sweep"
  },
  "top_text": {
   "text": "নফসে মুতমাইন্নাহ",
-  "color": "#E8C27A",
+  "color": "#e8c27a",
   "size": 57
  },
  "cues": [
@@ -355,12 +355,15 @@
  ],
  "timing": {
   "method": "mms",
-  "matched": 1.0,
+  "matched": 1,
   "model": "mms-300m-forced-aligner"
  },
  "name": "nafse-20261202-011637",
  "channel": "nafse",
  "clean": "https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-011637-20261202-122826/clean.mp4",
- "tag": "short-nafse-20261202-011637-20261202-122826",
- "link": "https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-011637-20261202-122826/Sahabader-Nissartho-Dan-O-Tyager-Sikkha.mp4"
+ "tag": "short-nafse-20261202-011637-20261202-122826-edit-20261202-190536",
+ "link": "https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-011637-20261202-122826-edit-20261202-190536/Sahabader-Nissartho-Dan-O-Tyager-Sikkha.mp4",
+ "versions": [
+  "https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-011637-20261202-122826/Sahabader-Nissartho-Dan-O-Tyager-Sikkha.mp4"
+ ]
 }
