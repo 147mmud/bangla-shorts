@@ -6,7 +6,6 @@ colors: #0b1d3a, #1e4f8a
 highlight: #ffd75e
 style: normal
 voice_engine: omnivoice
-maker: flow
 visuals: ai
 my_images: same:library/nafse/027.jpg | same:library/nafse/042.jpg | same:library/nafse/043.jpg | same:library/nafse/106.jpg
 my_rest: ai
