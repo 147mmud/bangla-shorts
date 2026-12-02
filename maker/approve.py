@@ -39,7 +39,7 @@ def main():
             if hint:
                 try:  # your note (maybe in Bangla) -> English for the picture AI
                     prompt = ai_tools.llm([{"role": "user", "content":
-                        "Rewrite this AI image prompt following the change request. " + ai_tools._channel_rules({"about": "islam"} if "no humans" in plan.get("style", "") else {}) +
+                        "Rewrite this AI image prompt following the change request. " + ai_tools._channel_rules({"about": "islam"} if ("no humans" in plan.get("style", "") or "Islamic and modest" in plan.get("style", "")) else {}) +
                         "Reply with the new English prompt only (max 45 words).\n\nPrompt: " + prompt +
                         "\nChange request: " + hint}], temperature=0.4).strip().strip('"') or prompt
                 except Exception as e:  # noqa: BLE001
