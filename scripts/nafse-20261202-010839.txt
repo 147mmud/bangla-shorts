@@ -1,0 +1,26 @@
+title: আস-সালাম’: শান্তির উৎসের কাছে চাওয়ার অনুভূতি #shorts
+channel: nafse
+channel_name: নফসে মুতমাইন্নাহ
+language: bn
+colors: #0b1d3a, #1e4f8a
+highlight: #ffd75e
+style: normal
+voice_engine: omnivoice
+maker: openmontage
+visuals: ai
+my_images: same:library/nafse/090.jpg | same:library/nafse/103.jpg | same:library/nafse/048.jpg
+my_rest: ai
+about: বাংলা ইসলামিক শর্টস: ঈমান, ধৈর্য, তওবা, নামাজ, আখলাক ও হৃদয় নরম করা উপদেশ
+tags: youtubeshorts ,foryou,viralvideo,vlog,reels,short,quran,love,new
+description: আস-সালাম’: শান্তির উৎসের কাছে চাওয়ার অনুভূতি
+approved_images: approve/nafse-20261202-010839
+---
+[img: সামনে হালকা কুয়াশাচ্ছন্ন পথ, মাঝে শান্ত গাছের সারি, পেছনে ভোরের নরম আলো — ক্যামেরা: pan left — ইফেক্ট: কুয়াশা ভেসে যাওয়া]
+অশান্ত মনে একটুখানি শান্তি খুঁজছেন?
+আস-সালাম—তিনিই শান্তির মূল উৎস, যার কাছে মেলে নির্ভেজাল স্বস্তি।
+
+[img: সামনে তাসবিহ ও জায়নামাজ, মাঝে উষ্ণ আলোর লণ্ঠন, পেছনে নীরব মসজিদের আঙিনা — ক্যামেরা: zoom in — ইফেক্ট: ভাসমান ধুলোকণা]
+বাইরের দুনিয়ায় যতই ঝড় উঠুক, তাঁর কাছে চাইলে ভেতরটা জুড়ায়।
+
+[img: সামনে শান্ত ঝরনার জল, মাঝে সবুজ পাথর, পেছনে সোনালি সকালের আলো — ক্যামেরা: zoom out — ইফেক্ট: আলোর রশ্মি]
+আস-সালামের কাছে শান্তি চান, হৃদয় ভরে উঠবে প্রশান্তিতে।
