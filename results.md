@@ -51,3 +51,4 @@
 | 2026-12-02 10:54 | nafse-20261202-005917.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-005917-20261202-110239/Koborer-Thikana-Mone-Rakhle-Duniyar-Lobh-Nibhe-Jay.mp4) | - |
 | 2026-12-02 11:05 | nafse-20261202-010316.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-010316-20261202-111952/Duniya-O-Akhirater-Bhashamyo-Kibhabe-Rakhben.mp4) | - |
 | 2026-12-02 11:20 | nafse-20261202-010452.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-010452-20261202-113332/Ar-Rahman-O-Ar-Rahim-Oshim-Rohmoter-Chayay-Proshanti.mp4) | - |
+| 2026-12-02 11:34 | nafse-20261202-010627.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-010627-20261202-114252/Al-Wakil-Jar-Opor-Bhorsa-Korle-Bhoy-Thake-Na.mp4) | - |
