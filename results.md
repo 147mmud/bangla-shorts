@@ -50,3 +50,4 @@
 | 2026-12-02 09:21 | ready-nafse-20261202-152027.txt (made on PC) | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-pc-ready-nafse-20261202-152027-20261202-092112/ready-nafse-20261202-152027.mp4) | - |
 | 2026-12-02 10:54 | nafse-20261202-005917.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-005917-20261202-110239/Koborer-Thikana-Mone-Rakhle-Duniyar-Lobh-Nibhe-Jay.mp4) | - |
 | 2026-12-02 11:05 | nafse-20261202-010316.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-010316-20261202-111952/Duniya-O-Akhirater-Bhashamyo-Kibhabe-Rakhben.mp4) | - |
+| 2026-12-02 11:20 | nafse-20261202-010452.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-010452-20261202-113332/Ar-Rahman-O-Ar-Rahim-Oshim-Rohmoter-Chayay-Proshanti.mp4) | - |
