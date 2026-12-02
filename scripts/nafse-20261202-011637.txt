@@ -1,0 +1,26 @@
+title: সাহাবাদের নিঃস্বার্থ দান ও ত্যাগের শিক্ষা #shorts
+channel: nafse
+channel_name: নফসে মুতমাইন্নাহ
+language: bn
+colors: #0b1d3a, #1e4f8a
+highlight: #ffd75e
+style: cinematic
+voice_engine: omnivoice
+maker: openmontage
+visuals: ai
+my_images: same:library/nafse/043.jpg | same:library/nafse/069.jpg | same:library/nafse/059.jpg
+my_rest: ai
+about: বাংলা ইসলামিক শর্টস: ঈমান, ধৈর্য, তওবা, নামাজ, আখলাক ও হৃদয় নরম করা উপদেশ
+tags: youtubeshorts ,foryou,viralvideo,vlog,reels,short,quran,love,new
+description: সাহাবাদের নিঃস্বার্থ দান ও ত্যাগের শিক্ষা
+approved_images: approve/nafse-20261202-011637
+---
+[img: সামনে সোনালি গমের শীষ, মাঝে উন্মুক্ত প্রান্তর, পেছনে উষ্ণ সূর্যালোক — ক্যামেরা: pan right — ইফেক্ট: আলোর রশ্মি]
+নিজের প্রয়োজন রেখেও অন্যকে দিয়ে দেওয়ার নামই ত্যাগ।
+সাহাবাদের দানশীলতা ছিল নিঃস্বার্থ ভালোবাসার এক উজ্জ্বল দৃষ্টান্ত।
+
+[img: সামনে আলোয় ভরা মসজিদের খিলান, মাঝে শান্ত মেঝে, পেছনে নরম ছায়া — ক্যামেরা: zoom in — ইফেক্ট: ভাসমান ধুলোকণা]
+অল্প থাকা সত্ত্বেও তাঁরা ভাইয়ের কষ্টে এগিয়ে যেতেন সবার আগে।
+
+[img: সামনে ভোরের স্নিগ্ধ আলো, মাঝে শান্ত জলধারা, পেছনে উজ্জ্বল আকাশ — ক্যামেরা: zoom out — ইফেক্ট: পানির ঢেউ]
+দেওয়ার মাঝে যে আনন্দ লুকিয়ে আছে, সাহাবারা তা হৃদয় দিয়ে বুঝেছিলেন।
