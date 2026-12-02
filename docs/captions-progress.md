@@ -23,3 +23,8 @@ Work branch: `captions-wip` (merged into main only after a GitHub test passes).
 - [x] #21 editor: "✏️ লেখা" button in the claude.ai Shorts Studio artifact (fcc542b0...), writes edits/<tag>.json. Desktop copy of the page not updated yet (ask user where it is)
 - [x] #26 Bangla timing: MMS forced alignment (ctc-forced-aligner) for bn/ar/ur - tested on GitHub: 100% of words, real pauses. Spread stays as fallback.
 - [ ] #27 TRADE IT service - business step, not code (offer Bangla promo reels to clients)
+
+## 2 Dec 2026 - Nafse picture rule changed (user)
+Islamic images only; people allowed in modest Islamic dress (women in hijab). Done in: maker/ai_tools.py,
+maker/make_short.py (NO_PEOPLE), docs/flow-agent.md, docs/gemini-script-format.md, claude.ai Shorts Studio.
+PENDING: Desktop\Claude outputs\shorts-studio.html (PC was offline) - same 2 lines (picker prompt + rules).
