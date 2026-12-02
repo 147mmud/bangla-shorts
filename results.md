@@ -48,3 +48,4 @@
 | 2026-12-01 22:42 | nafse-20261202-011832.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-011832-20261201-225312/Sahabader-Hridoye-Ibadoter-Bhalobasha-Kibhabe-Jonmalo.mp4) | - |
 | 2026-12-01 23:01 | nafse-20261202-010201.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-010201-20261201-231309/Koborer-Prostuti-Aji-Shuru-Korar-Ekti-Shohoj-Kaj.mp4) | - |
 | 2026-12-02 09:21 | ready-nafse-20261202-152027.txt (made on PC) | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-pc-ready-nafse-20261202-152027-20261202-092112/ready-nafse-20261202-152027.mp4) | - |
+| 2026-12-02 10:54 | nafse-20261202-005917.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-005917-20261202-110239/Koborer-Thikana-Mone-Rakhle-Duniyar-Lobh-Nibhe-Jay.mp4) | - |
