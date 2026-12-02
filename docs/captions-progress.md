@@ -28,3 +28,11 @@ Work branch: `captions-wip` (merged into main only after a GitHub test passes).
 Islamic images only; people allowed in modest Islamic dress (women in hijab). Done in: maker/ai_tools.py,
 maker/make_short.py (NO_PEOPLE), docs/flow-agent.md, docs/gemini-script-format.md, claude.ai Shorts Studio.
 Desktop\Claude outputs\shorts-studio.html updated too (2 Dec).
+
+## GIF support (started 2 Dec 2026, branch gif-support)
+- [x] maker: media_kind() sniffs GIF/clip by first bytes; own pictures, approval pictures (approve/<name>/sNN.gif)
+      and my_images accept .gif (and short .mp4/.webm clips); GIF loops for its whole scene, fills 1080x1920.
+      "like" mode on a GIF = used as it is. Tested locally (new short + approval flow).
+- [x] Shorts Studio (desktop + claude.ai): GIF uploaded as it is (no JPEG conversion), drag & drop
+      onto "নিজের ছবি" box and onto each approval card
+- [x] GitHub test on branch gif-support: 2 GIFs (one saved as .jpg) moved in the video - merged to main 2 Dec

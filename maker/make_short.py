@@ -29,6 +29,8 @@ W, H, FPS, SR = 1080, 1920, 30, 24000
 VOICE_DIR = ROOT / "voice"
 IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 VID_EXT = {".mp4", ".mov", ".webm", ".mkv"}
+GIF_EXT = {".gif"}
+MOVING_EXT = GIF_EXT | VID_EXT  # your own moving pictures (GIF / short clip) for a scene
 AUD_EXT = {".mp3", ".wav", ".m4a", ".ogg"}
 # Look presets. A script picks one with "style: cinematic" (default: normal).
 # Any value can be overridden in config.yml under a "cinematic:" block.
@@ -596,13 +598,31 @@ def make_background(duration, cfg, tmp, query, cid=""):
     return out
 
 
+def media_kind(path):
+    """'gif', 'video' or 'image' - by the file's first bytes (a GIF may be saved under a .jpg name)."""
+    try:
+        with open(path, "rb") as fh:
+            head = fh.read(12)
+    except OSError:
+        return "image"
+    if head[:4] == b"GIF8":
+        return "gif"
+    if head[4:8] == b"ftyp" or head[:4] == b"\x1aE\xdf\xa3":  # mp4/mov or webm/mkv
+        return "video"
+    return "image"
+
+
+def is_moving(path):
+    return bool(path) and media_kind(path) in ("gif", "video")
+
+
 def own_image(prompt):
     """A scene marker "[img: file: remake/inbox/x.jpg]" uses YOUR picture from the repository."""
     p = prompt.strip()
     if not p.lower().startswith("file:"):
         return None
     f = (ROOT / p.split(":", 1)[1].strip()).resolve()
-    if str(f).startswith(str(ROOT.resolve())) and f.is_file() and f.suffix.lower() in IMG_EXT:
+    if str(f).startswith(str(ROOT.resolve())) and f.is_file() and f.suffix.lower() in IMG_EXT | MOVING_EXT:
         return f
     return None
 
@@ -620,7 +640,9 @@ def parse_my_images(value):
             out.append(("ai", None))
             continue
         f = (ROOT / rel.strip()).resolve()
-        if str(f).startswith(str(ROOT.resolve())) and f.is_file() and f.suffix.lower() in IMG_EXT:
+        if str(f).startswith(str(ROOT.resolve())) and f.is_file() and f.suffix.lower() in IMG_EXT | MOVING_EXT:
+            if mode.lower() == "like" and is_moving(f):
+                mode = "same"  # a GIF / clip is used as it is (the AI makes still pictures only)
             out.append((mode.lower(), f))
         else:
             log("Your picture was not found:", rel.strip())
@@ -819,11 +841,24 @@ def animate_shots(shots, images, duration, tmp):
     enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", "-r", str(FPS), "-an"]
     big_w, big_h = W * 2, H * 2  # work at 2x size so slow zooms/pans stay smooth (no shaking)
     clips, durs, last_ok = [], [], next(v for v in images.values() if v)
+    scene_t0 = {}
     for j, (k, i, a, b) in enumerate(shots):
         src = images.get((k, i)) or last_ok
         last_ok = src
         d = (b - a) + (T if j < len(shots) - 1 else 0)
         frames = max(3, int(round(d * FPS)))
+        scene_t0.setdefault(k, a)
+        kind = media_kind(src)
+        if kind in ("gif", "video"):  # your GIF / clip: plays (looping) for the whole scene, filling the screen
+            clip = tmp / f"aiseg{j:03d}.mp4"
+            inp = (["-ignore_loop", "0", "-f", "gif"] if kind == "gif" else ["-stream_loop", "-1"]) + ["-i", str(src)]
+            run(["ffmpeg", "-y", "-loglevel", "error", *inp, "-ss", f"{max(0.0, a - scene_t0[k]):.3f}",
+                 "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
+                        f"fps={FPS},unsharp=5:5:0.5:5:5:0.0",
+                 "-frames:v", str(frames), *enc, str(clip)])
+            clips.append(clip)
+            durs.append(frames / FPS)
+            continue
         p = f"(on/{frames - 1})"
         ease = f"(0.5-0.5*cos(PI*{p}))"  # slow start, slow end
         mv = MOVES[j % len(MOVES)]
@@ -982,7 +1017,11 @@ def preview_images(name, sentences, scene_idx, scene_list, cfg, mine):
         if not own and lib[k]:
             own = lib[k]
             from_lib[f.name] = lib[k].name
-        if own:
+        if own and is_moving(own):  # GIF / clip: keep it moving, as it is
+            f = f.with_suffix(Path(own).suffix.lower() if Path(own).suffix.lower() in MOVING_EXT else ".gif")
+            shutil.copy2(own, f)
+            log(f"{'Library' if f.name in from_lib else 'Your'} moving picture for scene {k + 1}: {Path(own).name}")
+        elif own:
             from PIL import Image
             Image.open(own).convert("RGB").save(f, "JPEG", quality=90)
             log(f"{'Library' if f.name in from_lib else 'Your'} picture for scene {k + 1}: {Path(own).name}")
