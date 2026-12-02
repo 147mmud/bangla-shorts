@@ -27,4 +27,4 @@ Work branch: `captions-wip` (merged into main only after a GitHub test passes).
 ## 2 Dec 2026 - Nafse picture rule changed (user)
 Islamic images only; people allowed in modest Islamic dress (women in hijab). Done in: maker/ai_tools.py,
 maker/make_short.py (NO_PEOPLE), docs/flow-agent.md, docs/gemini-script-format.md, claude.ai Shorts Studio.
-PENDING: Desktop\Claude outputs\shorts-studio.html (PC was offline) - same 2 lines (picker prompt + rules).
+Desktop\Claude outputs\shorts-studio.html updated too (2 Dec).
