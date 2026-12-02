@@ -891,8 +891,9 @@ class NeedsApproval(Exception):
     """The pictures are made and wait for your OK in Shorts Studio (approve/<name>/)."""
 
 
-NO_PEOPLE = ("empty scene without any people, no humans, no men, no women, no children, no faces, "
-             "no hands, no body parts, no silhouettes, no animals")
+# Nafse (Islamic) rule: people only in modest Islamic dress (women in hijab), never immodest
+NO_PEOPLE = ("Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, "
+             "any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals")
 
 
 def _camera_free(p):
@@ -928,7 +929,7 @@ def english_prompts(prompts, cfg):
 
 def is_islamic(cfg):
     import ai_tools
-    return "NO humans" in ai_tools._channel_rules(cfg)
+    return "Islamic channel" in ai_tools._channel_rules(cfg)
 
 
 def preview_images(name, sentences, scene_idx, scene_list, cfg, mine):

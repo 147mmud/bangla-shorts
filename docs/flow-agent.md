@@ -28,7 +28,7 @@ A job is `key: value` lines, then `---`, then the body:
 Channel rules (never break):
 | channel | style line | rules |
 |---|---|---|
-| nafse | `Photorealistic cinematic nature footage, soft golden light, gentle slow motion` | **No people, no faces, no hands, no animals.** Mosques, domes, minarets, prayer mat with window light, Quran on a wooden stand (closed, no readable text), lanterns, candles, sky, clouds, sunrise, rain on glass, calm water, desert dunes, flowers, trees. Peaceful, respectful. |
+| nafse | `Photorealistic cinematic nature footage, soft golden light, gentle slow motion` | **Islamic and modest only:** people allowed only in modest Islamic dress (women in hijab, hair/arms/body fully covered, loose clothing; men in modest Islamic clothing), e.g. praying, making dua, reading Quran. No revealing or tight clothes, no animals. Also: mosques, domes, minarets, prayer mat with window light, Quran on a wooden stand (closed, no readable text), lanterns, candles, sky, clouds, sunrise, rain on glass, calm water, desert dunes, flowers, trees. Peaceful, respectful. |
 | tinytoon | `Pixar-style 3D animation, bright soft colors, child-friendly` | ONE cute recurring character per video (describe it the same way in every prompt, e.g. "a small fluffy white bunny with big blue eyes and a red scarf"). Gentle, happy, safe for ages 3–8. No scary scenes. |
 | vistara | `Cinematic photorealistic, moody soft light, shallow depth of field` | Calm, smart, self-improvement mood. People only from behind or as silhouettes. |
 

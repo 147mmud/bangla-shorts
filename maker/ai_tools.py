@@ -329,8 +329,12 @@ def quality_words(cfg):
 def _channel_rules(cfg):
     txt = (str(cfg.get("about", "")) + " " + str(cfg.get("channel_name", ""))).lower()
     if any(w in txt for w in ("islam", "ইসলাম", "quran", "কুরআন", "dua", "দোয়া", "নামাজ", "salah")):
-        return ("This is an Islamic channel: show NO humans, NO faces and NO animals; use mosques, "
-                "calligraphy-free architecture, nature, sky, light, desert, water, lanterns, books. ")
+        return ("This is an Islamic channel: every picture must be Islamic and modest. People are allowed ONLY in "
+                "modest Islamic dress: women in hijab with fully covered hair, arms and body in loose clothing; "
+                "men in modest Islamic clothing (e.g. thobe/panjabi, cap). Good subjects: praying, making dua, "
+                "reading the Quran, tasbih in hand, mosques, calligraphy-free architecture, nature, sky, light, "
+                "desert, water, lanterns, books. Never revealing or tight clothing, no uncovered hair on women, "
+                "no romance, no animals. ")
     if any(w in txt for w in ("kid", "child", "cartoon", "bedtime")):
         return "This is a children's channel: cute, colourful, friendly 3D cartoon style, nothing scary. "
     return ""
