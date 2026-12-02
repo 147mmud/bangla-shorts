@@ -57,3 +57,4 @@
 | 2026-12-02 12:10 | nafse-20261202-011314.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-011314-20261202-121502/Mon-Kharap-Ba-Ekakitte-Bhugle-Ki-Korben.mp4) | - |
 | 2026-12-02 12:15 | nafse-20261202-011424.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-011424-20261202-121912/Allar-Rohmot-Theke-Nishash-Na-Howar-Qurani-Barta.mp4) | - |
 | 2026-12-02 12:19 | nafse-20261202-011542.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-011542-20261202-122352/Sahabader-Imaner-Drirhota-Ek-Otol-Bishwaser-Golpo.mp4) | - |
+| 2026-12-02 12:24 | nafse-20261202-011637.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-011637-20261202-122826/Sahabader-Nissartho-Dan-O-Tyager-Sikkha.mp4) | - |
