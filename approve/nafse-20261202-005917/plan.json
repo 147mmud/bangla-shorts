@@ -1,0 +1,29 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.jpg"
+ ],
+ "prompts": [
+  "Foreground of crisp golden dry leaves scattered on the ground, middle ground of a serene calm lake reflecting warm tones, background of a glowing setting sun casting golden light across a peaceful horizon. Cinematic, high detail.",
+  "Foreground featuring autumn fallen dry leaves, middle ground of still mirror-like lake water, background showing a breathtaking golden sunset filling the sky with warm light. Tranquil, contemplative mood, realistic nature photography.",
+  "Foreground of an open Quran on a rehal wooden stand with Islamic prayer beads, middle ground illuminated by a warm glowing lantern, background featuring a quiet, elegant mosque veranda at twilight. Peaceful, spiritual atmosphere.",
+  "Foreground of a clear calm stream flowing gently, middle ground of a vibrant green grassy field, background of a vast open sky filled with soft bright daylight and gentle clouds. Peaceful natural landscape, highly detailed."
+ ],
+ "style": "Cinematic realistic photography with a serene, contemplative Islamic aesthetic. Palette features rich autumn gold, warm amber, twilight blue, and soft emerald green. Lighting relies on glowing golden hour sunbeams, soft daylight, and warm lantern light creating spiritual depth. Focuses on peaceful natural landscapes, tranquil waters, elegant mosque verandas, and illuminated Qurans on carved wooden stands., high quality illustration, sharp focus, rich detail, beautiful lighting, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 98020,
+ "scene_idx": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "sentences": [
+  "যে জিনিস একদিন ছেড়ে যেতে হবে, তার পেছনে এত দৌড় কেন?",
+  "মৃত্যুর স্মরণ হৃদয়কে হালকা করে, অপ্রয়োজনীয় লোভ নিভিয়ে দেয়।",
+  "সব কিছু নিজের করে রাখার নেশা তখনই থামে, যখন মনে পড়ে আমরা কেবল পথিক।",
+  "স্থায়ী ঠিকানার কথা ভাবলে ক্ষণিকের লোভ নিজেই ছোট হয়ে আসে।"
+ ],
+ "library": {}
+}
