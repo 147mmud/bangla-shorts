@@ -1,0 +1,11 @@
+title: GIF test | Vistara Mind #shorts
+channel: vistara
+channel_name: Vistara Mind
+language: en
+visuals: ai
+my_images: same:remake/inbox/test-gif-scene1.gif | same:remake/inbox/test-gif-scene2.jpg
+my_rest: ai
+about: Motivation, mindset, self-improvement and life lessons
+description: GIF test (branch gif-support only, not for posting).
+---
+When your heart is heavy, where do you turn? Every silent tear is seen. Let your pain become a quiet light. Keep going, you are not alone.
