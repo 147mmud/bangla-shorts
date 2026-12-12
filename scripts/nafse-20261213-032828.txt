@@ -11,6 +11,7 @@ about: বাংলা ইসলামিক শর্টস: ঈমান, ধ�
 style: normal
 tags: gratitude and patience, shukr and sabr, believer's affair is good, alhamdulillah, islamic shorts, contentment in islam, bangla islamic video, hadith reminder, শুকরিয়া, সবর, ইসলামিক শর্টস
 description: যা পেয়েছি তার জন্য শুকরিয়া, যা পাইনি তার জন্য সবর। এই দুই গুণেই মুমিনের জীবনের সবকিছু কল্যাণে পরিণত হয়। #শুকরিয়া #সবর #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #Gratitude #Patience
+my_images: ai | ai | ai | same:library/nafse/119.jpg
 ---
 [img: সামনে রোদ আর বৃষ্টি একসাথে পড়ছে এমন মাঠ, মাঝে রংধনু, পেছনে মেঘলা আর নীল আকাশ — ক্যামেরা: zoom in — ইফেক্ট: বৃষ্টি পড়া]
 সুখ এলেও লাভ, দুঃখ এলেও লাভ।

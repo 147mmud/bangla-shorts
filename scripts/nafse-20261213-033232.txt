@@ -11,6 +11,7 @@ about: বাংলা ইসলামিক শর্টস: ঈমান, ধ�
 style: normal
 tags: hard heart cure, soften the heart, visit graves, remember death, dhikr, islamic shorts, heart purification, bangla islamic video, অন্তরের কঠোরতা, অন্তর নরম করার আমল, ইসলামিক শর্টস
 description: নামাজে মন বসে না, কুরআন শুনেও চোখ ভেজে না? অন্তরের কঠোরতা দূর করার তিনটি সহজ আমল। #অন্তরেরকঠোরতা #আত্মশুদ্ধি #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #SoftenTheHeart #Dhikr
+my_images: ai | ai | ai | same:library/nafse/122.jpg
 ---
 [img: সামনে শুকনো ফাটা মাটি, মাঝে মরে যাওয়া ঘাস, পেছনে রোদে পোড়া আকাশ — ক্যামেরা: zoom in — ইফেক্ট: ভাসমান ধুলোকণা]
 নামাজে মন বসে না, কুরআনেও চোখ ভেজে না?

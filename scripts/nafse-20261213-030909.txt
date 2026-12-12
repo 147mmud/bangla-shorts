@@ -11,6 +11,7 @@ about: বাংলা ইসলামিক শর্টস: ঈমান, ধ�
 style: cinematic
 tags: intention in islam, niyyah, actions are judged by intentions, sincerity islam, islamic shorts, everyday worship, bangla islamic video, hadith reminder, নিয়ত, ইখলাস, ইসলামিক শর্টস
 description: নিয়ত ঠিক থাকলে খাওয়া, কাজ করা, পরিবারের জন্য খরচ করাও সওয়াবের কাজ হয়ে যায়। জেনে নিন নিয়তের অসাধারণ শক্তি। #নিয়ত #ইখলাস #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #Niyyah #Sincerity
+my_images: ai | ai | same:library/nafse/121.jpg
 ---
 [img: সামনে পাশাপাশি দুটি একই রকম মাটির প্রদীপ, একটি জ্বলছে, একটি নিভে আছে, মাঝে কাঠের টেবিল, পেছনে সন্ধ্যার আলো — ক্যামেরা: zoom in — ইফেক্ট: মোমবাতির আলো কাঁপা]
 দুইজন একই কাজ করল।

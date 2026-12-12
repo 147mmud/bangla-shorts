@@ -11,6 +11,7 @@ about: বাংলা ইসলামিক শর্টস: ঈমান, ধ�
 style: cinematic
 tags: purpose of life islam, why are we here, meaning of life, worship allah, life is a test, islamic shorts, bangla islamic video, islamic reminder, জীবনের উদ্দেশ্য, দুনিয়া, ইসলামিক শর্টস
 description: পড়াশোনা, চাকরি, সংসার, এসবই কি জীবনের সব? কুরআন সহজ ভাষায় বলে দিয়েছে আমাদের আসল উদ্দেশ্য। #জীবনেরউদ্দেশ্য #দুনিয়া #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #PurposeOfLife #IslamicReminder
+my_images: ai | ai | same:library/nafse/121.jpg
 ---
 [img: সামনে মহাকাশে ঘূর্ণায়মান তারকারাজি, মাঝে নীল পৃথিবী, পেছনে গভীর অন্ধকার — ক্যামেরা: zoom in — ইফেক্ট: তারা ঝিকমিক]
 এত বড় মহাবিশ্বে আমরা কেন?

@@ -9,9 +9,9 @@ visuals: ai
 my_rest: ai
 about: বাংলা ইসলামিক শর্টস: ঈমান, ধৈর্য, তওবা, নামাজ, আখলাক ও হৃদয় নরম করা উপদেশ
 style: cinematic
-my_images: same:library/nafse/110.jpg
 tags: nafs al mutmainnah, peaceful soul, inner peace islam, dhikr brings peace, surah fajr, islamic shorts, tranquility, bangla islamic video, নফসে মুতমাইন্নাহ, প্রশান্ত আত্মা, ইসলামিক শর্টস
 description: আমাদের চ্যানেলের নাম যে আয়াত থেকে, সেই নফসে মুতমাইন্নাহ, প্রশান্ত আত্মা। জেনে নিন সব অবস্থায় শান্ত থাকার আসল চাবিকাঠি। #নফসেমুতমাইন্নাহ #প্রশান্তি #জিকির #ইসলামিকশর্টস #InnerPeace #PeacefulSoul
+my_images: same:library/nafse/110.jpg | ai | ai | same:library/nafse/120.jpg
 ---
 [img: সামনে নদীর পাশে পাথরের ওপর তাসবিহ, মাঝে বয়ে চলা পানি, পেছনে সবুজ পাহাড়ে সূর্যোদয় — ক্যামেরা: zoom in — ইফেক্ট: পানির ঢেউ]
 সবকিছু হারিয়েও কেউ কেউ শান্ত থাকে।
