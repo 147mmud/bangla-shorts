@@ -1,0 +1,49 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.jpg",
+  "s05.jpg",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "In the foreground, a small glowing brass lantern rests on a wooden bedside table; in the middle ground, a neatly folded Islamic prayer mat; in the background, an arched window reveals a serene, deep blue twilight night sky.",
+  "Foreground captures clear water droplets trickling from an antique brass jug; middle ground reveals a rustic carved stone ablution area; background features softly blurred, majestic Islamic mosque arches under warm, gentle illumination.",
+  "Foreground features a closed Quran resting on an intricately carved wooden rehal; middle ground shows draped soft, elegant sheets; background reveals luminous silver moonlight streaming softly through an open arched window into the room.",
+  "Foreground displays fresh raindrops clinging to a glass window; middle ground holds a gently flickering, dim lantern; background showcases a grand, softly illuminated mosque minaret standing tall through the misty night.",
+  "In the foreground, brilliant twinkling stars sparkle brightly; in the middle ground, a grand mosque dome rests serenely beneath a glowing crescent moon; in the background, a vast, velvety midnight-blue sky stretches into infinity.",
+  "Foreground highlights an ornate prayer rug kissed by the first golden rays of dawn; middle ground shows flowing, translucent window curtains; background reveals the vibrant, radiant glow of the rising sun breaking over the horizon."
+ ],
+ "style": "Cinematic photorealism with a serene, contemplative mood. Palette blends deep midnight navy, warm antique brass, rustic stone, and soft dawn gold. Chiaroscuro lighting with gentle lantern glows, raindrops, and celestial moonlight. Authentic Islamic architecture with elegant arches and carved wood. Any figures strictly feature modest Islamic attire: flowing thobes, prayer caps, or complete hijabs., high quality illustration, sharp focus, rich detail, beautiful lighting, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 13431,
+ "scene_idx": [
+  0,
+  1,
+  1,
+  2,
+  2,
+  3,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "আজ রাতে ঘুমের আগে তিনটি সুন্নাহ করবেন?",
+  "প্রথমে অজু করে নিন।",
+  "তারপর ডান কাতে শুয়ে পড়ুন, যেমন রাসূল (সা.) শিখিয়েছেন।",
+  "আয়াতুল কুরসি পড়ুন।",
+  "বুখারি শরিফে এসেছে, সকাল পর্যন্ত আল্লাহর পক্ষ থেকে একজন হেফাজতকারী থাকেন।",
+  "সূরা ইখলাস, ফালাক ও নাস পড়ে হাতে ফুঁ দিয়ে শরীরে বুলিয়ে নিন।",
+  "তখন আপনার ঘুমটাও হয়ে যায় ইবাদত।",
+  "আল্লাহ আমাদের প্রতি রাতে আমল করার তৌফিক দিন, আমিন বলুন।",
+  "প্রতিদিন এমন ভিডিও পেতে সাবস্ক্রাইব করে রাখুন।"
+ ],
+ "library": {
+  "s01.jpg": "095.jpg",
+  "s03.jpg": "092.jpg",
+  "s04.jpg": "046.jpg",
+  "s05.jpg": "009.jpg",
+  "s06.jpg": "106.jpg"
+ }
+}
