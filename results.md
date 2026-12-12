@@ -60,3 +60,4 @@
 | 2026-12-02 12:24 | nafse-20261202-011637.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261202-011637-20261202-122826-edit-20261202-190536/Sahabader-Nissartho-Dan-O-Tyager-Sikkha.mp4) | - |
 | 2026-12-12 20:10 | nafse-20261212-211805.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261212-211805-20261212-202116/Karo-Dosh-Na-Khuje-Bhalo-Dikgulo-Dekhar-Obbhas.mp4) | - |
 | 2026-12-12 20:24 | nafse-20261212-211002.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261212-211002-20261212-204036/Amanatdarita-O-Wada-Palon-Muminer-Boro-Gun.mp4) | - |
+| 2026-12-12 21:25 | nafse-20261212-210501.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261212-210501-20261212-214044/Sot-Songo-Kivabe-Manushke-Jannater-Pothe-Tane.mp4) | - |
