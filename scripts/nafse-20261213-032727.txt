@@ -11,6 +11,7 @@ about: বাংলা ইসলামিক শর্টস: ঈমান, ধ�
 style: cinematic
 tags: small good deeds, atom's weight of good, surah zalzalah, good habits islam, islamic shorts, daily good deeds, bangla islamic video, islamic motivation, ছোট আমল, ভালো অভ্যাস, ইসলামিক শর্টস
 description: বড় পরিবর্তনের শুরু ছোট ছোট অভ্যাস থেকেই। আল্লাহর কাছে অণু পরিমাণ ভালো কাজও হারিয়ে যায় না। #ছোটআমল #ভালোঅভ্যাস #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #SmallGoodDeeds #GoodHabits
+my_images: ai | ai | ai | same:library/nafse/116.jpg
 ---
 [img: সামনে পাতার ডগায় ঝুলে থাকা এক ফোঁটা শিশির, মাঝে সবুজ বাগান, পেছনে ভোরের আলো — ক্যামেরা: zoom in — ইফেক্ট: আলোর রশ্মি]
 এক ফোঁটা পানি ছোট।

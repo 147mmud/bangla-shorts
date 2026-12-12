@@ -11,6 +11,7 @@ about: বাংলা ইসলামিক শর্টস: ঈমান, ধ�
 style: cinematic
 tags: people of the cave, ashab al kahf, surah kahf, 309 years sleep, quran stories, islamic shorts, faith and refuge, bangla islamic video, আসহাবে কাহফ, গুহাবাসী, ইসলামিক শর্টস
 description: ঈমান বাঁচাতে কয়েকজন যুবক আশ্রয় নিলেন গুহায়, আর আল্লাহ তাঁদের ঘুম পাড়িয়ে রাখলেন তিনশো নয় বছর। জেনে নিন তাঁদের সেই দোয়া। #আসহাবেকাহফ #সূরাকাহফ #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #PeopleOfTheCave #QuranStories
+my_images: ai | ai | ai | ai | ai | same:library/nafse/117.jpg
 ---
 [img: সামনে পাহাড়ের গায়ে অন্ধকার গুহার মুখ, মাঝে পাথুরে ঢাল, পেছনে চাঁদের আলোয় রাতের আকাশ — ক্যামেরা: zoom in — ইফেক্ট: কুয়াশা ভেসে যাওয়া]
 একদল যুবক।

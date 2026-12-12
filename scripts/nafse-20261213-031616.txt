@@ -11,6 +11,7 @@ about: বাংলা ইসলামিক শর্টস: ঈমান, ধ�
 style: normal
 tags: why does allah test us, trials in islam, hardship meaning, calamity and sins forgiven, islamic shorts, sabr, bangla islamic video, islamic motivation, বিপদ, পরীক্ষা, ইসলামিক শর্টস
 description: প্রতিটি বিপদ শাস্তি নয়। কখনো তা গুনাহ মাফের উপায়, কখনো আল্লাহর কাছে ফিরে আসার এক ভালোবাসার ডাক। #বিপদ #পরীক্ষা #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #TrialsInIslam #Sabr
+my_images: ai | ai | ai | same:library/nafse/115.jpg
 ---
 [img: সামনে ঝড়ে নুয়ে পড়া একা গাছ, মাঝে কালো মেঘ, পেছনে বিদ্যুৎ চমকানো আকাশ — ক্যামেরা: zoom in — ইফেক্ট: বৃষ্টি পড়া]
 জীবনে বিপদ এলেই কি মনে হয়, আল্লাহ রাগ করেছেন?

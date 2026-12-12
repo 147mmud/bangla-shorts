@@ -9,9 +9,9 @@ visuals: ai
 my_rest: ai
 about: বাংলা ইসলামিক শর্টস: ঈমান, ধৈর্য, তওবা, নামাজ, আখলাক ও হৃদয় নরম করা উপদেশ
 style: cinematic
-my_images: same:library/nafse/109.jpg
 tags: special dua for you, rabbana atina fid dunya hasanah, dua for viewers, islamic shorts, thank you message, bangla islamic video, quranic dua, islamic reminder, বিশেষ দোয়া, রব্বানা আতিনা, ইসলামিক শর্টস
 description: এই প্রশান্তির যাত্রায় যারা সাথে ছিলেন, তাদের সবার জন্য নফসে মুতমাইন্নাহ চ্যানেলের পক্ষ থেকে আন্তরিক দোয়া ও ভালোবাসা। #বিশেষদোয়া #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #দোয়া #DuaForYou #IslamicReminder
+my_images: same:library/nafse/109.jpg | ai | same:library/nafse/114.jpg
 ---
 [img: সামনে সোনালি আলোয় জ্বলন্ত লণ্ঠন, মাঝে মসজিদের গম্বুজ ও মিনার, পেছনে আলোকিত মেঘ — ক্যামেরা: zoom in — ইফেক্ট: আলোর রশ্মি]
 আপনি, যিনি এই ভিডিওটা দেখছেন।

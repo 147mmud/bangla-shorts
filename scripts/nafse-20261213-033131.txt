@@ -11,6 +11,7 @@ about: বাংলা ইসলামিক শর্টস: ঈমান, ধ�
 style: cinematic
 tags: consistency in worship, keep good deeds, small consistent deeds, beloved deeds to allah, islamic shorts, istiqamah, bangla islamic video, islamic tips, আমল ধরে রাখা, ইস্তিকামাত, ইসলামিক শর্টস
 description: উৎসাহ নিয়ে আমল শুরু করি, কিছুদিন পর আর থাকে না। আল্লাহর কাছে প্রিয় সেই আমল, যা অল্প হলেও নিয়মিত। ধরে রাখার কার্যকরী উপায়। #আমল #ইস্তিকামাত #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #Consistency #Istiqamah
+my_images: ai | ai | same:library/nafse/116.jpg
 ---
 [img: সামনে অর্ধেক পোড়া মোমবাতি, মাঝে কাঠের টেবিল, পেছনে নিভে যাওয়া লণ্ঠন — ক্যামেরা: zoom in — ইফেক্ট: মোমবাতির আলো কাঁপা]
 রমজানে কুরআন খতম, তারপর মাসের পর মাস বন্ধ?

@@ -9,9 +9,9 @@ visuals: ai
 my_rest: ai
 about: বাংলা ইসলামিক শর্টস: ঈমান, ধৈর্য, তওবা, নামাজ, আখলাক ও হৃদয় নরম করা উপদেশ
 style: cinematic
-my_images: same:library/nafse/113.jpg
 tags: tahajjud, night prayer, last third of the night, allah descends hadith, tahajjud motivation, islamic shorts, dua at night, bangla islamic video, তাহাজ্জুদ, রাতের নামাজ, ইসলামিক শর্টস
 description: সবাই যখন ঘুমিয়ে, তখন রবের সামনে মন খুলে কথা বলার সময়। তাহাজ্জুদের নীরব মুহূর্তের মূল্য জেনে নিন। #তাহাজ্জুদ #রাতেরনামাজ #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #Tahajjud #NightPrayer
+my_images: same:library/nafse/113.jpg | ai | ai | ai | same:library/nafse/115.jpg
 ---
 [img: সামনে মেঘের ওপর জ্বলন্ত প্রদীপ, মাঝে দিগন্তের আলো, পেছনে নীল রাতের আকাশ — ক্যামেরা: zoom in — ইফেক্ট: মোমবাতির আলো কাঁপা]
 রাত তিনটা।

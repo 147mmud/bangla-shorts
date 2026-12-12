@@ -9,9 +9,9 @@ visuals: ai
 my_rest: ai
 about: বাংলা ইসলামিক শর্টস: ঈমান, ধৈর্য, তওবা, নামাজ, আখলাক ও হৃদয় নরম করা উপদেশ
 style: normal
-my_images: same:library/nafse/112.jpg
 tags: self reflection islam, change yourself, muhasabah, spiritual journey, islamic shorts, 30 day challenge islam, bangla islamic video, islamic motivation, আত্মসমালোচনা, পরিবর্তন, ইসলামিক শর্টস
 description: একসাথে আমরা অনেকগুলো দিন কাটালাম সুন্নাহ, ধৈর্য, তওবা আর কুরআনের শিক্ষা নিয়ে। এবার একটু থেমে ভাবুন, আপনার হৃদয়ে কী বদলাল? কমেন্টে জানান। #আত্মসমালোচনা #পরিবর্তন #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #Muhasabah #SpiritualJourney
+my_images: same:library/nafse/112.jpg | ai | ai | ai | ai | same:library/nafse/117.jpg
 ---
 [img: সামনে কাঠের রেহালে কুরআন, মাঝে সবুজ জায়নামাজ, পেছনে জানালার বাইরে সবুজ বন — ক্যামেরা: zoom in — ইফেক্ট: ভাসমান ধুলোকণা]
 ত্রিশ দিন আগে আপনি কেমন ছিলেন?

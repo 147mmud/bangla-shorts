@@ -11,6 +11,7 @@ about: বাংলা ইসলামিক শর্টস: ঈমান, ধ�
 style: normal
 tags: steadfastness in faith, dua for guidance, rabbana la tuzigh qulubana, ya muqallibal qulub, islamic shorts, quranic dua, bangla islamic video, islamic reminder, হেদায়েতের দোয়া, ঈমানে অটল, ইসলামিক শর্টস
 description: সত্য জানা আর তা মেনে চলা আলাদা জিনিস। জানার পর মেনে চলার তৌফিক চাইতে হয় আল্লাহর কাছেই। কুরআনের এই সুন্দর দোয়াটি শিখে নিন। #হেদায়েত #দোয়া #নফসেমুতমাইন্নাহ #ইসলামিকশর্টস #DuaForGuidance #Steadfastness
+my_images: ai | ai | ai | ai | same:library/nafse/114.jpg
 ---
 [img: সামনে দুই ভাগ হয়ে যাওয়া পথ, একটিতে আলো আরেকটিতে ছায়া, মাঝে কুয়াশা, পেছনে ভোরের আকাশ — ক্যামেরা: zoom in — ইফেক্ট: কুয়াশা ভেসে যাওয়া]
 জানি নামাজ ফরজ, তবু পড়ি না।
