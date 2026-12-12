@@ -66,3 +66,4 @@
 | 2026-12-12 22:23 | nafse-20261213-030303.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030303-20261212-223231/Eka-Namajer-Cheye-Sataish-Gun-Beshi-Morjada.mp4) | - |
 | 2026-12-12 22:33 | nafse-20261213-030404.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030404-20261212-224325/Matro-Dosh-Takar-Sodka-Er-Mullo-Koto-Janen.mp4) | - |
 | 2026-12-12 22:45 | nafse-20261213-030505.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030505-20261212-225437/Je-Daner-Khobor-Bam-Hato-Jane-Na.mp4) | - |
+| 2026-12-12 23:23 | nafse-20261213-030606.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030606-20261212-233620/Karo-Mukhe-Hasi-Fotanoo-Ibadat.mp4) | - |
