@@ -1,0 +1,45 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.gif",
+  "s04.jpg",
+  "s05.jpg",
+  "s06.gif"
+ ],
+ "prompts": [
+  "Foreground features two identical clay oil lamps side by side, one glowing with a warm flame and one unlit, set on a rustic wooden table in the middle ground, against serene evening dusk light in the background.",
+  "Foreground shows warm sunlight streaming through an open carved wooden doorway, casting soft shadows across a polished stone floor in the middle ground, leading to a lush, tranquil courtyard garden in the background.",
+  "In the foreground, an elegant closed Quran rests on an ornate wooden rehal; the middle ground reveals an emerald green prayer rug, framed by a large arched window overlooking a peaceful, misty forest in the background.",
+  "Foreground showcases a rustic platter of warm flatbread and ripe dates, resting on an authentic patterned dastarkhan cloth in the middle ground, with the soft, glowing warmth of a cozy kitchen in the background.",
+  "Foreground displays an open notebook and classic pen on a tidy wooden study desk, set before an open window in the middle ground, under a brilliant, sunlit midday blue sky in the clear background.",
+  "Foreground captures a warm, glowing traditional oil lantern resting gently above a vast sea of clouds, extending across a quiet horizon in the middle ground, beneath a serene deep blue twilight sky in the background."
+ ],
+ "style": "Cinematic photorealistic visual style with a peaceful, spiritual atmosphere. Warm earthy tones, deep emerald greens, golden amber hues, and twilight blues. Soft volumetric natural lighting, gentle golden-hour rays, and warm candlelight creating soft shadows. Detailed textures of rustic wood, carved stone, and traditional fabrics emphasize tranquil Islamic devotion, inner peace, and divine warmth throughout., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 67743,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  2,
+  3,
+  3,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "দুইজন একই কাজ করল।",
+  "একজন পেল সওয়াব, আরেকজন পেল না।",
+  "পার্থক্য শুধু নিয়তে।",
+  "বুখারি শরিফের প্রথম হাদিস, সব কাজ নিয়তের ওপর নির্ভরশীল।",
+  "পরিবারের মুখে তুলে দেওয়া এক লোকমাও সদকা।",
+  "যদি তা আল্লাহর সন্তুষ্টির জন্য হয়।",
+  "প্রতিটি কাজের আগে মনে মনে বলুন, এটা আল্লাহর জন্য।",
+  "আল্লাহ আমাদের নিয়তকে খাঁটি করে দিন, আমিন বলুন।",
+  "এরকম ভিডিও পেতে সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s06.jpg": "113.jpg"
+ }
+}
