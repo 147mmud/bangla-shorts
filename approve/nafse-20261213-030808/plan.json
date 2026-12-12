@@ -1,0 +1,48 @@
+{
+ "files": [
+  "s01.gif",
+  "s02.jpg",
+  "s03.gif",
+  "s04.jpg",
+  "s05.gif",
+  "s06.gif"
+ ],
+ "prompts": [
+  "Foreground shows a small broken mirror shard on a wooden floor. In the middle ground, a soft ray of light cuts through a dark quiet room. Background features a rain-beaded window pane with misty outdoor light, serene atmosphere.",
+  "Foreground features dry thorny desert shrubs. In the middle ground, deeply cracked arid earth stretches wide under a dramatic atmosphere. Background reveals a moody overcast gray sky with soft light filtering through clouds, realistic photography.",
+  "Foreground displays dew-kissed white flowers resting on a dark stone. Middle ground features lush green blades of grass. Background shows the gentle warm golden light of dawn softly illuminating the peaceful natural landscape.",
+  "Foreground shows a low-hanging tree branch heavy with ripe fruit. In the middle ground, a cobblestone garden path winds through greenery. Background glows under bright afternoon sunshine filtering through foliage, peaceful and vivid.",
+  "Foreground features a glowing traditional brass lamp near the floor. In the middle ground, an elegant Islamic prayer rug is laid out smoothly. Background highlights ornate arches of a grand quiet mosque, atmospheric lighting.",
+  "Foreground captures fluffy white clouds drifting across a clear sky. In the middle ground, an elegant distant mosque minaret rises gracefully. Background glows with the radiant warm aura of the sun, serene Islamic architectural aesthetic."
+ ],
+ "style": "Cinematic realistic 35mm photography with a serene, spiritual mood. Palette features soft golden dawn light, muted earth tones, deep moody grays, and rich emerald accents. Atmospheric volumetric lighting with gentle diffused rays. Human subjects wear modest Islamic attire: women in full loose hijab/abaya; men in thobe/cap. Peaceful, quiet, sacred visual aesthetic., high quality illustration, sharp focus, rich detail, beautiful lighting, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 72842,
+ "scene_idx": [
+  0,
+  1,
+  2,
+  2,
+  3,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "এক বিন্দু অহংকারও জান্নাতের পথ আটকে দিতে পারে।",
+  "মুসলিম শরিফে এসেছে, যার অন্তরে অণু পরিমাণ অহংকার, সে জান্নাতে যাবে না।",
+  "প্রথম উপায়, কারও ভালো দেখলে বলুন মাশাআল্লাহ।",
+  "আর তার জন্য বরকতের দোয়া করুন।",
+  "দ্বিতীয়, মনে রাখুন, সব নিয়ামত আল্লাহর দান, আমার কৃতিত্ব নয়।",
+  "তৃতীয়, সিজদায় মাথা নিচু করুন, অন্তরও নরম হবে।",
+  "আল্লাহ আমাদের অন্তরকে হিংসা ও অহংকার থেকে মুক্ত রাখুন, আমিন লিখুন।",
+  "প্রতিদিন এমন ভিডিও পেতে সাবস্ক্রাইব করে রাখুন।"
+ ],
+ "library": {
+  "s01.jpg": "119.jpg",
+  "s02.jpg": "050.jpg",
+  "s03.jpg": "115.jpg",
+  "s04.jpg": "037.jpg",
+  "s05.jpg": "108.jpg",
+  "s06.jpg": "118.jpg"
+ }
+}
