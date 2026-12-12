@@ -1,0 +1,48 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.gif",
+  "s05.jpg",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "Foreground shows a vintage alarm clock beside a neat bed. Middle ground features a quiet dark bedroom interior. Background reveals serene blue dawn light filtering through an Islamic arched window.",
+  "Foreground presents a vintage clock pointing to ten o'clock. Middle ground displays a softly glowing brass lantern. Background shows a bright crescent moon shining through an arched window in the night sky.",
+  "Foreground features an alarm clock in the corner of a peaceful room. Middle ground shows an empty prayer mat on the floor. Background reveals a dimly lit window filled with faint early morning light.",
+  "Foreground displays a Muslim man in a modest white thobe and cap prostrating on a prayer rug. Middle ground shows grand mosque arches. Background captures soft morning sunlight streaming into the mosque.",
+  "Foreground features the radiant sun rising in the dawn sky. Middle ground presents a magnificent mosque dome silhouette. Background showcases glowing golden clouds bathed in warm morning light.",
+  "Foreground highlights fresh dew-covered grass glistening under early light. Middle ground shows a graceful distant mosque minaret. Background fills with a serene pink and pastel orange sunrise sky."
+ ],
+ "style": "Cinematic photorealistic Islamic art style. Recurring character: South Asian Muslim man, 30s, short neat beard, wearing a loose plain white thobe and white kufi cap. Palette: deep midnight blues transitioning to soft pastel pinks, peach, and golden sunrise hues. Lighting: warm glowing lantern light, serene volumetric dawn rays, ethereal morning shadows, and peaceful minimalist atmosphere., high quality illustration, sharp focus, rich detail, beautiful lighting, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 96891,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  2,
+  3,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "অ্যালার্ম বাজে, বন্ধ করেন, আবার ঘুম।",
+  "ফজর চলে যায়?",
+  "প্রথম কাজ, এশার পর তাড়াতাড়ি ঘুমান।",
+  "রাসূল (সা.) এশার পর অযথা গল্প পছন্দ করতেন না।",
+  "দ্বিতীয়, অ্যালার্ম রাখুন বিছানা থেকে দূরে।",
+  "উঠে বন্ধ করতে হবে।",
+  "তৃতীয়, ঘুমানোর আগে দৃঢ় নিয়ত করে দোয়া করুন।",
+  "মুসলিম শরিফে এসেছে, যে ফজর পড়ে, সে আল্লাহর জিম্মায় থাকে।",
+  "আল্লাহ আমাদের প্রতিদিন ফজরে উঠার তৌফিক দিন, আমিন বলুন।",
+  "পর্ব দুই পেতে এখনই সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s05.jpg": "085.jpg",
+  "s06.jpg": "106.jpg"
+ }
+}
