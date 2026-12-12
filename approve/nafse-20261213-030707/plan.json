@@ -1,0 +1,51 @@
+{
+ "files": [
+  "s01.gif",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.gif",
+  "s05.jpg",
+  "s06.gif"
+ ],
+ "prompts": [
+  "In the foreground, an ornate brass lantern glows with warm golden light; in the middle ground, grand Islamic mosque domes rise serenely; in the background, dramatic illuminated sunset clouds fill the sky with radiance.",
+  "In the foreground, a narrow misty mountain pathway winds quietly; in the middle ground, rugged stones and wild desert shrubs; in the background, the serene, pale sky of early dawn glowing with soft, peaceful morning light.",
+  "In the foreground, a radiant sphere of warm spiritual light glows peacefully; in the middle ground, a dim, quiet prayer room resting in shadow; in the background, soft ambient morning light pours through a traditional arched window.",
+  "In the foreground, a closed Holy Quran rests upon an intricately carved wooden rehal; in the middle ground, an emerald green prayer mat; in the background, warm golden afternoon sunlight streams through an open Islamic arched colonnade.",
+  "In the foreground, a glowing crescent moon reflects upon the mirror-like surface of a calm lake; in the middle ground, silhouettes of tall pine trees; in the background, a vast, clear night sky brimming with twinkling stars.",
+  "In the foreground, the detailed crescent finial of a mosque minaret catches early dawn light; in the middle ground, soft drifting morning clouds; in the background, a majestic rising sun casting radiant golden beams across the horizon."
+ ],
+ "style": "Cinematic 3D realism with a spiritual atmosphere. Warm golden sunlight, deep emerald, and soft dawn blue color palette. Volumetric light rays, ethereal ambient glow, and peaceful shadows. Architecture features classical Islamic arches and detailed carvings. Any human figures wear modest, loose Islamic attire—men in white thobes and caps, women in full hijabs. Pure, serene, and sacred tone., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 26745,
+ "scene_idx": [
+  0,
+  1,
+  1,
+  2,
+  2,
+  3,
+  3,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "তাকওয়া কি শুধু টুপি আর লম্বা জামা?",
+  "না।",
+  "তাকওয়া মানে প্রতিটি কাজে মনে রাখা, আল্লাহ দেখছেন।",
+  "রাসূল (সা.) বুকের দিকে ইশারা করে তিনবার বলেছেন, তাকওয়া এখানে।",
+  "মুসলিম শরিফে এসেছে এই হাদিস।",
+  "আল্লাহ বলেন, তোমাদের মধ্যে সবচেয়ে সম্মানিত সে, যে সবচেয়ে বেশি তাকওয়াবান।",
+  "সূরা হুজুরাত, আয়াত তেরো।",
+  "একা থাকলেও যে গুনাহ থেকে থামে, তাকওয়া তার অন্তরেই।",
+  "আল্লাহ আমাদের অন্তরে তাকওয়া দান করুন, আমিন বলুন।",
+  "এমন আরও ভিডিও পেতে চ্যানেলটি সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s02.jpg": "039.jpg",
+  "s03.jpg": "044.jpg",
+  "s04.jpg": "121.jpg",
+  "s05.jpg": "100.jpg",
+  "s06.jpg": "118.jpg"
+ }
+}
