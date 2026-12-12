@@ -41,6 +41,10 @@ darken: 0.35              # 0 = no darkening, 0.6 = very dark (text easier to re
 # Free stock videos from Pexels (needs PEXELS_API_KEY secret, see guide). "" = off
 pexels_query: ""          # e.g. "mosque", "night sky", "nature"
 
+# Gentle moving effect on still pictures (rain, fog, light rays, dust, fireflies, stars, candle light ...).
+# Chosen from each scene's "ইফেক্ট: ..." note; true = on, false = off
+motion_effects: true
+
 background_music_volume: 0.10   # only used if you put a file in the "music" folder
 
 # ---------- YOUTUBE ----------

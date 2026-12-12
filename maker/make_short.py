@@ -773,7 +773,15 @@ def make_ai_background(duration, sentences, scene_idx, prompts, cfg, tmp, cid, q
     if not any(images.values()):
         log("No AI pictures could be made, using normal background")
         return make_background(duration, cfg, tmp, query, cid)
-    return animate_shots(shots, images, duration, tmp)
+    fx = {}
+    if cfg.get("motion_effects", True):  # gentle moving effect per scene (rain, light rays, dust ...)
+        try:
+            import effects
+            fx = {k: effects.pick(p) for k, p in enumerate(prompts)}
+            log("Moving effects: " + ", ".join(f"{k + 1}={v}" for k, v in fx.items()))
+        except Exception as e:  # noqa: BLE001
+            log("Moving effects skipped:", str(e)[:150])
+    return animate_shots(shots, images, duration, tmp, fx)
 
 
 def make_flow_background(duration, sentences, scene_idx, folder: Path, tmp: Path):
@@ -835,7 +843,7 @@ def make_flow_background(duration, sentences, scene_idx, folder: Path, tmp: Path
 MOVES = ["in", "pan_r", "out", "up", "pan_l", "in_l", "down", "out_r"]
 
 
-def animate_shots(shots, images, duration, tmp):
+def animate_shots(shots, images, duration, tmp, fx=None):
     """Every shot gets its own smooth camera move; shots blend into each other with a soft cross-fade."""
     T = 0.45  # cross-fade length (s)
     enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", "-r", str(FPS), "-an"]
@@ -888,8 +896,22 @@ def animate_shots(shots, images, duration, tmp):
               f"zoompan=z='{z}':d={frames}:x='{x}':y='{y}':s={W}x{H}:fps={FPS},"
               f"unsharp=5:5:0.6:5:5:0.0")
         clip = tmp / f"aiseg{j:03d}.mp4"
-        run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(src), "-vf", vf,
-             "-frames:v", str(frames), *enc, str(clip)])
+        kfx = (fx or {}).get(k)
+        done = False
+        if kfx:
+            try:
+                import effects
+                fxclip = effects.make_clip(kfx, frames, tmp / f"fx{j:03d}.mp4", seed=j * 31 + 7, fps=FPS)
+                fc = f"[0:v]{vf}[bg];" + effects.blend_filter(kfx, W, H)
+                ins = ["-loop", "1", "-i", str(src)] + (["-i", str(fxclip)] if fxclip else [])
+                run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", fc, "-map", "[out]",
+                     "-frames:v", str(frames), *enc, str(clip)])
+                done = clip.exists() and clip.stat().st_size > 0
+            except Exception as e:  # noqa: BLE001 - effect failed: plain camera move instead
+                log(f"Effect '{kfx}' skipped for scene {k + 1}:", str(e)[:120])
+        if not done:
+            run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(src), "-vf", vf,
+                 "-frames:v", str(frames), *enc, str(clip)])
         clips.append(clip)
         durs.append(frames / FPS)
     if len(clips) == 1:
