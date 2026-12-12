@@ -1,0 +1,53 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.jpg",
+  "s05.jpg",
+  "s06.gif"
+ ],
+ "prompts": [
+  "Foreground: Smooth dark rocks on a dramatic ocean shore with crashing waves. Middle ground: The striking confluence of two distinct sea waters meeting. Background: Soft overcast dawn sky bathed in gentle early light, serene landscape photography.",
+  "Foreground: A small hole in the bottom of an ancient weathered wooden boat. Middle ground: Calm river water seeping inside gently. Background: A misty, fog-covered riverbank under soft morning light, realistic nature photography.",
+  "Foreground: Large majestic sails of an ancient ship visible on distant waters. Middle ground: Rough, turbulent sea waves churning under dynamic motion. Background: A dark, dramatic stormy sky filled with rolling moody clouds.",
+  "Foreground: Crumbling mud walls of an ancient traditional village. Middle ground: A quiet, narrow unpaved alleyway stretching forward. Background: Warm golden afternoon sunlight illuminating the serene scene, atmospheric cinematic shot.",
+  "Foreground: Sunrise illuminating lush green mountain slopes. Middle ground: A crystal-clear river flowing peacefully through the valley. Background: Clouds parting to reveal brilliant rays of golden morning light, serene natural landscape.",
+  "Foreground: A glowing traditional clay oil lamp resting above a sea of soft clouds. Middle ground: The vast endless horizon. Background: A breathtaking sunset filled with pink and orange hues, peaceful and atmospheric cinematic view."
+ ],
+ "style": "Cinematic realistic landscape photography with a spiritual, contemplative mood. Palette features deep oceanic blues, warm golden hour tones, earthy neutrals, and soft dawn pastels. Lighting relies on natural golden sunlight, atmospheric god rays, and gentle lamp glows. Rich textures of wood, stone, and water enhance reverent Islamic themes of reflection, patience, and divine majesty., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 23956,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  2,
+  3,
+  3,
+  4,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "মূসা (আ.) এক জ্ঞানী বান্দার সাথে সফরে বের হলেন।",
+  "তিনি খিজির (আ.)।",
+  "খিজির হঠাৎ একটি ভালো নৌকা ফুটো করে দিলেন।",
+  "মূসা (আ.) অবাক হলেন।",
+  "পরে জানা গেল, এক জালিম রাজা সব ভালো নৌকা কেড়ে নিচ্ছিল।",
+  "ফুটো নৌকাটাই বেঁচে গেল।",
+  "একটা ভাঙা দেয়াল বিনা মজুরিতে তিনি গড়ে দিলেন।",
+  "তার নিচে ছিল দুই এতিমের গুপ্তধন।",
+  "সূরা কাহফের এই ঘটনা বলে, আমরা পুরো ছবি দেখি না।",
+  "আল্লাহ দেখেন।",
+  "আল্লাহর ফয়সালায় আমরা যেন সন্তুষ্ট থাকি, আমিন বলুন।",
+  "এমন আরও ভিডিও পেতে সাবস্ক্রাইব করে রাখুন।"
+ ],
+ "library": {
+  "s02.jpg": "091.jpg",
+  "s05.jpg": "105.jpg",
+  "s06.jpg": "111.jpg"
+ }
+}
