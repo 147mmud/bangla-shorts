@@ -1,0 +1,35 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg"
+ ],
+ "prompts": [
+  "Foreground features a glowing, intricate copper lantern on polished marble. Middle ground shows a spacious, tranquil mosque courtyard. Background captures the soft golden light of a serene dawn horizon. Cinematic lighting, peaceful Islamic architecture.",
+  "In the foreground, an open Quran rests gracefully on a carved wooden stand. In the middle ground, a plush, patterned prayer mat lies neatly. In the background, gentle sunlight filters softly through an arched wooden window.",
+  "In the foreground, crystal-clear, calm pond water creates subtle reflections. In the middle ground, lush green trees cast cool, soothing shade across the grass. In the background, soft white clouds drift peacefully across a bright blue sky."
+ ],
+ "style": "Art style: Photorealistic 8k cinematic film with serene Islamic aesthetics. Lighting: Soft golden hour glow, warm dawn horizon light, gentle filtered sunbeams. Palette: Deep copper, polished marble cream, rich mahogany, emerald green, serene sky blue. Characters: Modest figures in loose white thobes or full-coverage hijabs, depicted respectfully in prayer or quiet reflection., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 34651,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  1,
+  2,
+  2,
+  2
+ ],
+ "sentences": [
+  "কারও দোষ না খুঁজে ভালো দিকগুলো দেখার অভ্যাস হৃদয়কে নির্মল করে।",
+  "অন্যের ভুল খুঁজলে নিজের মনই ভারী হয়ে যায়।",
+  "সবার মধ্যেই কিছু না কিছু সুন্দর গুণ লুকিয়ে থাকে।",
+  "ভালো দিক চোখে পড়লে সম্পর্কের মাঝে নামে প্রশান্তি।",
+  "নিজের ভুলগুলো শুধরে নিলে অন্তর আরও পবিত্র হয়।",
+  "রব যেন আমাদের চোখকে সুন্দর দেখার তৌফিক দেন।",
+  "আমিন লিখুন।",
+  "সাবস্ক্রাইব করুন।"
+ ],
+ "library": {}
+}
