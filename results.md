@@ -62,3 +62,4 @@
 | 2026-12-12 20:24 | nafse-20261212-211002.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261212-211002-20261212-204036/Amanatdarita-O-Wada-Palon-Muminer-Boro-Gun.mp4) | - |
 | 2026-12-12 21:25 | nafse-20261212-210501.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261212-210501-20261212-214044/Sot-Songo-Kivabe-Manushke-Jannater-Pothe-Tane.mp4) | - |
 | 2026-12-12 22:02 | nafse-20261213-030101.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030101-20261212-221307/Ghumanor-Age-Rasul-Sm-Er-3ti-Sunnah-Amol.mp4) | - |
+| 2026-12-12 22:13 | nafse-20261213-030202.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030202-20261212-222338/Khaowar-Ei-Choto-Sunnahgulo-Ki-Janten.mp4) | - |
