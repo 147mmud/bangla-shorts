@@ -1,0 +1,35 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg"
+ ],
+ "prompts": [
+  "In the foreground, an ornate glowing brass Islamic lantern rests on polished stone. In the middle ground, a spacious marble mosque courtyard extends outward. In the background, soft golden dawn light fills the early morning sky. Cinematic, realistic.",
+  "In the foreground, an open Quran rests on a carved wooden rehal stand. In the middle ground, hands quietly hold prayer beads (tasbih). In the background, soft, warm light streams gently through an arched window. Serene atmosphere.",
+  "In the foreground, tranquil calm river water gently ripples. In the middle ground, vibrant green grass covers the peaceful riverbank. In the background, soft white clouds drift across a wide blue sky. Beautiful natural landscape."
+ ],
+ "style": "Cinematic realistic style with a peaceful, spiritual aesthetic. Soft golden morning light, warm highlights, and gentle shadows. Color palette features warm gold, polished white marble, rich wood tones, and serene greens. Any human presence features individuals in modest Islamic attire, such as loose white thobes and head caps. Atmosphere is clean, tranquil, and deeply contemplative., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 72891,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  2,
+  2,
+  2
+ ],
+ "sentences": [
+  "আমানত আর ওয়াদা রক্ষা করা মুমিনের সবচেয়ে বড় পরিচয়।",
+  "কথায় ও কাজে অটল থাকা হৃদয়কে প্রশান্ত করে।",
+  "কেউ না দেখলেও রব সব দেখেন, এ বোধই আমানত বাঁচায়।",
+  "দেওয়া কথা রাখলে অন্তরে নেমে আসে গভীর বরকত।",
+  "আমাদের প্রতিটি আমানত ও ওয়াদা যেন নিখুঁতভাবে পূর্ণ হয়।",
+  "রব আমাদের সত্যবাদী ও বিশ্বস্ত হিসেবে কবুল করুন।",
+  "আমিন লিখুন।",
+  "এরকম আরো ভিডিও পেতে চাইলে সাবস্ক্রাইব করুন।"
+ ],
+ "library": {}
+}
