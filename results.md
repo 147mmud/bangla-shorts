@@ -64,3 +64,4 @@
 | 2026-12-12 22:02 | nafse-20261213-030101.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030101-20261212-221307/Ghumanor-Age-Rasul-Sm-Er-3ti-Sunnah-Amol.mp4) | - |
 | 2026-12-12 22:13 | nafse-20261213-030202.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030202-20261212-222338/Khaowar-Ei-Choto-Sunnahgulo-Ki-Janten.mp4) | - |
 | 2026-12-12 22:23 | nafse-20261213-030303.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030303-20261212-223231/Eka-Namajer-Cheye-Sataish-Gun-Beshi-Morjada.mp4) | - |
+| 2026-12-12 22:33 | nafse-20261213-030404.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030404-20261212-224325/Matro-Dosh-Takar-Sodka-Er-Mullo-Koto-Janen.mp4) | - |
