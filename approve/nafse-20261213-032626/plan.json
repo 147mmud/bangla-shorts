@@ -1,0 +1,48 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.jpg",
+  "s05.jpg",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "Foreground: a pile of shimmering gold coins. Middle: a rustic wooden table. Background: dim, flickering lantern light in a quiet room. Cinematic, moody atmosphere.",
+  "Foreground: ancient palace ruins partially buried in sand. Middle: vast, rolling desert dunes. Background: a large setting sun on the horizon casting a warm orange glow.",
+  "Foreground: a closed Quran on a carved wooden rehal. Middle: a single burning candle casting soft light. Background: elegant mosque arches in the shadows. Peaceful, spiritual atmosphere.",
+  "Foreground: a flowing stone fountain in a lush green garden. Middle: rows of vibrant flowers. Background: bright, ethereal sunlight filtering through the trees. Serene, heavenly atmosphere.",
+  "Foreground: a tall mosque minaret silhouetted in dawn light. Middle: soft, drifting clouds. Background: a breathtaking golden sky at sunrise. Majestic, peaceful atmosphere.",
+  "Foreground: a glowing ornate lantern with golden light. Middle: a grand mosque dome. Background: illuminated clouds under a soft night sky. Magical, spiritual atmosphere."
+ ],
+ "style": "Art style: Cinematic, highly detailed, realistic digital painting. Palette: Warm golden hues, deep earthy browns, soft ambers, and gentle twilight blues. Lighting: Soft, directional, volumetric rays from lanterns, candles, and sunrises. Characters (if any): Modest Islamic dress only, loose garments, covered hair for women. Setting: Serene mosques, nature, and peaceful Islamic motifs., high quality illustration, sharp focus, rich detail, beautiful lighting, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 63445,
+ "scene_idx": [
+  0,
+  1,
+  2,
+  2,
+  3,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "দুনিয়ার হিসাবে সফল মানে বড় বাড়ি আর অনেক টাকা।",
+  "কিন্তু সব রেখে একদিন খালি হাতে চলে যেতে হবে।",
+  "আল্লাহ বলেন, যাকে জাহান্নাম থেকে দূরে রাখা হলো, জান্নাতে প্রবেশ করানো হলো।",
+  "সে-ই সফল।",
+  "সূরা আলে ইমরান, আয়াত একশো পঁচাশি।",
+  "দুনিয়ায় পরিশ্রম করুন, কিন্তু চোখ রাখুন আখিরাতের দিকে।",
+  "আল্লাহ আমাদের আসল সফলতা দান করুন, আমিন লিখুন।",
+  "এমন আরও ভিডিও পেতে চ্যানেলটি সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s01.jpg": "039.jpg",
+  "s02.jpg": "003.jpg",
+  "s03.jpg": "042.jpg",
+  "s04.jpg": "055.jpg",
+  "s05.jpg": "012.jpg",
+  "s06.jpg": "106.jpg"
+ }
+}
