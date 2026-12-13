@@ -78,3 +78,4 @@
 | 2026-12-13 02:51 | nafse-20261213-031515.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-031515-20261213-030250/Rater-Shesh-Prohore-Allah-Daken-Ke-Acho.mp4) | - |
 | 2026-12-13 03:07 | nafse-20261213-031616.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-031616-20261213-032113/Bipod-Ki-Shudhui-Shasti-Naki-Allar-Dak.mp4) | - |
 | 2026-12-13 03:27 | nafse-20261213-031717.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-031717-20261213-033717/Koster-Satheie-Ache-Swosti-Duibar-Bolechen-Allah.mp4) | - |
+| 2026-12-13 03:37 | nafse-20261213-031818.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-031818-20261213-034818/Vhenge-Porchen-Allah-Apnar-Shaddho-Janen.mp4) | - |
