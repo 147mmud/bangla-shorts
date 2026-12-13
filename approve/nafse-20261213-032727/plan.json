@@ -1,0 +1,48 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.gif",
+  "s05.jpg",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "A single dewdrop hanging on a leaf tip in the foreground, a lush green garden in the middle ground, and soft dawn light filling the background.",
+  "A closed Quran resting on a wooden rehal in the foreground, a green prayer rug in the middle ground, and a serene green forest visible through a window in the background.",
+  "An open window catching bright morning light in the foreground, prayer beads (tasbih) placed gently in the middle ground, and a clear blue sky in the background.",
+  "Prayer beads resting on a prayer rug in the foreground, a patterned mosque carpet in the middle ground, and gentle light streaming through a window in the background.",
+  "A dim lantern on a wooden table at night in the foreground, an open window in the middle ground, and soft moonlight illuminating the background.",
+  "A glowing traditional lamp appearing to float above soft clouds in the foreground, a bright horizon line in the middle ground, and a deep blue evening sky in the background."
+ ],
+ "style": "Cinematic 3D animation style. Color palette: emerald green, warm gold, deep navy, and soft cream. Lighting: gentle, ethereal divine rays and warm lantern glow. Recurring Islamic elements: wooden rehal, prayer beads, and modest natural scenery. Consistent peaceful, serene, and spiritual atmosphere throughout., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 69674,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  3,
+  4,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "এক ফোঁটা পানি ছোট।",
+  "কিন্তু ফোঁটায় ফোঁটায় নদী হয়।",
+  "আল্লাহ বলেন, কেউ অণু পরিমাণ ভালো কাজ করলে, তা দেখতে পাবে।",
+  "সূরা যিলযাল, আয়াত সাত।",
+  "প্রতিদিন সকালে একটা আয়াত পড়ুন।",
+  "প্রতি নামাজের পর তেত্রিশ বার সুবহানাল্লাহ।",
+  "ঘুমের আগে দশ বার দরুদ।",
+  "ছোট শুরু, বড় পরিবর্তন।",
+  "আল্লাহ আমাদের ছোট আমলগুলো কবুল করুন, আমিন বলুন।",
+  "প্রতিদিন এমন ভিডিও পেতে সাবস্ক্রাইব করে রাখুন।"
+ ],
+ "library": {
+  "s05.jpg": "009.jpg",
+  "s06.jpg": "106.jpg"
+ }
+}
