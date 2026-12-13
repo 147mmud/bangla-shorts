@@ -1,9 +1,9 @@
 {
  "channel": "nafse",
  "total": 117,
- "left": 13,
+ "left": 10,
  "round": 1,
  "warn_at": 10,
- "warn": false,
- "updated": "2026-12-13T00:59:02Z"
+ "warn": true,
+ "updated": "2026-12-13T01:06:31Z"
 }
