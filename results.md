@@ -84,3 +84,4 @@
 | 2026-12-13 09:04 | rm-nafse-20261213-024131-1.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-rm-nafse-20261213-024131-1-20261213-091634/The-Weight-You-Were-Never-Meant-To-Carry.mp4) | - |
 | 2026-12-13 09:19 | nafse-20261213-032121.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-032121-20261213-093229/Shotto-Janlam-Kintu-Mante-Parchi-Na.mp4) | - |
 | 2026-12-13 09:32 | nafse-20261213-032222.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-032222-20261213-094643/Jhograr-Por-Age-Salam-Dey-Ke.mp4) | - |
+| 2026-12-13 09:47 | nafse-20261213-032323.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-032323-20261213-100200/Adam-Bonam-Iblis-Bhuler-Por-Dui-Rokom-Achoron.mp4) | - |
