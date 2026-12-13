@@ -1,0 +1,81 @@
+# ===================================================================
+#  VOICE LIBRARY / কণ্ঠের তালিকা
+#  Each voice is made ONCE (voices/<id>/voice.wav) and then always sounds the same.
+#  Listen to the samples in Shorts Studio and pick a voice per video (or per speaker).
+#  To add a voice: copy a block, give it a new id + name + style, save. It is made automatically.
+#  style words: male/female, child/teenager/young adult/middle-aged/elderly,
+#               very low pitch/low pitch/moderate pitch/high pitch/very high pitch
+#  edge / edge_en = backup Microsoft voice (Bangla / English) if OmniVoice is not available
+# ===================================================================
+voices:
+  - id: gombhir-purush
+    name: "গম্ভীর পুরুষ"
+    about: "ভারী, গভীর কণ্ঠ — উপদেশ, বর্ণনা"
+    style: "male, middle-aged, very low pitch"
+    edge: bn-BD-PradeepNeural
+    edge_en: en-US-GuyNeural
+  - id: shanto-torun
+    name: "শান্ত তরুণ"
+    about: "নরম, স্পষ্ট তরুণ কণ্ঠ"
+    style: "male, young adult, moderate pitch"
+    edge: bn-IN-BashkarNeural
+    edge_en: en-US-AndrewNeural
+  - id: murubbi
+    name: "বয়স্ক মুরুব্বি"
+    about: "দাদা/নানা বা বয়স্ক মানুষের কণ্ঠ"
+    style: "male, elderly, low pitch"
+    edge: bn-BD-PradeepNeural
+    edge_pitch: "-12Hz"
+    edge_en: en-US-ChristopherNeural
+  - id: komol-torunii
+    name: "কোমল তরুণী"
+    about: "নরম, মিষ্টি নারী কণ্ঠ"
+    style: "female, young adult, moderate pitch"
+    edge: bn-BD-NabanitaNeural
+    edge_en: en-US-JennyNeural
+  - id: poripokko-nari
+    name: "পরিণত নারী"
+    about: "মা বা শিক্ষিকার মতো স্থির কণ্ঠ"
+    style: "female, middle-aged, low pitch"
+    edge: bn-IN-TanishaaNeural
+    edge_en: en-US-AriaNeural
+  - id: pranobonto-torunii
+    name: "প্রাণবন্ত তরুণী"
+    about: "উজ্জ্বল, হাসিখুশি কণ্ঠ"
+    style: "female, young adult, high pitch"
+    edge: bn-BD-NabanitaNeural
+    edge_pitch: "+8Hz"
+    edge_en: en-US-AvaNeural
+  - id: chele-shishu
+    name: "ছেলেশিশু"
+    about: "ছোট ছেলের কণ্ঠ"
+    style: "male, child, high pitch"
+    edge: bn-BD-NabanitaNeural
+    edge_pitch: "+25Hz"
+    edge_en: en-US-AnaNeural
+  - id: meye-shishu
+    name: "মেয়েশিশু"
+    about: "ছোট মেয়ের কণ্ঠ"
+    style: "female, child, very high pitch"
+    edge: bn-BD-NabanitaNeural
+    edge_pitch: "+35Hz"
+    edge_en: en-US-AnaNeural
+  # the voices your channels use today (already made - listed so you can pick them anywhere)
+  - id: nafse-kontho
+    name: "নফসের কণ্ঠ (এখনকার)"
+    about: "নফসে মুতমাইন্নাহ চ্যানেলের বর্তমান কণ্ঠ"
+    file: voice/channel_voice.wav
+    edge: bn-BD-PradeepNeural
+    edge_en: en-US-GuyNeural
+  - id: tinytoon-kontho
+    name: "Tiny Toon-এর কণ্ঠ (এখনকার)"
+    about: "Tiny Toon Tales চ্যানেলের বর্তমান কণ্ঠ"
+    file: voice/tinytoon/en/channel_voice.wav
+    edge: bn-BD-NabanitaNeural
+    edge_en: en-US-JennyNeural
+  - id: vistara-kontho
+    name: "Vistara-র কণ্ঠ (এখনকার)"
+    about: "Vistara Mind চ্যানেলের বর্তমান কণ্ঠ"
+    file: voice/vistara/en/channel_voice.wav
+    edge: bn-IN-BashkarNeural
+    edge_en: en-US-AndrewNeural
