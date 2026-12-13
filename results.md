@@ -69,3 +69,4 @@
 | 2026-12-12 23:23 | nafse-20261213-030606.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030606-20261212-233620/Karo-Mukhe-Hasi-Fotanoo-Ibadat.mp4) | - |
 | 2026-12-13 00:04 | nafse-20261213-030707.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030707-20261213-001504/Taqwa-Ashole-Ki-Shohoj-Bhashay-Bujhun.mp4) | - |
 | 2026-12-13 00:19 | nafse-20261213-030808.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030808-20261213-002746/Hingsha-Ar-Ohongkar-Theke-Bachar-3ti-Upay.mp4) | - |
+| 2026-12-13 00:27 | nafse-20261213-030909.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-030909-20261213-003638/Ekei-Kaj-Othoco-Ekjoner-Ibadat-Arekjoner-Noy.mp4) | - |
