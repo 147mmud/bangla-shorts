@@ -327,6 +327,22 @@ class OmniVoiceTTS:
         self.speed = float(cfg.get("voice_speed", 1.0))
         self.new_voice_files = []
         self.prompt = self._voice_prompt(cfg)
+        self._library = {}
+        if cfg.get("_voice_id"):  # a voice picked from the voice library for this whole video
+            p = self._library_prompt(cfg["_voice_id"])
+            if p is not None:
+                self.prompt = p
+                log(f"Voice for this video: {cfg['_voice_id']}")
+            else:
+                log(f"Voice '{cfg['_voice_id']}' is not in the voice library yet - using the channel voice")
+
+    def _library_prompt(self, vid):
+        if vid not in self._library:
+            import voices
+            wav, txt = voices.voice_files(vid)
+            self._library[vid] = (self.model.create_voice_clone_prompt(
+                ref_audio=str(wav), ref_text=txt.read_text(encoding="utf-8").strip()) if wav else None)
+        return self._library[vid]
 
     def _voice_prompt(self, cfg):
         """Same voice in every video: your own recording, or a saved 'channel voice'."""
@@ -372,9 +388,10 @@ class OmniVoiceTTS:
         self.new_voice_files = [saved, saved_txt, style_file]
         return self.model.create_voice_clone_prompt(ref_audio=str(saved), ref_text=sample_text)
 
-    def say(self, text):
+    def say(self, text, voice=None):
+        prompt = (self._library_prompt(voice) if voice else None) or self.prompt
         audio = self.model.generate(
-            text=text, language=self.lang, voice_clone_prompt=self.prompt,
+            text=text, language=self.lang, voice_clone_prompt=prompt,
             num_step=self.steps, speed=self.speed,
         )[0]
         return np.asarray(audio, dtype=np.float32)
@@ -388,14 +405,27 @@ class EdgeTTS:
         self.voice = cfg.get("edge_voice", "bn-BD-PradeepNeural")
         pct = round((float(cfg.get("voice_speed", 1.0)) - 1) * 100)
         self.rate = f"{pct:+d}%"
+        self.lang, self.pitch = cfg.get("language", "bn"), None
+        if cfg.get("_voice_id"):  # closest Microsoft voice to the library voice picked for this video
+            import voices
+            v, p = voices.edge_for(cfg["_voice_id"], self.lang)
+            if v:
+                self.voice, self.pitch = v, p
         self.tmp, self.n, self.new_voice_files = tmp, 0, []
         log("Using Edge TTS voice", self.voice)
 
-    def say(self, text):
+    def say(self, text, voice=None):
         import edge_tts
         self.n += 1
         mp3, wav = self.tmp / f"edge{self.n}.mp3", self.tmp / f"edge{self.n}.wav"
-        asyncio.run(edge_tts.Communicate(text, self.voice, rate=self.rate).save(str(mp3)))
+        name, pitch = self.voice, self.pitch
+        if voice:  # a speaker in a dialogue
+            import voices
+            v, p = voices.edge_for(voice, self.lang)
+            if v:
+                name, pitch = v, p
+        extra = {"pitch": pitch} if pitch else {}
+        asyncio.run(edge_tts.Communicate(text, name, rate=self.rate, **extra).save(str(mp3)))
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ac", "1", "-ar", str(SR), str(wav)])
         a, _ = sf.read(wav, dtype="float32")
         return a
@@ -407,7 +437,7 @@ class SilentTTS:
     def __init__(self, cfg, tmp):
         self.new_voice_files = []
 
-    def say(self, text):
+    def say(self, text, voice=None):
         return np.zeros(int(SR * max(1.2, len(text) * 0.075)), dtype=np.float32)
 
 
@@ -432,7 +462,8 @@ def build_voice(tts, sentences, cfg, max_chars):
     words, methods, ratios = [], [], []
     for i, s in enumerate(sentences, 1):
         log(f"Voice {i}/{len(sentences)}: {s[:50]}")
-        a = tts.say(s)
+        who = cfg.get("_who")
+        a = tts.say(s, voice=who[i - 1]) if who and who[i - 1] else tts.say(s)
         dur = len(a) / SR
         chunks = subtitle_chunks(s, max_chars)
         timed = None
@@ -1091,10 +1122,26 @@ def make_short(script_path: Path, cfg=None, out_dir: Path = None):
     body = clean_script(body)
     if not body.strip():
         raise ValueError("The script is empty after removing labels/timestamps.")
+    import voices as _voices
+    speakers = _voices.parse_voices(meta.get("voices", ""))  # dialogue: "Name: text" lines in their own voices
+    if speakers:
+        body = _voices.mark_speakers(body, speakers)
     sentences, scene_idx, scene_list = split_scenes(body)
+    who = None
+    if speakers:
+        old_idx = scene_idx
+        pairs = list(zip(sentences, old_idx or [None] * len(sentences)))
+        clean, who = _voices.unmark(sentences, speakers)
+        if old_idx is not None:  # keep the scene of each sentence that is left
+            kept = [(re.sub(_voices.MARK + r"\d+" + _voices.MARK, "", a).strip(), b) for a, b in pairs]
+            scene_idx = [b for a, b in kept if a]
+        sentences = clean
+        log("Dialogue voices: " + ", ".join(f"{k}={v}" for k, v in speakers.items()))
     name = script_path.stem
     cfg, cid = resolve_settings(cfg, meta)
     cfg["_first_sentence"] = sentences[0] if sentences else ""
+    cfg["_voice_id"] = re.sub(r"[^a-z0-9_-]", "", str(meta.get("voice_id", "")).strip().lower())  # one voice for the whole video
+    cfg["_who"] = who
     cfg["_cid"], cfg["_name"] = cid, name
     style = cfg["_style"]
     log(f"=== {name}: {len(sentences)} sentences | channel: {cid or 'default'} "
