@@ -94,3 +94,4 @@
 | 2026-12-13 11:41 | nafse-20261213-033030.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-033030-20261213-115806/Ghum-Theke-Uthei-Prothom-Kothata-Ki-Bolen.mp4) | - |
 | 2026-12-13 12:01 | nafse-20261213-033131.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-033131-20261213-122202/Amol-Shuru-Kori-Kintu-Dhore-Rakhte-Pari-Na.mp4) | - |
 | 2026-12-13 12:22 | nafse-20261213-033232.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-033232-20261213-124313/Ontor-Shokto-Hoye-Geche-Norom-Korar-3ti-Amol.mp4) | - |
+| 2026-12-13 12:50 | nafse-20261213-033333.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-033333-20261213-130943/Apni-Hete-Gele-Allah-Doure-Asen.mp4) | - |
