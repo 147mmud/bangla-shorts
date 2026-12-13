@@ -1,0 +1,123 @@
+[
+ {
+  "id": "gombhir-purush",
+  "name": "গম্ভীর পুরুষ",
+  "about": "ভারী, গভীর কণ্ঠ — উপদেশ, বর্ণনা",
+  "style": "male, middle-aged, very low pitch",
+  "ready": true,
+  "samples": [
+   "bn",
+   "en"
+  ]
+ },
+ {
+  "id": "shanto-torun",
+  "name": "শান্ত তরুণ",
+  "about": "নরম, স্পষ্ট তরুণ কণ্ঠ",
+  "style": "male, young adult, moderate pitch",
+  "ready": true,
+  "samples": [
+   "bn",
+   "en"
+  ]
+ },
+ {
+  "id": "murubbi",
+  "name": "বয়স্ক মুরুব্বি",
+  "about": "দাদা/নানা বা বয়স্ক মানুষের কণ্ঠ",
+  "style": "male, elderly, low pitch",
+  "ready": true,
+  "samples": [
+   "bn",
+   "en"
+  ]
+ },
+ {
+  "id": "komol-torunii",
+  "name": "কোমল তরুণী",
+  "about": "নরম, মিষ্টি নারী কণ্ঠ",
+  "style": "female, young adult, moderate pitch",
+  "ready": true,
+  "samples": [
+   "bn",
+   "en"
+  ]
+ },
+ {
+  "id": "poripokko-nari",
+  "name": "পরিণত নারী",
+  "about": "মা বা শিক্ষিকার মতো স্থির কণ্ঠ",
+  "style": "female, middle-aged, low pitch",
+  "ready": true,
+  "samples": [
+   "bn",
+   "en"
+  ]
+ },
+ {
+  "id": "pranobonto-torunii",
+  "name": "প্রাণবন্ত তরুণী",
+  "about": "উজ্জ্বল, হাসিখুশি কণ্ঠ",
+  "style": "female, young adult, high pitch",
+  "ready": true,
+  "samples": [
+   "bn",
+   "en"
+  ]
+ },
+ {
+  "id": "chele-shishu",
+  "name": "ছেলেশিশু",
+  "about": "ছোট ছেলের কণ্ঠ",
+  "style": "male, child, high pitch",
+  "ready": true,
+  "samples": [
+   "bn",
+   "en"
+  ]
+ },
+ {
+  "id": "meye-shishu",
+  "name": "মেয়েশিশু",
+  "about": "ছোট মেয়ের কণ্ঠ",
+  "style": "female, child, very high pitch",
+  "ready": true,
+  "samples": [
+   "bn",
+   "en"
+  ]
+ },
+ {
+  "id": "nafse-kontho",
+  "name": "নফসের কণ্ঠ (এখনকার)",
+  "about": "নফসে মুতমাইন্নাহ চ্যানেলের বর্তমান কণ্ঠ",
+  "style": "",
+  "ready": true,
+  "samples": [
+   "bn",
+   "en"
+  ]
+ },
+ {
+  "id": "tinytoon-kontho",
+  "name": "Tiny Toon-এর কণ্ঠ (এখনকার)",
+  "about": "Tiny Toon Tales চ্যানেলের বর্তমান কণ্ঠ",
+  "style": "",
+  "ready": true,
+  "samples": [
+   "bn",
+   "en"
+  ]
+ },
+ {
+  "id": "vistara-kontho",
+  "name": "Vistara-র কণ্ঠ (এখনকার)",
+  "about": "Vistara Mind চ্যানেলের বর্তমান কণ্ঠ",
+  "style": "",
+  "ready": true,
+  "samples": [
+   "bn",
+   "en"
+  ]
+ }
+]
