@@ -1,0 +1,45 @@
+{
+ "files": [
+  "s01.gif",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.jpg",
+  "s05.gif",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "Foreground: A glowing ornate lantern resting on soft white clouds. Middle: A radiant golden horizon light. Background: Deep blue night sky filled with stars. Ethereal, cinematic lighting, spiritual atmosphere.",
+  "Foreground: A silent, dark city rooftop. Middle: A distant illuminated mosque minaret glowing brightly. Background: A crescent moon and stars in a clear night sky. Peaceful Islamic architecture, serene night.",
+  "Foreground: Soft moonlight streaming through an open arched window. Middle: A patterned prayer mat spread on the floor. Background: Silhouettes of night trees against a starry sky. Serene, spiritual, calm atmosphere.",
+  "Foreground: A single glowing candle. Middle: An open Quran resting on a wooden rehal stand. Background: A soft golden glow fading into deep darkness. Spiritual, peaceful, high contrast, cinematic.",
+  "Foreground: Reflections of stars on a calm, still lake. Middle: Ethereal white mist floating over the water. Background: Dark mountain silhouettes under a midnight sky. Tranquil, nature, spiritual peace.",
+  "Foreground: A majestic mosque dome in the first light of dawn. Middle: Elegant tall minarets. Background: A vibrant, colorful morning sky with orange and purple hues. Peaceful, spiritual, architectural beauty."
+ ],
+ "style": "Cinematic spiritual realism. Palette: midnight blue, radiant gold, and dawn oranges. Lighting: ethereal, high-contrast glows from lanterns, candles, and celestial bodies. Architecture: ornate arched windows and minarets with intricate patterns. Atmosphere: serene, tranquil, divine. Figures wear loose, modest Islamic attire (thobes, hijabs). Focus on soft textures, volumetric mist, and sharp, glowing focal points., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 72840,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  2,
+  2,
+  3,
+  4,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "রাত তিনটা।",
+  "পুরো শহর ঘুমিয়ে।",
+  "ঠিক এই সময় আল্লাহ দুনিয়ার আসমানে নেমে আসেন।",
+  "তিনি বলেন, কে আছো আমাকে ডাকবে, আমি সাড়া দেব।",
+  "কে চাইবে, আমি দেব।",
+  "বুখারি ও মুসলিমে এসেছে এই হাদিস।",
+  "দুই রাকাত পড়ুন, তারপর মন খুলে সব বলুন।",
+  "কেউ শুনবে না, শুধু তিনি শুনবেন।",
+  "আল্লাহ আমাদের তাহাজ্জুদের তৌফিক দিন, আমিন বলুন।",
+  "এরকম ভিডিও পেতে সাবস্ক্রাইব করে রাখুন।"
+ ],
+ "library": {}
+}
