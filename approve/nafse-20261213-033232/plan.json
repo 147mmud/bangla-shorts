@@ -1,0 +1,49 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.gif",
+  "s05.jpg",
+  "s06.gif"
+ ],
+ "prompts": [
+  "Foreground dry cracked earth, middle withered brown grass, background a scorching sun-drenched desert sky with intense heat haze, cinematic lighting, realistic texture, desolate landscape.",
+  "Foreground lush green grass and simple stone grave markers in a peaceful cemetery, middle row of cypress trees, background soft golden afternoon sunlight filtering through leaves, serene atmosphere.",
+  "Foreground wooden prayer beads on an intricate prayer rug, middle soft warm indoor glow, background a glowing crescent moon in the night sky seen through an arched window, peaceful spiritual ambiance.",
+  "Foreground a modest cloth bundle of food placed by a rustic wooden door, middle a narrow ancient stone alley, background bright morning sunlight illuminating the path, charity concept, realistic.",
+  "Foreground fresh rain-soaked green earth, middle delicate new sprouts emerging from the soil, background dramatic sky with dark clouds parting to reveal bright sunlight, theme of hope and renewal.",
+  "Foreground wooden tasbih beads resting on a smooth river stone, middle clear flowing water of a stream, background a golden sunrise over misty green mountains, tranquil Islamic nature scene."
+ ],
+ "style": "Cinematic realism with rich textures. Palette: Warm ochres, deep emerald greens, and ethereal gold. Lighting: High-contrast natural light, from harsh desert sun to soft lunar glows. Style: Contemplative and serene. Characters: Modest men in white thobes and caps; women in loose, full-coverage hijabs. Focus on tactile details: weathered wood, woven rugs, and polished stone., high quality illustration, sharp focus, rich detail, beautiful lighting, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 94507,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  2,
+  3,
+  3,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "নামাজে মন বসে না, কুরআনেও চোখ ভেজে না?",
+  "অন্তর কি শক্ত হয়ে গেছে?",
+  "প্রথম আমল, কবর জিয়ারত করুন।",
+  "মুসলিম শরিফে এসেছে, তা আখিরাতের কথা মনে করিয়ে দেয়।",
+  "দ্বিতীয়, প্রতিদিন কিছুক্ষণ জিকির করুন।",
+  "আস্তাগফিরুল্লাহ, সুবহানাল্লাহ।",
+  "তৃতীয়, অসহায় কারও পাশে দাঁড়ান।",
+  "অন্যের কষ্ট বুঝলে নিজের অন্তর নরম হয়।",
+  "বৃষ্টি যেমন শুকনো মাটিকে নরম করে।",
+  "আল্লাহ আমাদের অন্তর নরম করে দিন, আমিন লিখুন।",
+  "এমন ভিডিও নিয়মিত পেতে সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s06.jpg": "118.jpg"
+ }
+}
