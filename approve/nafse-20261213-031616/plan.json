@@ -1,0 +1,43 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.gif",
+  "s05.jpg",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "A solitary tree bowing low in a fierce storm, foreground. Dense black clouds swirling in the middle ground. A dramatic sky illuminated by brilliant flashes of lightning in the background. Cinematic, powerful nature.",
+  "A tiny green sprout emerging from between grey stones in the foreground. Dark, wet soil in the middle ground. Soft, golden sunlight breaking through clouds after a rainstorm in the background. Macro photography, hopeful atmosphere.",
+  "A thorny rose branch in the foreground. Glistening dewdrops clinging to leaves in the middle ground. Soft, ethereal dawn light illuminating a misty horizon in the background. Peaceful, high-detail nature photography.",
+  "Raindrops on a glass window pane in the foreground. A warm, glowing traditional lantern on a sill in the middle ground. A moody, cloudy evening sky in the background. Cozy, peaceful atmosphere, soft focus.",
+  "Divine sunbeams piercing through heavy clouds in the foreground. A vast, lush green field in the middle ground. A vibrant rainbow stretching across the sky in the background. Serene landscape, cinematic lighting.",
+  "An ornate golden lantern glowing warmly in the foreground. The elegant silhouette of a mosque dome in the middle ground. Clouds illuminated by the soft light of dusk in the background. Islamic architecture, peaceful and spiritual."
+ ],
+ "style": "Cinematic spiritual realism. Palette: deep charcoal, emerald, and radiant gold. Lighting: dramatic chiaroscuro, divine sunbeams, and warm lantern glows. Style: high-detail nature photography with an ethereal, peaceful atmosphere. Any figures wear loose, modest Islamic attire: full hijabs for women, thobes and caps for men. Consistent textures of weathered stone, glistening water, and ornate golden metalwork., high quality illustration, sharp focus, rich detail, beautiful lighting, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 93135,
+ "scene_idx": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "জীবনে বিপদ এলেই কি মনে হয়, আল্লাহ রাগ করেছেন?",
+  "বুখারি শরিফে এসেছে, আল্লাহ যার কল্যাণ চান, তাকে পরীক্ষায় ফেলেন।",
+  "মুমিনের গায়ে একটা কাঁটা বিঁধলেও তার গুনাহ মাফ হয়।",
+  "কখনো বিপদ আসে, যেন আমরা আবার সিজদায় ফিরি।",
+  "তাই বিপদে বলুন, আলহামদুলিল্লাহ।",
+  "এটাও তাঁর ভালোবাসার এক রূপ।",
+  "আল্লাহ আমাদের বিপদে ধৈর্য দিন, আমিন লিখুন।",
+  "প্রতিদিন এমন ভিডিও পেতে চ্যানেলটি সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s06.jpg": "106.jpg"
+ }
+}
