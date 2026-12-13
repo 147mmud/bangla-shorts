@@ -1,0 +1,54 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.gif",
+  "s05.jpg",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "Foreground of bright morning sunlight pouring through an arched wooden window, middle ground of a simple bed with a rumpled sheet, background of a clear blue sky. Peaceful atmosphere, photorealistic.",
+  "Foreground of a traditional desert traveler tent on a sandy path, middle ground of dying fire embers with faint smoke, background of soft golden dawn light over distant dunes. Serene Islamic desert scene.",
+  "Foreground of water flowing smoothly from an ornate brass jug, middle ground of a traditional stone ablution fountain, background of soft morning sunlight glowing through mosque courtyard arches. Serene, photorealistic.",
+  "Foreground of a beautifully patterned Islamic prayer rug spread near a sunlit window, middle ground of wooden tasbih prayer beads resting gracefully, background of lush green trees outside. Peaceful, warm lighting.",
+  "Foreground of a glowing crescent moon, middle ground of elegant mosque dome silhouettes, background of a dense field of sparkling stars in the dark night sky. Cinematic Islamic photography.",
+  "Foreground of wooden prayer beads resting on a smooth riverside stone, middle ground of gently flowing clear river water, background of a magnificent sunrise behind lush green mountains. Serene photorealistic landscape."
+ ],
+ "style": "Cinematic photorealism with soft, diffused natural lighting (dawn/dusk). Palette: warm golds, serene blues, and earthy textures. Characters: Men wear modest white thobes and prayer caps; women wear loose-fitting teal abayas with full hijabs. Focus on spiritual solitude, Islamic architecture, and nature. Every scene maintains a peaceful, modest, and high-contrast aesthetic., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 34453,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  3,
+  3,
+  4,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "চোখ খুলে দেখলেন, সূর্য উঠে গেছে।",
+  "মনটা ভেঙে গেল?",
+  "এক সফরে রাসূল (সা.) ও সাহাবিরাও ঘুমিয়ে ছিলেন।",
+  "জাগলেন সূর্য ওঠার পর।",
+  "বুখারি ও মুসলিমে এসেছে, ঘুমে নামাজ ছুটে গেলে মনে পড়ামাত্র পড়ে নাও।",
+  "তাই দেরি না করে এখনই উঠে পড়ে নিন।",
+  "আর আন্তরিকভাবে তওবা করুন।",
+  "আজ রাতে নতুন করে চেষ্টা করুন।",
+  "হতাশা শয়তানের ফাঁদ।",
+  "আল্লাহ আমাদের কোনো নামাজ যেন না ছুটে যায়, আমিন লিখুন।",
+  "এমন ভিডিও নিয়মিত পেতে সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s01.jpg": "073.jpg",
+  "s02.jpg": "032.jpg",
+  "s03.jpg": "057.jpg",
+  "s04.jpg": "116.jpg",
+  "s05.jpg": "084.jpg",
+  "s06.jpg": "106.jpg"
+ }
+}
