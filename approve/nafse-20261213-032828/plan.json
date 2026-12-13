@@ -1,0 +1,50 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.gif",
+  "s05.jpg",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "Foreground features a lush green field under simultaneous gentle sun rays and soft rain, middle ground displays a vibrant full rainbow arching across, background shows a serene cloudy and bright blue sky, cinematic lighting, peaceful Islamic nature scene.",
+  "Foreground showcases a closed holy Quran resting on an ornate wooden rehal stand, middle ground bathes in warm golden light, background reveals the elegant, calligraphy-free architecture of a mosque interior, peaceful and spiritual atmosphere.",
+  "Foreground highlights a thriving date palm tree heavy with ripe dates, middle ground presents a lush green garden with vibrant foliage, background glows under bright midday sunlight, serene and modest Islamic landscape.",
+  "Foreground features a small traditional glowing lantern standing resiliently amidst a gentle storm, middle ground shows falling raindrops catching the light, background displays a deep stormy dark sky, dramatic and evocative.",
+  "Foreground displays vibrant green leaves glistening brightly after a storm, middle ground leads along a quiet garden pathway, background opens up to a clear, tranquil post-storm sky, fresh and peaceful atmosphere.",
+  "Foreground shows a smooth tasbih resting on a riverside stone, middle ground captures gently flowing river water, background reveals majestic green hills under a glowing sunrise, tranquil Islamic nature scene."
+ ],
+ "style": "Art style: Cinematic, realistic Islamic nature documentary. Palette: Natural greens, warm golds, sky blues, and earthy tones. Lighting: Soft, divine golden hour rays, dramatic post-storm glow. Recurring elements: Ornate wooden rehal, holy Quran, brass lanterns, smooth tasbih beads, lush Islamic gardens, pristine mosques with calligraphy-free architecture. Strict adherence to modesty: no people, no animals, purely tranquil landscapes and sacred objects., high quality illustration, sharp focus, rich detail, beautiful lighting, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 37497,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  3,
+  3,
+  4,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "সুখ এলেও লাভ, দুঃখ এলেও লাভ।",
+  "এমন মানুষ কে?",
+  "রাসূল (সা.) বলেছেন, মুমিনের ব্যাপারটা আশ্চর্যজনক।",
+  "তার সবকিছুই কল্যাণকর।",
+  "সুখে সে শুকরিয়া করে, তাতে কল্যাণ।",
+  "দুঃখে সে সবর করে, তাতেও কল্যাণ।",
+  "মুসলিম শরিফে এসেছে।",
+  "আর আল্লাহ ওয়াদা করেছেন, শুকরিয়া করলে আরও বাড়িয়ে দেবেন।",
+  "সূরা ইবরাহিম, আয়াত সাত।",
+  "আল্লাহ আমাদের শোকরগুজার ও ধৈর্যশীল বানান, আমিন লিখুন।",
+  "এমন ভিডিও নিয়মিত পেতে সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s05.jpg": "082.jpg",
+  "s06.jpg": "033.jpg"
+ }
+}
