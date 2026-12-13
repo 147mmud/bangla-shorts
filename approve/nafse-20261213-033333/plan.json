@@ -1,0 +1,49 @@
+{
+ "files": [
+  "s01.gif",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.jpg",
+  "s05.jpg",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "Foreground features a glowing earthen oil lamp resting on a sea of soft clouds, middle ground shows a distant horizon, background displays a serene pink sunset.",
+  "Foreground features an illuminated path leading toward a grand mosque, middle ground has a neat row of warm traditional lanterns, background shows a gentle twilight sky.",
+  "Foreground features a closed Holy Quran placed upon a wooden rehal, middle ground glows with soft golden light, background reveals the intricate arches of a mosque mihrab.",
+  "Foreground features morning light streaming through an open window, middle ground shows a neatly laid prayer rug on the floor, background overlooks a peaceful green garden.",
+  "Foreground features the reflection of a bright moon on a tranquil lake, middle ground has a soft layer of morning mist, background displays a vast starry night sky.",
+  "Foreground features the majestic dome of a mosque bathed in early morning light, middle ground shows tall elegant minarets, background reveals a glowing golden sunrise sky."
+ ],
+ "style": "Cinematic 3D animation style, serene Islamic aesthetic. Unified warm color palette of soft gold, twilight blue, and gentle pink. Lighting is ethereal, glowing, and divine with volumetric rays and soft shadows. Recurring elements feature modest Islamic architecture, traditional lanterns, natural tranquility, and sacred objects without human figures. Peaceful, reverent, and cohesive mood., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 27647,
+ "scene_idx": [
+  0,
+  1,
+  2,
+  3,
+  3,
+  4,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "আল্লাহ বলেন, বান্দা আমার দিকে এক বিঘত এগোলে, আমি এক হাত এগোই।",
+  "সে হেঁটে এলে, আমি তার দিকে দৌড়ে যাই।",
+  "হাদিসে কুদসি, বুখারি ও মুসলিমে এসেছে।",
+  "তাহলে দূরত্ব কোথায়?",
+  "আমাদের দিক থেকেই।",
+  "আজ নামাজের পর দুই মিনিট নিজের ভাষায় তাঁর সাথে কথা বলুন।",
+  "তিনি কাছেই আছেন।",
+  "আল্লাহ আমাদের তাঁর প্রিয় বান্দা বানান, আমিন বলুন।",
+  "প্রতিদিন এমন ভিডিও পেতে চ্যানেলটি সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s02.jpg": "041.jpg",
+  "s03.jpg": "087.jpg",
+  "s04.jpg": "044.jpg",
+  "s05.jpg": "071.jpg",
+  "s06.jpg": "106.jpg"
+ }
+}
