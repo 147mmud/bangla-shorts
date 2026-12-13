@@ -1,0 +1,52 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.jpg",
+  "s05.jpg",
+  "s06.gif"
+ ],
+ "prompts": [
+  "Foreground: two ornate closed wooden doors on either side. Middle: a narrow cobblestone alleyway. Background: a moody, cloudy afternoon sky over traditional Islamic architecture. Cinematic lighting, peaceful atmosphere.",
+  "Foreground: a broken clay pot on a rustic surface. Middle: an old wooden table in a dimly lit room. Background: a flickering lantern casting soft golden light. Serene, contemplative Islamic aesthetic.",
+  "Foreground: a rustic wooden bridge connecting two grassy banks. Middle: a calm, reflective river. Background: soft morning light illuminating a peaceful landscape. Tranquil and spiritual atmosphere.",
+  "Foreground: bright sunlight streaming through an open arched doorway. Middle: a clean, polished stone floor of a quiet room. Background: a lush green garden visible outside. Peaceful, divine light.",
+  "Foreground: a vibrant rainbow stretching across a clear post-rain sky. Middle: a vast, lush green field. Background: a distant elegant mosque minaret silhouetted against the horizon. Serene Islamic landscape.",
+  "Foreground: traditional prayer beads (tasbih) resting on a smooth stone by the riverbank. Middle: clear flowing water. Background: a breathtaking sunrise over misty green hills. Spiritual, calm, nature-focused."
+ ],
+ "style": "Cinematic photorealistic Islamic aesthetic with a serene, contemplative mood. Palette features warm amber, sage green, weathered wood, and muted stone. Lighting emphasizes gentle volumetric sunlight, misty dawns, and golden lantern glows. Focus on Islamic architecture, tranquil nature, and spiritual still lifes. Any visible human figures wear modest, loose-fitting thobes or fully covered hijabs. Strictly no animals., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 11165,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  2,
+  2,
+  3,
+  3,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "কারও সাথে কথা বন্ধ?",
+  "তিন দিন, এক সপ্তাহ, নাকি এক বছর?",
+  "রাসূল (সা.) বলেছেন, কোনো মুসলিমের জন্য তার ভাইকে তিন দিনের বেশি ত্যাগ করা বৈধ নয়।",
+  "আর তাদের মধ্যে উত্তম সে, যে আগে সালাম দেয়।",
+  "বুখারি ও মুসলিমে এসেছে।",
+  "আগে সালাম দেওয়া হার নয়।",
+  "এটা আল্লাহর কাছে জয়।",
+  "আজই একটা মেসেজ দিন, আসসালামু আলাইকুম।",
+  "আল্লাহ আমাদের ভাঙা সম্পর্ক জোড়া লাগিয়ে দিন, আমিন লিখুন।",
+  "এমন আরও ভিডিও পেতে সাবস্ক্রাইব করে রাখুন।"
+ ],
+ "library": {
+  "s01.jpg": "072.jpg",
+  "s02.jpg": "023.jpg",
+  "s03.jpg": "001.jpg",
+  "s04.jpg": "047.jpg",
+  "s05.jpg": "034.jpg",
+  "s06.jpg": "118.jpg"
+ }
+}
