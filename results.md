@@ -97,3 +97,4 @@
 | 2026-12-13 12:50 | nafse-20261213-033333.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-033333-20261213-130943/Apni-Hete-Gele-Allah-Doure-Asen.mp4) | - |
 | 2026-12-13 13:17 | nafse-20261213-033535.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-033535-20261213-134106/He-Proshanto-Atma-Sob-Obosthay-Shanto-Thakar-Mulmontro.mp4) | - |
 | 2026-12-13 13:41 | nafse-20261213-033636.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-033636-20261213-140310/Nafse-Mutmainnahr-Pokkho-Theke-Apnar-Jonno-Bishes-Doa.mp4) | - |
+| 2026-12-13 14:05 | rm-nafse-20261213-024254-1.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-rm-nafse-20261213-024254-1-20261213-143043/Namaje-Oloshota-Ashole-Kisher-Lokkhon-Hridoysparshi-Upolobdhi.mp4) | - |
