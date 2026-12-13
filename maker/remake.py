@@ -302,7 +302,7 @@ def process_job(job: Path):
             sources.append(("url", line.split()[0]))
     if not sources:
         raise ValueError("No links or files found in the remake job.")
-    keep = ["channel", "channel_name", "language", "style", "colors", "highlight", "about", "pick_images", "voice_engine"]
+    keep = ["channel", "channel_name", "language", "style", "colors", "highlight", "about", "pick_images", "voice_engine", "voice_id"]
     flow = str(meta.get("maker", "")).strip().lower() == "flow"  # 3D clips will be made in Google Flow
     results = []
     for n, (kind, ref) in enumerate(sources, 1):
