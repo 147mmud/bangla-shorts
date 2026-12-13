@@ -101,6 +101,11 @@ channels:
     default_tags: ["motivation", "mindset", "shorts"]
     default_description: "#shorts #motivation"
     # Not auto-posted: you upload Vistara videos yourself from Shorts Studio (download button).
+  personal:
+    # "নিজের ভিডিও" in Shorts Studio: a video for no channel. Never posted anywhere - just download it.
+    name: " "
+    default_tags: ["shorts"]
+    default_description: "#shorts"
 
 # ---------- CAPTIONS ----------
 # caption_mode (per channel above, or "captions: ..." in a script):
