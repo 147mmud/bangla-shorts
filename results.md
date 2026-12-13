@@ -89,3 +89,4 @@
 | 2026-12-13 10:16 | nafse-20261213-032525.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-032525-20261213-103221/Amra-Keno-Ei-Duniyay-Eshechi-Shohoj-Uttor.mp4) | - |
 | 2026-12-13 10:36 | nafse-20261213-032626.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-032626-20261213-104956/Asol-Sofol-Ke-Duniyar-Hisab-Bonam-Akhirater-Hisab.mp4) | - |
 | 2026-12-13 10:50 | nafse-20261213-032727.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-032727-20261213-110635/Onu-Poriman-Bhalo-Kajo-Haray-Na.mp4) | - |
+| 2026-12-13 11:06 | nafse-20261213-032828.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-032828-20261213-112227/Muminer-Sobkichui-Kollankor-Kivabe.mp4) | - |
