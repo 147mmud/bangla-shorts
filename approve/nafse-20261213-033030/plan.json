@@ -1,0 +1,54 @@
+{
+ "files": [
+  "s01.jpg",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.jpg",
+  "s05.jpg",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "Foreground: First rays of dawn coming through a window. Middle: A white sheer curtain gently moving. Background: A serene pink morning sky, peaceful Islamic atmosphere.",
+  "Foreground: Sunrise over a mist-covered river. Middle: A small wooden boat drifting. Background: A glowing golden morning sky, tranquil and modest.",
+  "Foreground: A closed Quran resting on a wooden rehal. Middle: Soft morning light illuminating the pages. Background: A peaceful green garden, respectful and modest.",
+  "Foreground: Dew-kissed green leaves. Middle: A vibrant blooming flower garden. Background: A bright, peaceful morning sky, natural and serene.",
+  "Foreground: A tranquil, birdless morning sky with soft floating clouds. Middle: A majestic mosque minaret. Background: A clear blue sky, elegant Islamic architecture.",
+  "Foreground: A glowing clay lantern resting above a sea of clouds. Middle: The distant horizon. Background: A pink dawn sky, peaceful and spiritual."
+ ],
+ "style": "Art style: cinematic 3D animation, peaceful, modest Islamic aesthetic. Palette: pastel pinks, morning gold, soft greens, serene blues. Lighting: ethereal dawn light, gentle rays, glowing lanterns. No people, no animals, no revealing clothing. Focus on nature, mosques, Quran, and light for a spiritual, heart-softening atmosphere., high quality illustration, sharp focus, rich detail, beautiful lighting, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 13546,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  3,
+  3,
+  4,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "চোখ খুলেই প্রথমে কী করেন?",
+  "মোবাইল হাতে নেন?",
+  "গতরাতে অনেকে ঘুমিয়েছিল, আর জাগেনি।",
+  "আপনি জেগেছেন।",
+  "রাসূল (সা.) ঘুম থেকে উঠে বলতেন, আলহামদু লিল্লাহিল্লাজি আহইয়ানা বাদা মা আমাতানা ওয়া ইলাইহিন নুশুর।",
+  "সব প্রশংসা আল্লাহর, যিনি মৃত্যুর পর আমাদের জীবন দিলেন।",
+  "বুখারি শরিফে এসেছে।",
+  "প্রতিটি সকাল নতুন সুযোগ।",
+  "নতুন করে শুরু করার।",
+  "আল্লাহ আমাদের প্রতিটি সকাল বরকতময় করুন, আমিন লিখুন।",
+  "প্রতিদিন এমন ভিডিও পেতে চ্যানেলটি সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s01.jpg": "018.jpg",
+  "s02.jpg": "091.jpg",
+  "s03.jpg": "020.jpg",
+  "s04.jpg": "051.jpg",
+  "s05.jpg": "015.jpg",
+  "s06.jpg": "106.jpg"
+ }
+}
