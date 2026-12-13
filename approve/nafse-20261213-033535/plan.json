@@ -1,0 +1,52 @@
+{
+ "files": [
+  "s01.gif",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.gif",
+  "s05.jpg",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "Foreground: Tasbih resting on a smooth river stone. Middle ground: A gentle river flowing. Background: Lush green mountains under a golden sunrise, serene Islamic nature landscape, cinematic lighting.",
+  "Foreground: A closed Quran resting on a wooden rehal. Middle ground: Soft golden rays of light filtering through. Background: Blurred traditional Islamic mosque arches, peaceful and reverent atmosphere.",
+  "Foreground: A steadfast lighthouse on a stormy sea. Middle ground: Raging ocean waves with sea spray. Background: Dramatic cloudy dark sky, epic cinematic composition.",
+  "Foreground: Morning mist hovering over a calm lake. Middle ground: Tall pine trees standing silently. Background: Soft pink and orange sunrise sky, tranquil and modest landscape.",
+  "Foreground: A clear flowing stream in a lush green heavenly garden. Middle ground: Vibrant rows of colorful flowers. Background: Bright divine light filtering through canopy, peaceful paradise scenery.",
+  "Foreground: A glowing traditional clay oil lamp resting above a sea of clouds. Middle ground: The vast open horizon. Background: Vibrant pink and orange sunset sky, tranquil and serene."
+ ],
+ "style": "Art style: cinematic, serene realism. Palette: golden sunrise tones, lush greens, deep blues, and soft pinks. Lighting: divine, volumetric golden hour rays and gentle glows. Recurring elements: Islamic nature landscapes, rivers, traditional lamps, and the Quran on a rehal. Modest, reverent, and peaceful atmosphere throughout., cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 91796,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  2,
+  3,
+  3,
+  4,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "সবকিছু হারিয়েও কেউ কেউ শান্ত থাকে।",
+  "কীভাবে?",
+  "আল্লাহ বলেন, জেনে রাখো, আল্লাহর জিকিরেই অন্তর প্রশান্ত হয়।",
+  "সূরা রাদ, আয়াত আটাশ।",
+  "প্রশান্তি বাইরের পরিস্থিতিতে নয়।",
+  "রবের সাথে সম্পর্কে।",
+  "আর এমন আত্মাকেই আল্লাহ ডাকবেন, হে প্রশান্ত আত্মা।",
+  "তোমার রবের দিকে ফিরে এসো।",
+  "সন্তুষ্ট হয়ে, সন্তোষভাজন হয়ে।",
+  "সূরা ফাজর, আয়াত সাতাশ ও আটাশ।",
+  "আল্লাহ আমাদের সবাইকে নফসে মুতমাইন্নাহ দান করুন, আমিন বলুন।",
+  "প্রশান্তির এই যাত্রায় সাথে থাকতে সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s05.jpg": "059.jpg",
+  "s06.jpg": "106.jpg"
+ }
+}
