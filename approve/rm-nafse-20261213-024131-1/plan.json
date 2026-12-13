@@ -1,0 +1,53 @@
+{
+ "files": [
+  "s01.gif",
+  "s02.gif",
+  "s03.gif",
+  "s04.gif",
+  "s05.gif",
+  "s06.gif"
+ ],
+ "prompts": [
+  "file: remake/inbox/rm-nafse-20261213-024131-1-img1.jpg",
+  "file: remake/inbox/rm-nafse-20261213-024131-1-img2.jpg",
+  "file: remake/inbox/rm-nafse-20261213-024131-1-img3.jpg",
+  "file: remake/inbox/rm-nafse-20261213-024131-1-img4.jpg",
+  "file: remake/inbox/rm-nafse-20261213-024131-1-img5.jpg",
+  "file: remake/inbox/rm-nafse-20261213-024131-1-img6.jpg"
+ ],
+ "style": "cinematic film still, anamorphic lens, dramatic volumetric light, rich colour grading, shallow depth of field, sharp focus, 8k detail, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 96540,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  2,
+  3,
+  3,
+  4,
+  4,
+  4,
+  5,
+  5,
+  5
+ ],
+ "sentences": [
+  "Have you ever felt an invisible weight crushing your heart?",
+  "Every small mistake, every harsh word, builds a heavy burden on our soul.",
+  "We carry the pain of missed prayers, silent envy, and pride without realizing it.",
+  "Our steps grow weary under the quiet weight of our sins.",
+  "Yet Allah has granted us a divine remedy so simple, yet immeasurably powerful.",
+  "It is the sincere utterance of Astaghfirullah.",
+  "With every whispered plea for forgiveness, a dark stain is washed away from the heart.",
+  "The crushing load begins to crumble into dust.",
+  "Repentance does not only erase our missteps;",
+  "it breathes peace into a tired spirit.",
+  "You stand taller, lighter, enveloped in Allah’s boundless mercy.",
+  "Never sleep carrying yesterday’s heavy sins.",
+  "Turn back to your Creator tonight, and whisper: Astaghfirullah.",
+  "Has your soul found peace in Istighfar today?"
+ ],
+ "library": {}
+}
