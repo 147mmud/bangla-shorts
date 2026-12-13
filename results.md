@@ -73,3 +73,4 @@
 | 2026-12-13 00:36 | nafse-20261213-031111.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-031111-20261213-004757/Musa-O-Khizir-Ja-Chokhe-Dekha-Jay-Na.mp4) | - |
 | 2026-12-13 01:55 | nafse-20261213-031010.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-031010-20261213-020828/Kup-Theke-Rajsinghashon-Yusuf-Er-Dhoirjo.mp4) | - |
 | 2026-12-13 02:12 | nafse-20261213-031212.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-031212-20261213-022531/Guhay-Ghumiye-Tinsho-Noy-Bochor-Ashabe-Kahfer-Iman.mp4) | - |
+| 2026-12-13 02:25 | nafse-20261213-031313.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-031313-20261213-023645/Fojore-Uthte-Paren-Na-Ei-Tinti-Kaj-Korun.mp4) | - |
