@@ -1,0 +1,1316 @@
+{
+ "version": 1,
+ "size": [
+  1080,
+  1920
+ ],
+ "seconds": 65.21,
+ "language": "en",
+ "style": {
+  "font": "Noto Serif",
+  "font_size": 76,
+  "text_color": "#F3E9D2",
+  "highlight_color": "#E8C27A",
+  "subtitle_position": 75,
+  "subtitle_anim": "fade",
+  "caption_mode": "sweep"
+ },
+ "top_text": {
+  "text": "নফসে মুতমাইন্নাহ",
+  "color": "#E8C27A",
+  "size": 57
+ },
+ "cues": [
+  {
+   "id": 1,
+   "start": 0.3,
+   "end": 2.6,
+   "text": "Have you ever felt an invisible",
+   "words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": 2,
+   "start": 2.6,
+   "end": 4.33,
+   "text": "weight crushing your heart?",
+   "words": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": 3,
+   "start": 4.88,
+   "end": 6.6,
+   "text": "Every small mistake,",
+   "words": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": 4,
+   "start": 6.6,
+   "end": 7.72,
+   "text": "every harsh word,",
+   "words": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": 5,
+   "start": 7.72,
+   "end": 9.12,
+   "text": "builds a heavy burden on our",
+   "words": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id": 6,
+   "start": 9.12,
+   "end": 9.8,
+   "text": "soul.",
+   "words": [
+    22
+   ]
+  },
+  {
+   "id": 7,
+   "start": 10.35,
+   "end": 12.07,
+   "text": "We carry the pain of missed",
+   "words": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "id": 8,
+   "start": 12.07,
+   "end": 12.85,
+   "text": "prayers,",
+   "words": [
+    29
+   ]
+  },
+  {
+   "id": 9,
+   "start": 12.85,
+   "end": 13.93,
+   "text": "silent envy,",
+   "words": [
+    30,
+    31
+   ]
+  },
+  {
+   "id": 10,
+   "start": 13.93,
+   "end": 15.82,
+   "text": "and pride without realizing it.",
+   "words": [
+    32,
+    33,
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "id": 11,
+   "start": 16.37,
+   "end": 18.35,
+   "text": "Our steps grow weary under the",
+   "words": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "id": 12,
+   "start": 18.35,
+   "end": 20.17,
+   "text": "quiet weight of our sins.",
+   "words": [
+    43,
+    44,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "id": 13,
+   "start": 20.72,
+   "end": 22.52,
+   "text": "Yet Allah has granted us a",
+   "words": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "id": 14,
+   "start": 22.52,
+   "end": 24.16,
+   "text": "divine remedy so simple,",
+   "words": [
+    54,
+    55,
+    56,
+    57
+   ]
+  },
+  {
+   "id": 15,
+   "start": 24.16,
+   "end": 25.98,
+   "text": "yet immeasurably powerful.",
+   "words": [
+    58,
+    59,
+    60
+   ]
+  },
+  {
+   "id": 16,
+   "start": 26.53,
+   "end": 28.49,
+   "text": "It is the sincere utterance of",
+   "words": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+   ]
+  },
+  {
+   "id": 17,
+   "start": 28.49,
+   "end": 29.82,
+   "text": "Astaghfirullah.",
+   "words": [
+    67
+   ]
+  },
+  {
+   "id": 18,
+   "start": 30.37,
+   "end": 32.47,
+   "text": "With every whispered plea for",
+   "words": [
+    68,
+    69,
+    70,
+    71,
+    72
+   ]
+  },
+  {
+   "id": 19,
+   "start": 32.47,
+   "end": 33.55,
+   "text": "forgiveness,",
+   "words": [
+    73
+   ]
+  },
+  {
+   "id": 20,
+   "start": 33.55,
+   "end": 35.31,
+   "text": "a dark stain is washed away from",
+   "words": [
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "id": 21,
+   "start": 35.31,
+   "end": 36.11,
+   "text": "the heart.",
+   "words": [
+    81,
+    82
+   ]
+  },
+  {
+   "id": 22,
+   "start": 36.66,
+   "end": 38.46,
+   "text": "The crushing load begins to",
+   "words": [
+    83,
+    84,
+    85,
+    86,
+    87
+   ]
+  },
+  {
+   "id": 23,
+   "start": 38.46,
+   "end": 39.9,
+   "text": "crumble into dust.",
+   "words": [
+    88,
+    89,
+    90
+   ]
+  },
+  {
+   "id": 24,
+   "start": 40.45,
+   "end": 42.45,
+   "text": "Repentance does not only erase",
+   "words": [
+    91,
+    92,
+    93,
+    94,
+    95
+   ]
+  },
+  {
+   "id": 25,
+   "start": 42.45,
+   "end": 43.61,
+   "text": "our missteps;",
+   "words": [
+    96,
+    97
+   ]
+  },
+  {
+   "id": 26,
+   "start": 44.16,
+   "end": 46.14,
+   "text": "it breathes peace into a tired",
+   "words": [
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+   ]
+  },
+  {
+   "id": 27,
+   "start": 46.14,
+   "end": 46.84,
+   "text": "spirit.",
+   "words": [
+    104
+   ]
+  },
+  {
+   "id": 28,
+   "start": 47.39,
+   "end": 49.37,
+   "text": "You stand taller, lighter,",
+   "words": [
+    105,
+    106,
+    107,
+    108
+   ]
+  },
+  {
+   "id": 29,
+   "start": 49.37,
+   "end": 50.91,
+   "text": "enveloped in Allah’s boundless",
+   "words": [
+    109,
+    110,
+    111,
+    112
+   ]
+  },
+  {
+   "id": 30,
+   "start": 50.91,
+   "end": 51.75,
+   "text": "mercy.",
+   "words": [
+    113
+   ]
+  },
+  {
+   "id": 31,
+   "start": 52.3,
+   "end": 54.36,
+   "text": "Never sleep carrying yesterday’s",
+   "words": [
+    114,
+    115,
+    116,
+    117
+   ]
+  },
+  {
+   "id": 32,
+   "start": 54.36,
+   "end": 55.46,
+   "text": "heavy sins.",
+   "words": [
+    118,
+    119
+   ]
+  },
+  {
+   "id": 33,
+   "start": 56.01,
+   "end": 57.31,
+   "text": "Turn back to your Creator",
+   "words": [
+    120,
+    121,
+    122,
+    123,
+    124
+   ]
+  },
+  {
+   "id": 34,
+   "start": 57.31,
+   "end": 58.11,
+   "text": "tonight,",
+   "words": [
+    125
+   ]
+  },
+  {
+   "id": 35,
+   "start": 58.11,
+   "end": 58.65,
+   "text": "and whisper:",
+   "words": [
+    126,
+    127
+   ]
+  },
+  {
+   "id": 36,
+   "start": 58.65,
+   "end": 60.35,
+   "text": "Astaghfirullah.",
+   "words": [
+    128
+   ]
+  },
+  {
+   "id": 37,
+   "start": 60.9,
+   "end": 62.7,
+   "text": "Has your soul found peace in",
+   "words": [
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "id": 38,
+   "start": 62.7,
+   "end": 64.06,
+   "text": "Istighfar today?",
+   "words": [
+    135,
+    136
+   ]
+  }
+ ],
+ "sentences": [
+  "Have you ever felt an invisible weight crushing your heart?",
+  "Every small mistake, every harsh word, builds a heavy burden on our soul.",
+  "We carry the pain of missed prayers, silent envy, and pride without realizing it.",
+  "Our steps grow weary under the quiet weight of our sins.",
+  "Yet Allah has granted us a divine remedy so simple, yet immeasurably powerful.",
+  "It is the sincere utterance of Astaghfirullah.",
+  "With every whispered plea for forgiveness, a dark stain is washed away from the heart.",
+  "The crushing load begins to crumble into dust.",
+  "Repentance does not only erase our missteps;",
+  "it breathes peace into a tired spirit.",
+  "You stand taller, lighter, enveloped in Allah’s boundless mercy.",
+  "Never sleep carrying yesterday’s heavy sins.",
+  "Turn back to your Creator tonight, and whisper: Astaghfirullah.",
+  "Has your soul found peace in Istighfar today?"
+ ],
+ "words": [
+  {
+   "w": "Have",
+   "s": 0.58,
+   "e": 1.22,
+   "i": 0
+  },
+  {
+   "w": "you",
+   "s": 1.22,
+   "e": 1.32,
+   "i": 0
+  },
+  {
+   "w": "ever",
+   "s": 1.32,
+   "e": 1.52,
+   "i": 0
+  },
+  {
+   "w": "felt",
+   "s": 1.52,
+   "e": 1.9,
+   "i": 0
+  },
+  {
+   "w": "an",
+   "s": 1.9,
+   "e": 2.2,
+   "i": 0
+  },
+  {
+   "w": "invisible",
+   "s": 2.2,
+   "e": 2.6,
+   "i": 0
+  },
+  {
+   "w": "weight",
+   "s": 2.6,
+   "e": 2.96,
+   "i": 0
+  },
+  {
+   "w": "crushing",
+   "s": 2.96,
+   "e": 3.32,
+   "i": 0
+  },
+  {
+   "w": "your",
+   "s": 3.32,
+   "e": 3.56,
+   "i": 0
+  },
+  {
+   "w": "heart?",
+   "s": 3.56,
+   "e": 3.8,
+   "i": 0
+  },
+  {
+   "w": "Every",
+   "s": 5.02,
+   "e": 5.52,
+   "i": 1
+  },
+  {
+   "w": "small",
+   "s": 5.52,
+   "e": 5.78,
+   "i": 1
+  },
+  {
+   "w": "mistake,",
+   "s": 5.78,
+   "e": 6.16,
+   "i": 1
+  },
+  {
+   "w": "every",
+   "s": 6.6,
+   "e": 6.8,
+   "i": 1
+  },
+  {
+   "w": "harsh",
+   "s": 6.8,
+   "e": 7.12,
+   "i": 1
+  },
+  {
+   "w": "word,",
+   "s": 7.12,
+   "e": 7.48,
+   "i": 1
+  },
+  {
+   "w": "builds",
+   "s": 7.72,
+   "e": 7.96,
+   "i": 1
+  },
+  {
+   "w": "a",
+   "s": 7.96,
+   "e": 8.12,
+   "i": 1
+  },
+  {
+   "w": "heavy",
+   "s": 8.12,
+   "e": 8.34,
+   "i": 1
+  },
+  {
+   "w": "burden",
+   "s": 8.34,
+   "e": 8.68,
+   "i": 1
+  },
+  {
+   "w": "on",
+   "s": 8.68,
+   "e": 8.96,
+   "i": 1
+  },
+  {
+   "w": "our",
+   "s": 8.96,
+   "e": 9.12,
+   "i": 1
+  },
+  {
+   "w": "soul.",
+   "s": 9.12,
+   "e": 9.38,
+   "i": 1
+  },
+  {
+   "w": "We",
+   "s": 10.5,
+   "e": 10.93,
+   "i": 2
+  },
+  {
+   "w": "carry",
+   "s": 10.93,
+   "e": 11.17,
+   "i": 2
+  },
+  {
+   "w": "the",
+   "s": 11.17,
+   "e": 11.35,
+   "i": 2
+  },
+  {
+   "w": "pain",
+   "s": 11.35,
+   "e": 11.61,
+   "i": 2
+  },
+  {
+   "w": "of",
+   "s": 11.61,
+   "e": 11.79,
+   "i": 2
+  },
+  {
+   "w": "missed",
+   "s": 11.79,
+   "e": 12.07,
+   "i": 2
+  },
+  {
+   "w": "prayers,",
+   "s": 12.07,
+   "e": 12.47,
+   "i": 2
+  },
+  {
+   "w": "silent",
+   "s": 12.85,
+   "e": 13.19,
+   "i": 2
+  },
+  {
+   "w": "envy,",
+   "s": 13.19,
+   "e": 13.55,
+   "i": 2
+  },
+  {
+   "w": "and",
+   "s": 13.93,
+   "e": 14.03,
+   "i": 2
+  },
+  {
+   "w": "pride",
+   "s": 14.03,
+   "e": 14.37,
+   "i": 2
+  },
+  {
+   "w": "without",
+   "s": 14.37,
+   "e": 14.67,
+   "i": 2
+  },
+  {
+   "w": "realizing",
+   "s": 14.67,
+   "e": 15.21,
+   "i": 2
+  },
+  {
+   "w": "it.",
+   "s": 15.21,
+   "e": 15.49,
+   "i": 2
+  },
+  {
+   "w": "Our",
+   "s": 16.54,
+   "e": 16.89,
+   "i": 3
+  },
+  {
+   "w": "steps",
+   "s": 16.89,
+   "e": 17.15,
+   "i": 3
+  },
+  {
+   "w": "grow",
+   "s": 17.15,
+   "e": 17.49,
+   "i": 3
+  },
+  {
+   "w": "weary",
+   "s": 17.49,
+   "e": 17.83,
+   "i": 3
+  },
+  {
+   "w": "under",
+   "s": 17.83,
+   "e": 18.19,
+   "i": 3
+  },
+  {
+   "w": "the",
+   "s": 18.19,
+   "e": 18.35,
+   "i": 3
+  },
+  {
+   "w": "quiet",
+   "s": 18.35,
+   "e": 18.67,
+   "i": 3
+  },
+  {
+   "w": "weight",
+   "s": 18.67,
+   "e": 18.91,
+   "i": 3
+  },
+  {
+   "w": "of",
+   "s": 18.91,
+   "e": 19.09,
+   "i": 3
+  },
+  {
+   "w": "our",
+   "s": 19.09,
+   "e": 19.23,
+   "i": 3
+  },
+  {
+   "w": "sins.",
+   "s": 19.23,
+   "e": 19.53,
+   "i": 3
+  },
+  {
+   "w": "Yet",
+   "s": 21.05,
+   "e": 21.16,
+   "i": 4
+  },
+  {
+   "w": "Allah",
+   "s": 21.16,
+   "e": 21.4,
+   "i": 4
+  },
+  {
+   "w": "has",
+   "s": 21.4,
+   "e": 21.8,
+   "i": 4
+  },
+  {
+   "w": "granted",
+   "s": 21.8,
+   "e": 22.14,
+   "i": 4
+  },
+  {
+   "w": "us",
+   "s": 22.14,
+   "e": 22.38,
+   "i": 4
+  },
+  {
+   "w": "a",
+   "s": 22.38,
+   "e": 22.52,
+   "i": 4
+  },
+  {
+   "w": "divine",
+   "s": 22.52,
+   "e": 22.88,
+   "i": 4
+  },
+  {
+   "w": "remedy",
+   "s": 22.88,
+   "e": 23.22,
+   "i": 4
+  },
+  {
+   "w": "so",
+   "s": 23.22,
+   "e": 23.56,
+   "i": 4
+  },
+  {
+   "w": "simple,",
+   "s": 23.56,
+   "e": 23.96,
+   "i": 4
+  },
+  {
+   "w": "yet",
+   "s": 24.16,
+   "e": 24.34,
+   "i": 4
+  },
+  {
+   "w": "immeasurably",
+   "s": 24.34,
+   "e": 25.06,
+   "i": 4
+  },
+  {
+   "w": "powerful.",
+   "s": 25.06,
+   "e": 25.42,
+   "i": 4
+  },
+  {
+   "w": "It",
+   "s": 26.67,
+   "e": 27.15,
+   "i": 5
+  },
+  {
+   "w": "is",
+   "s": 27.15,
+   "e": 27.29,
+   "i": 5
+  },
+  {
+   "w": "the",
+   "s": 27.29,
+   "e": 27.43,
+   "i": 5
+  },
+  {
+   "w": "sincere",
+   "s": 27.43,
+   "e": 27.77,
+   "i": 5
+  },
+  {
+   "w": "utterance",
+   "s": 27.77,
+   "e": 28.33,
+   "i": 5
+  },
+  {
+   "w": "of",
+   "s": 28.33,
+   "e": 28.49,
+   "i": 5
+  },
+  {
+   "w": "Astaghfirullah.",
+   "s": 28.49,
+   "e": 29.35,
+   "i": 5
+  },
+  {
+   "w": "With",
+   "s": 30.51,
+   "e": 31.09,
+   "i": 6
+  },
+  {
+   "w": "every",
+   "s": 31.09,
+   "e": 31.39,
+   "i": 6
+  },
+  {
+   "w": "whispered",
+   "s": 31.39,
+   "e": 31.95,
+   "i": 6
+  },
+  {
+   "w": "plea",
+   "s": 31.95,
+   "e": 32.19,
+   "i": 6
+  },
+  {
+   "w": "for",
+   "s": 32.19,
+   "e": 32.47,
+   "i": 6
+  },
+  {
+   "w": "forgiveness,",
+   "s": 32.47,
+   "e": 32.91,
+   "i": 6
+  },
+  {
+   "w": "a",
+   "s": 33.55,
+   "e": 33.63,
+   "i": 6
+  },
+  {
+   "w": "dark",
+   "s": 33.63,
+   "e": 33.87,
+   "i": 6
+  },
+  {
+   "w": "stain",
+   "s": 33.87,
+   "e": 34.21,
+   "i": 6
+  },
+  {
+   "w": "is",
+   "s": 34.21,
+   "e": 34.47,
+   "i": 6
+  },
+  {
+   "w": "washed",
+   "s": 34.47,
+   "e": 34.77,
+   "i": 6
+  },
+  {
+   "w": "away",
+   "s": 34.77,
+   "e": 35.07,
+   "i": 6
+  },
+  {
+   "w": "from",
+   "s": 35.07,
+   "e": 35.31,
+   "i": 6
+  },
+  {
+   "w": "the",
+   "s": 35.31,
+   "e": 35.45,
+   "i": 6
+  },
+  {
+   "w": "heart.",
+   "s": 35.45,
+   "e": 35.63,
+   "i": 6
+  },
+  {
+   "w": "The",
+   "s": 36.8,
+   "e": 37.16,
+   "i": 7
+  },
+  {
+   "w": "crushing",
+   "s": 37.16,
+   "e": 37.48,
+   "i": 7
+  },
+  {
+   "w": "load",
+   "s": 37.48,
+   "e": 37.82,
+   "i": 7
+  },
+  {
+   "w": "begins",
+   "s": 37.82,
+   "e": 38.24,
+   "i": 7
+  },
+  {
+   "w": "to",
+   "s": 38.24,
+   "e": 38.46,
+   "i": 7
+  },
+  {
+   "w": "crumble",
+   "s": 38.46,
+   "e": 38.74,
+   "i": 7
+  },
+  {
+   "w": "into",
+   "s": 38.74,
+   "e": 39.02,
+   "i": 7
+  },
+  {
+   "w": "dust.",
+   "s": 39.02,
+   "e": 39.38,
+   "i": 7
+  },
+  {
+   "w": "Repentance",
+   "s": 40.59,
+   "e": 41.43,
+   "i": 8
+  },
+  {
+   "w": "does",
+   "s": 41.43,
+   "e": 41.51,
+   "i": 8
+  },
+  {
+   "w": "not",
+   "s": 41.51,
+   "e": 41.73,
+   "i": 8
+  },
+  {
+   "w": "only",
+   "s": 41.73,
+   "e": 42.05,
+   "i": 8
+  },
+  {
+   "w": "erase",
+   "s": 42.05,
+   "e": 42.45,
+   "i": 8
+  },
+  {
+   "w": "our",
+   "s": 42.45,
+   "e": 42.65,
+   "i": 8
+  },
+  {
+   "w": "missteps;",
+   "s": 42.65,
+   "e": 43.13,
+   "i": 8
+  },
+  {
+   "w": "it",
+   "s": 44.3,
+   "e": 44.82,
+   "i": 9
+  },
+  {
+   "w": "breathes",
+   "s": 44.82,
+   "e": 45.22,
+   "i": 9
+  },
+  {
+   "w": "peace",
+   "s": 45.22,
+   "e": 45.42,
+   "i": 9
+  },
+  {
+   "w": "into",
+   "s": 45.42,
+   "e": 45.72,
+   "i": 9
+  },
+  {
+   "w": "a",
+   "s": 45.72,
+   "e": 45.92,
+   "i": 9
+  },
+  {
+   "w": "tired",
+   "s": 45.92,
+   "e": 46.14,
+   "i": 9
+  },
+  {
+   "w": "spirit.",
+   "s": 46.14,
+   "e": 46.46,
+   "i": 9
+  },
+  {
+   "w": "You",
+   "s": 47.57,
+   "e": 47.87,
+   "i": 10
+  },
+  {
+   "w": "stand",
+   "s": 47.87,
+   "e": 48.13,
+   "i": 10
+  },
+  {
+   "w": "taller,",
+   "s": 48.13,
+   "e": 48.61,
+   "i": 10
+  },
+  {
+   "w": "lighter,",
+   "s": 48.89,
+   "e": 49.11,
+   "i": 10
+  },
+  {
+   "w": "enveloped",
+   "s": 49.37,
+   "e": 49.89,
+   "i": 10
+  },
+  {
+   "w": "in",
+   "s": 49.89,
+   "e": 49.97,
+   "i": 10
+  },
+  {
+   "w": "Allah’s",
+   "s": 49.97,
+   "e": 50.49,
+   "i": 10
+  },
+  {
+   "w": "boundless",
+   "s": 50.49,
+   "e": 50.91,
+   "i": 10
+  },
+  {
+   "w": "mercy.",
+   "s": 50.91,
+   "e": 51.19,
+   "i": 10
+  },
+  {
+   "w": "Never",
+   "s": 52.47,
+   "e": 52.98,
+   "i": 11
+  },
+  {
+   "w": "sleep",
+   "s": 52.98,
+   "e": 53.24,
+   "i": 11
+  },
+  {
+   "w": "carrying",
+   "s": 53.24,
+   "e": 53.64,
+   "i": 11
+  },
+  {
+   "w": "yesterday’s",
+   "s": 53.64,
+   "e": 54.36,
+   "i": 11
+  },
+  {
+   "w": "heavy",
+   "s": 54.36,
+   "e": 54.52,
+   "i": 11
+  },
+  {
+   "w": "sins.",
+   "s": 54.52,
+   "e": 54.82,
+   "i": 11
+  },
+  {
+   "w": "Turn",
+   "s": 56.49,
+   "e": 56.61,
+   "i": 12
+  },
+  {
+   "w": "back",
+   "s": 56.61,
+   "e": 56.81,
+   "i": 12
+  },
+  {
+   "w": "to",
+   "s": 56.81,
+   "e": 56.97,
+   "i": 12
+  },
+  {
+   "w": "your",
+   "s": 56.97,
+   "e": 57.07,
+   "i": 12
+  },
+  {
+   "w": "Creator",
+   "s": 57.07,
+   "e": 57.31,
+   "i": 12
+  },
+  {
+   "w": "tonight,",
+   "s": 57.31,
+   "e": 57.77,
+   "i": 12
+  },
+  {
+   "w": "and",
+   "s": 58.11,
+   "e": 58.31,
+   "i": 12
+  },
+  {
+   "w": "whisper:",
+   "s": 58.31,
+   "e": 58.65,
+   "i": 12
+  },
+  {
+   "w": "Astaghfirullah.",
+   "s": 58.65,
+   "e": 59.91,
+   "i": 12
+  },
+  {
+   "w": "Has",
+   "s": 61.04,
+   "e": 61.48,
+   "i": 13
+  },
+  {
+   "w": "your",
+   "s": 61.48,
+   "e": 61.6,
+   "i": 13
+  },
+  {
+   "w": "soul",
+   "s": 61.6,
+   "e": 61.92,
+   "i": 13
+  },
+  {
+   "w": "found",
+   "s": 61.92,
+   "e": 62.2,
+   "i": 13
+  },
+  {
+   "w": "peace",
+   "s": 62.2,
+   "e": 62.46,
+   "i": 13
+  },
+  {
+   "w": "in",
+   "s": 62.46,
+   "e": 62.7,
+   "i": 13
+  },
+  {
+   "w": "Istighfar",
+   "s": 62.7,
+   "e": 63.22,
+   "i": 13
+  },
+  {
+   "w": "today?",
+   "s": 63.22,
+   "e": 63.74,
+   "i": 13
+  }
+ ],
+ "timing": {
+  "method": "whisper",
+  "matched": 1.0,
+  "model": "small"
+ },
+ "name": "rm-nafse-20261213-024131-1",
+ "channel": "nafse",
+ "clean": "https://github.com/147mmud/bangla-shorts/releases/download/short-rm-nafse-20261213-024131-1-20261213-091634/clean.mp4",
+ "tag": "short-rm-nafse-20261213-024131-1-20261213-091634",
+ "link": "https://github.com/147mmud/bangla-shorts/releases/download/short-rm-nafse-20261213-024131-1-20261213-091634/The-Weight-You-Were-Never-Meant-To-Carry.mp4"
+}
