@@ -1,0 +1,53 @@
+{
+ "files": [
+  "s01.gif",
+  "s02.jpg",
+  "s03.jpg",
+  "s04.jpg",
+  "s05.jpg",
+  "s06.jpg"
+ ],
+ "prompts": [
+  "Foreground: an open Quran on a wooden rihal. Middle ground: a green prayer rug. Background: a window looking out into a lush green forest. Serene, natural lighting, peaceful Islamic atmosphere, highly detailed.",
+  "Foreground: a row of old leather-bound books. Middle ground: a rustic wooden shelf. Background: warm sunlight streaming through a nearby window. Scholarly Islamic setting, tranquil mood, soft focus background.",
+  "Foreground: an open notebook and pen illuminated by candlelight. Middle ground: a polished wooden table. Background: a dark night sky visible through a window. Cozy, reflective, peaceful Islamic aesthetic.",
+  "Foreground: a traditional stone pathway in a courtyard. Middle ground: a row of elegant Islamic architectural arches. Background: warm golden evening sunlight filtering through. Peaceful, serene, no calligraphy.",
+  "Foreground: soft morning light resting on a mountain peak. Middle ground: a vast sea of rolling clouds. Background: the glowing rising sun breaking the horizon. Majestic, serene, natural landscape.",
+  "Foreground: a bright glowing crescent moon in the night sky. Middle ground: the silhouette of a graceful mosque minaret. Background: a vast galaxy of twinkling stars. Spiritual, calm, nocturnal Islamic scene."
+ ],
+ "style": "Art style: Cinematic, peaceful, realistic Islamic aesthetic. Palette: Warm golden hour tones, deep greens, and soft earthy neutrals. Lighting: Natural, gentle sunlight, glowing candles, and celestial nocturnal glows. Modest Islamic elements only: serene nature, architecture without calligraphy, books, and prayer spaces. No humans featured. Consistent tranquil mood across all scenes., high quality illustration, sharp focus, rich detail, beautiful lighting, masterpiece, Islamic and modest: any woman wears a hijab with hair, arms and body fully covered in loose clothing, any man wears modest Islamic clothing, no revealing or tight clothes, no uncovered hair on women, no animals",
+ "seed": 13337,
+ "scene_idx": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  2,
+  3,
+  4,
+  4,
+  5,
+  5
+ ],
+ "sentences": [
+  "একটা বই খোলা, আর জান্নাতের পথ সহজ হয়ে যাওয়া।",
+  "কীভাবে?",
+  "মুসলিম শরিফে এসেছে, যে জ্ঞানের খোঁজে পথ চলে।",
+  "আল্লাহ তার জন্য জান্নাতের পথ সহজ করে দেন।",
+  "তবে সব জ্ঞান নয়।",
+  "রাসূল (সা.) অনুপকারী জ্ঞান থেকে আশ্রয় চাইতেন।",
+  "প্রতিদিন অন্তত একটা আয়াত বা একটা হাদিস শিখুন।",
+  "আর বলুন, রাব্বি জিদনি ইলমা।",
+  "হে রব, আমার জ্ঞান বাড়িয়ে দিন।",
+  "আল্লাহ আমাদের উপকারী জ্ঞান দান করুন, আমিন বলুন।",
+  "প্রতিদিন নতুন কিছু শিখতে সাবস্ক্রাইব করুন।"
+ ],
+ "library": {
+  "s02.jpg": "026.jpg",
+  "s03.jpg": "079.jpg",
+  "s04.jpg": "081.jpg",
+  "s05.jpg": "101.jpg",
+  "s06.jpg": "106.jpg"
+ }
+}
