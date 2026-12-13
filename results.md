@@ -86,3 +86,4 @@
 | 2026-12-13 09:32 | nafse-20261213-032222.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-032222-20261213-094643/Jhograr-Por-Age-Salam-Dey-Ke.mp4) | - |
 | 2026-12-13 09:47 | nafse-20261213-032323.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-032323-20261213-100200/Adam-Bonam-Iblis-Bhuler-Por-Dui-Rokom-Achoron.mp4) | - |
 | 2026-12-13 10:02 | nafse-20261213-032424.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-032424-20261213-101555/Barbar-Bhul-Kore-Feli-Allah-Ki-Khoma-Korben.mp4) | - |
+| 2026-12-13 10:16 | nafse-20261213-032525.txt | [download](https://github.com/147mmud/bangla-shorts/releases/download/short-nafse-20261213-032525-20261213-103221/Amra-Keno-Ei-Duniyay-Eshechi-Shohoj-Uttor.mp4) | - |
